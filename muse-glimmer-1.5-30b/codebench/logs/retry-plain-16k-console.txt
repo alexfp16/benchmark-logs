@@ -1,0 +1,6 @@
+2026-12-23 11:29:38 server: llama-b13638\llama-server.exe -m Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3_XXS.gguf -c 20480 -ub 256 -np 1 -ngl 99 -fit off -fa on --jinja --reasoning-effort high -t 6 --alias glimmer15 --host 127.0.0.1 --port 8090 --no-webui  (log retry-plain-16k-server.log)
+2026-12-23 11:29:45 server up after 7 s
+2026-12-23 11:29:45 START glimmer15-ista-iq3xxs-16k-high-ranout-retry | 4 tasks | stop_net None | cap 16384
+2026-12-23 12:12:58 Finished: 1/4 solved
+2026-12-23 12:12:58 server stopped
+2026-12-23 12:13:05 dashboard screenshot: results\live\glimmer15-ista-iq3xxs-high-ranout-retry16k\final-finished-20261223-1212.png

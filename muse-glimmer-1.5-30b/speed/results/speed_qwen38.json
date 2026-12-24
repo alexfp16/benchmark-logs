@@ -1,0 +1,95 @@
+[
+  {
+    "name": "qwen38_iq2xs_32k_auto",
+    "tg_tps": [
+      23.8,
+      23.4
+    ],
+    "pp_tps": [
+      564,
+      557
+    ],
+    "gen_n": [
+      400,
+      400
+    ],
+    "shared_mib": [
+      164
+    ],
+    "free_before_mib": 10550.0,
+    "free_loaded_mib": 212.0,
+    "layers": [
+      "66/66"
+    ],
+    "buffers": [
+      "CPU_Mapped model buffer size =   265.23 MiB",
+      "CUDA0 KV buffer size =  2048.00 MiB",
+      "CUDA0 RS buffer size =   149.62 MiB",
+      "CUDA0 compute buffer size =   164.02 MiB",
+      "CUDA0 model buffer size =  7756.93 MiB",
+      "CUDA_Host compute buffer size =    82.02 MiB"
+    ]
+  },
+  {
+    "name": "qwen38_iq2xs_32k_all",
+    "tg_tps": [
+      23.8,
+      23.8
+    ],
+    "pp_tps": [
+      555,
+      550
+    ],
+    "gen_n": [
+      400,
+      400
+    ],
+    "shared_mib": [
+      122
+    ],
+    "free_before_mib": 10706.0,
+    "free_loaded_mib": 312.0,
+    "layers": [
+      "66/66"
+    ],
+    "buffers": [
+      "CPU_Mapped model buffer size =   265.23 MiB",
+      "CUDA0 KV buffer size =  2048.00 MiB",
+      "CUDA0 RS buffer size =   149.62 MiB",
+      "CUDA0 compute buffer size =    82.01 MiB",
+      "CUDA0 model buffer size =  7756.93 MiB",
+      "CUDA_Host compute buffer size =    41.01 MiB"
+    ]
+  },
+  {
+    "name": "glimmer_iq3xxs_32k_all",
+    "tg_tps": [
+      22.8,
+      22.6
+    ],
+    "pp_tps": [
+      569,
+      574
+    ],
+    "gen_n": [
+      400,
+      400
+    ],
+    "shared_mib": [
+      130
+    ],
+    "free_before_mib": 10676.0,
+    "free_loaded_mib": 298.0,
+    "layers": [
+      "53/53"
+    ],
+    "buffers": [
+      "CPU_Mapped model buffer size =  2565.06 MiB",
+      "CUDA0 KV buffer size =    87.75 MiB",
+      "CUDA0 KV buffer size =   416.00 MiB",
+      "CUDA0 compute buffer size =    95.19 MiB",
+      "CUDA0 model buffer size =  9465.21 MiB",
+      "CUDA_Host compute buffer size =    49.64 MiB"
+    ]
+  }
+]

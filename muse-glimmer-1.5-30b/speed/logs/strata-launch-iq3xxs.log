@@ -1,0 +1,39 @@
+CMD: strata launch --family glimmer --model gsq-rco-iq3_xxs --context 32k --parallel 1 --vision off --effort high --yes --no-tui  2026-12-23 17:30:35
+[!] Meta Muse-Glimmer 1.5 30B GSQ-RCO-IQ3_XXS: may run slower.
+    Checking the engine for Meta Muse-Glimmer 1.5 30B…
+    Meta Muse-Glimmer 1.5 30B needs its own engine. It downloads separately, and the Strata engine stays as it is.
+    Downloading the engine for Meta Muse-Glimmer 1.5 30B 0.1.91 (556 MB)
+    Downloading the engine for Meta Muse-Glimmer 1.5 30B… 6%
+    Downloading the engine for Meta Muse-Glimmer 1.5 30B… 13%
+    Downloading the engine for Meta Muse-Glimmer 1.5 30B… 21%
+    Downloading the engine for Meta Muse-Glimmer 1.5 30B… 28%
+    Downloading the engine for Meta Muse-Glimmer 1.5 30B… 36%
+    Downloading the engine for Meta Muse-Glimmer 1.5 30B… 45%
+    Downloading the engine for Meta Muse-Glimmer 1.5 30B… 52%
+    Downloading the engine for Meta Muse-Glimmer 1.5 30B… 60%
+    Downloading the engine for Meta Muse-Glimmer 1.5 30B… 68%
+    Downloading the engine for Meta Muse-Glimmer 1.5 30B… 75%
+    Downloading the engine for Meta Muse-Glimmer 1.5 30B… 83%
+    Downloading the engine for Meta Muse-Glimmer 1.5 30B… 90%
+    Downloading the engine for Meta Muse-Glimmer 1.5 30B… 99%
+    Downloading the engine for Meta Muse-Glimmer 1.5 30B… 100%
+    Unpacking 0.1.91 windows-x86_64-cuda-cuda13
+    Checking the package signature and every file
+    Test-starting the engine for Meta Muse-Glimmer 1.5 30B 0.1.91
+    Engine for Meta Muse-Glimmer 1.5 30B 0.1.91 (cuda) is installed.
+    glimmer GSQ-RCO-IQ3_XXS is already installed with these choices.
+    Writing this launch's settings…
+    Settings are saved.
+    Starting the engine and loading the model. The first start can take a few minutes.
+    Loading the model… 15 s
+    The model is loaded and answering.
+    Ready: http://127.0.0.1:8080
+    Strata is serving.
+
+Strata is serving.
+  This computer  http://127.0.0.1:8080/v1
+  Anthropic apps http://127.0.0.1:8080   (Claude Code: ANTHROPIC_BASE_URL, no /v1 at the end)
+  Engine log     %LOCALAPPDATA%/Strata\launch\gsq-rco-iq3_xxs-32k.engine.log   (follow it: strata logs --follow)
+  Watch it:    strata monitor --url http://127.0.0.1:8080
+  Connect an app:  strata connect opencode      Stop:  strata launch --stop
+  To keep these settings for next time, add --save-preset NAME.

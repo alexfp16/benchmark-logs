@@ -1,0 +1,90 @@
+[
+  {
+    "build": "b13595",
+    "name": "b13595-r1",
+    "shared_mib": [
+      232
+    ],
+    "free_vram_mib": 368.0,
+    "power_limit_w": 170.0,
+    "prompt_n": 2698,
+    "gen_n": [
+      400,
+      400
+    ],
+    "pp_tps": [
+      549.4,
+      540.6
+    ],
+    "tg_tps": [
+      19.1,
+      19.0
+    ]
+  },
+  {
+    "build": "b13638",
+    "name": "b13638-r2",
+    "shared_mib": [
+      232
+    ],
+    "free_vram_mib": 369.0,
+    "power_limit_w": 170.0,
+    "prompt_n": 2698,
+    "gen_n": [
+      400,
+      400
+    ],
+    "pp_tps": [
+      548.6,
+      541.9
+    ],
+    "tg_tps": [
+      19.1,
+      19.1
+    ]
+  },
+  {
+    "build": "b13638",
+    "name": "b13638-r3",
+    "shared_mib": [
+      232
+    ],
+    "free_vram_mib": 369.0,
+    "power_limit_w": 170.0,
+    "prompt_n": 2698,
+    "gen_n": [
+      400,
+      400
+    ],
+    "pp_tps": [
+      547.1,
+      542.9
+    ],
+    "tg_tps": [
+      19.1,
+      19.2
+    ]
+  },
+  {
+    "build": "b13595",
+    "name": "b13595-r4",
+    "shared_mib": [
+      232
+    ],
+    "free_vram_mib": 369.0,
+    "power_limit_w": 170.0,
+    "prompt_n": 2698,
+    "gen_n": [
+      400,
+      400
+    ],
+    "pp_tps": [
+      544.7,
+      544.7
+    ],
+    "tg_tps": [
+      19.1,
+      19.1
+    ]
+  }
+]

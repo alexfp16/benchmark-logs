@@ -1,0 +1,44 @@
+[
+  {
+    "name": "c20k_f16_ub256",
+    "shared_mib": [
+      124
+    ],
+    "free_vram_mib": 417.0,
+    "power_limit_w": 170.0,
+    "prompt_n": 2698,
+    "gen_n": [
+      400,
+      400
+    ],
+    "pp_tps": [
+      549.8,
+      549.6
+    ],
+    "tg_tps": [
+      21.8,
+      21.8
+    ]
+  },
+  {
+    "name": "c20k_f16_ub128",
+    "shared_mib": [
+      102
+    ],
+    "free_vram_mib": 453.0,
+    "power_limit_w": 170.0,
+    "prompt_n": 2698,
+    "gen_n": [
+      400,
+      400
+    ],
+    "pp_tps": [
+      520.6,
+      521.3
+    ],
+    "tg_tps": [
+      21.8,
+      21.8
+    ]
+  }
+]

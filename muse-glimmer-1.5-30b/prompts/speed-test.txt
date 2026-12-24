@@ -1,0 +1,316 @@
+Review these helper functions and write a Python `LRUCache(capacity)` class with `get`, `put`, and TTL expiry:
+
+def helper_0(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_1(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_2(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_3(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_4(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_5(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_6(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_7(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_8(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_9(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_10(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_11(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_12(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_13(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_14(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_15(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_16(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_17(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_18(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_19(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_20(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_21(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_22(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_23(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_24(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_25(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_26(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_27(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_28(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_29(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_30(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_31(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_32(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_33(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_34(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_35(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_36(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_37(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_38(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_39(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_40(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_41(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_42(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_43(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_44(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}

@@ -1,0 +1,10 @@
+{
+  "budget": 200,
+  "thinking_tokens": 216,
+  "message_found": true,
+  "answer_has_code": true,
+  "finish": "stop",
+  "total_tokens": 939,
+  "thinking_end": "ted input.\n\nRejects reversed pairs: if start > end, raise ValueError.\n\nEdge cases:\n\n- Empty input -> return []\n- Single interval -> return copy? Probably return [[...]] same.\n-\n\nI have reached my thinking budget. I will now write the complete Python solution.\n",
+  "answer_start": "First, let's consider the edge cases:\n\n1. **Empty input**: `[]` should return `[]`.\n2. **Single interval**: Return it unchanged (as a copy).\n3. **Unsorted input**: Must sort by start, then by end, before merging.\n4. **Touching intervals**: `[1, 3]` and `[3, 5]` should merge to `[1, 5]` (i.e., `next_"
+}

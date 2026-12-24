@@ -1,0 +1,22 @@
+# Benchmark logs
+
+Raw logs, prompts and telemetry behind the local LLM tests on my YouTube channel. Everything runs on one PC with an
+RTX 3060 12 GB, so if you have a similar card you can rerun the speed tests and compare.
+
+| Video | Folder |
+|---|---|
+| [Muse Glimmer 1.5 30B on RTX 3060 12GB](https://youtu.be/gQc8XtuKOhk) | [muse-glimmer-1.5-30b](muse-glimmer-1.5-30b/) |
+
+## What's in a folder
+
+- `speed/`: one table with every speed test, plus the server log each number came from
+- `codebench/`: the result, tokens and time for every coding task, plus the server logs
+- `telemetry/`: GPU and CPU readings about once a second during the tests, logged by a separate Raspberry Pi
+- `prompts/` and `scripts/`: what you need to rerun the speed tests
+
+## What's left out
+
+- **The coding tasks.** Codebench is my private benchmark. If the tasks were public, new models could train on them and
+  the scores would stop meaning anything. You get numbered results, and you have to take my word for the tasks themselves.
+- **Local folder paths and other apps.** I removed the folder part of file paths, and the telemetry lists only the model
+  server's VRAM, not what else was open.

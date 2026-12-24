@@ -1,0 +1,3 @@
+2026-12-23 06:09:18 server: llama-b13638\llama-server.exe -m Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3_XXS.gguf -c 20480 -ub 256 -np 1 -ngl 99 -fit off -fa on --jinja --reasoning-effort high -t 6 --alias glimmer15 --host 127.0.0.1 --port 8090 --no-webui  (log main-run-server.log)
+2026-12-23 06:09:25 server up after 7 s
+2026-12-23 06:09:25 START glimmer15-ista-iq3xxs-16k-high | 55 tasks | stop_net None | cap 16384

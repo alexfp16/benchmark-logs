@@ -1,0 +1,219 @@
+[
+  {
+    "name": "solo_off_ub256",
+    "shared_mib": [
+      124
+    ],
+    "free_vram_mib": 332.0,
+    "power_limit_w": 170.0,
+    "prompt_n": 2698,
+    "gen_n": [
+      400,
+      400
+    ],
+    "pp_tps": [
+      546.1,
+      545.0
+    ],
+    "tg_tps": [
+      21.6,
+      21.5
+    ],
+    "draft": [
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ]
+    ]
+  },
+  {
+    "name": "solo_d5_ub256",
+    "shared_mib": [
+      200
+    ],
+    "free_vram_mib": 243.0,
+    "power_limit_w": 170.0,
+    "prompt_n": 2698,
+    "gen_n": [
+      400,
+      400
+    ],
+    "pp_tps": [
+      514.1,
+      513.8
+    ],
+    "tg_tps": [
+      14.2,
+      14.2
+    ],
+    "draft": [
+      [
+        1110,
+        175
+      ],
+      [
+        1110,
+        175
+      ]
+    ]
+  },
+  {
+    "name": "solo_d2_ub128",
+    "shared_mib": [
+      172
+    ],
+    "free_vram_mib": 315.0,
+    "power_limit_w": 170.0,
+    "prompt_n": 2698,
+    "gen_n": [
+      400,
+      400
+    ],
+    "pp_tps": [
+      488.8,
+      490.2
+    ],
+    "tg_tps": [
+      15.4,
+      16.5
+    ],
+    "draft": [
+      [
+        476,
+        160
+      ],
+      [
+        442,
+        176
+      ]
+    ]
+  },
+  {
+    "name": "solo_d3_ub128",
+    "shared_mib": [
+      174
+    ],
+    "free_vram_mib": 344.0,
+    "power_limit_w": 170.0,
+    "prompt_n": 2698,
+    "gen_n": [
+      400,
+      400
+    ],
+    "pp_tps": [
+      487.6,
+      502.3
+    ],
+    "tg_tps": [
+      16.0,
+      16.3
+    ],
+    "draft": [
+      [
+        717,
+        159
+      ],
+      [
+        708,
+        160
+      ]
+    ]
+  },
+  {
+    "name": "solo_2pass_d3_ub128",
+    "shared_mib": [
+      168
+    ],
+    "free_vram_mib": 352.0,
+    "power_limit_w": 170.0,
+    "prompt_n": 2698,
+    "gen_n": [
+      400,
+      400
+    ],
+    "pp_tps": [
+      500.0,
+      494.4
+    ],
+    "tg_tps": [
+      10.1,
+      10.4
+    ],
+    "draft": [
+      [
+        711,
+        159
+      ],
+      [
+        690,
+        167
+      ]
+    ]
+  },
+  {
+    "name": "solo_d3_ub128_greedy",
+    "shared_mib": [
+      174
+    ],
+    "free_vram_mib": 347.0,
+    "power_limit_w": 170.0,
+    "prompt_n": 2698,
+    "gen_n": [
+      400,
+      400
+    ],
+    "pp_tps": [
+      483.1,
+      503.8
+    ],
+    "tg_tps": [
+      18.5,
+      18.6
+    ],
+    "draft": [
+      [
+        612,
+        192
+      ],
+      [
+        612,
+        192
+      ]
+    ]
+  },
+  {
+    "name": "solo_off_ub128_greedy",
+    "shared_mib": [
+      102
+    ],
+    "free_vram_mib": 495.0,
+    "power_limit_w": 170.0,
+    "prompt_n": 2698,
+    "gen_n": [
+      400,
+      400
+    ],
+    "pp_tps": [
+      526.8,
+      524.1
+    ],
+    "tg_tps": [
+      22.0,
+      21.7
+    ],
+    "draft": [
+      [
+        null,
+        null
+      ],
+      [
+        null,
+        null
+      ]
+    ]
+  }
+]

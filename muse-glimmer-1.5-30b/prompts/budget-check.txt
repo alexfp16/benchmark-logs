@@ -1,0 +1,1 @@
+Write a Python function `merge_intervals(intervals)` that merges overlapping and touching intervals, handles unsorted input and rejects reversed pairs. Think about the edge cases carefully first.

@@ -1,0 +1,65 @@
+[
+  {
+    "name": "r3_c20k_ub256",
+    "shared_mib": [
+      124
+    ],
+    "free_vram_mib": 831.0,
+    "power_limit_w": 170.0,
+    "prompt_n": 2698,
+    "gen_n": [
+      400,
+      400
+    ],
+    "pp_tps": [
+      586.2,
+      585.9
+    ],
+    "tg_tps": [
+      23.4,
+      23.4
+    ]
+  },
+  {
+    "name": "r3_c36k_ub256",
+    "shared_mib": [
+      132
+    ],
+    "free_vram_mib": 620.0,
+    "power_limit_w": 170.0,
+    "prompt_n": 2698,
+    "gen_n": [
+      400,
+      400
+    ],
+    "pp_tps": [
+      586.4,
+      585.9
+    ],
+    "tg_tps": [
+      23.4,
+      23.4
+    ]
+  },
+  {
+    "name": "r3_c36k_ub128",
+    "shared_mib": [
+      106
+    ],
+    "free_vram_mib": 660.0,
+    "power_limit_w": 170.0,
+    "prompt_n": 2698,
+    "gen_n": [
+      400,
+      400
+    ],
+    "pp_tps": [
+      555.9,
+      555.5
+    ],
+    "tg_tps": [
+      23.4,
+      23.4
+    ]
+  }
+]

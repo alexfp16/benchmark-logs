@@ -1,0 +1,6 @@
+[strata] 2026-12-23 17:38:40 engine started: %LOCALAPPDATA%/Strata\components\shapes\glimmer\engine\0.1.91-windows-x86_64-cuda-cuda13\strata-glimmer.exe --serve --model models\glimmer\Muse-Glimmer-1.5-30B-GSQ-RCO-IQ3_XXS.gguf --ctx 32768 --parallel 1 --kv auto --draft models\glimmer\dflash-Muse-Glimmer-1.5-30B-Q4_K.gguf
+[glimmer] converted host selector_predecessor.weight from qtype=12 to BF16 (256x202048)
+[glimmer] converted host selector_successor.weight from qtype=12 to BF16 (256x202048)
+[glimmer] hybrid CPU+GPU FFN active: 2 layers split (134 groups, 250.3 MiB RAM, 5 CPU workers)
+[glimmer] ready: arch=ampere kv_global=q4_1(res=0/13,host_mib=130.0) kv_swa=fp16 ctx=32768 parallel=1 chunk=128 swa_ring=2176 draft=1(host_sel=1,ring=2080) suffix=1 fp8_pf=0 nvfp4_pf=0 tile_mib=32 bp_head=0 gpu_emb=1 cpu_ffn=2/134 paged_pages=0
+rank 0 device bytes 11538914643 (10.75 GiB)

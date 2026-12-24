@@ -1,0 +1,57 @@
+Add type hints to every function below and rename `out` to `counts`. Reply with the full code only.
+
+def helper_0(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_1(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_2(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_3(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_4(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_5(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_6(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
+
+def helper_7(items, key=None):
+    out = {}
+    for x in items:
+        k = key(x) if key else x
+        out.setdefault(k, []).append(x)
+    return {k: len(v) for k, v in out.items()}
