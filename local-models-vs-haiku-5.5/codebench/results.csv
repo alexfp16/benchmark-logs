@@ -1,0 +1,555 @@
+model,run,date,task,bug_fix_task,result,output_tokens,seconds
+"Claude Haiku 5.5, medium effort",1,2026-12-25,1,no,solved,3062,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,2,no,solved,11929,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,3,no,solved,3241,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,4,no,solved,2969,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,5,yes,solved,2335,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,6,no,solved,9702,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,7,no,solved,9357,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,8,no,solved,7422,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,9,no,solved,14373,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,10,no,solved,3570,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,11,yes,solved,2481,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,12,no,solved,24939,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,13,no,solved,2731,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,14,no,solved,8643,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,15,no,solved,6223,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,16,no,solved,4419,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,17,yes,solved,3235,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,18,no,solved,21665,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,19,no,solved,3828,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,20,no,solved,5859,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,21,no,solved,10397,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,22,no,solved,4236,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,23,yes,solved,2025,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,24,no,solved,5282,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,25,no,solved,3683,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,26,no,solved,13093,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,27,no,solved,7247,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,28,no,solved,4094,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,29,yes,solved,3902,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,30,no,solved,4990,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,31,no,solved,2307,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,32,no,wrong answer,6238,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,33,no,solved,4089,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,34,no,solved,6933,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,35,yes,solved,4321,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,36,no,solved,6658,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,37,no,solved,5360,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,38,no,solved,10944,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,39,no,wrong answer,7143,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,40,no,solved,4424,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,41,yes,solved,2072,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,42,no,solved,11272,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,43,no,solved,4650,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,44,no,solved,5500,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,45,no,solved,3486,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,46,no,solved,3993,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,47,yes,solved,3545,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,48,no,solved,3048,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,49,no,solved,4282,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,50,no,solved,5992,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,51,no,solved,4027,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,52,no,wrong answer,10122,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,53,yes,solved,2971,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,54,no,solved,5154,
+"Claude Haiku 5.5, medium effort",1,2026-12-25,55,no,solved,2593,
+"Claude Haiku 5.5, low effort",1,2026-12-25,1,no,solved,1878,
+"Claude Haiku 5.5, low effort",1,2026-12-25,2,no,solved,8412,
+"Claude Haiku 5.5, low effort",1,2026-12-25,3,no,solved,2323,
+"Claude Haiku 5.5, low effort",1,2026-12-25,4,no,solved,1672,
+"Claude Haiku 5.5, low effort",1,2026-12-25,5,yes,solved,1749,
+"Claude Haiku 5.5, low effort",1,2026-12-25,6,no,solved,8090,
+"Claude Haiku 5.5, low effort",1,2026-12-25,7,no,solved,4496,
+"Claude Haiku 5.5, low effort",1,2026-12-25,8,no,solved,7075,
+"Claude Haiku 5.5, low effort",1,2026-12-25,9,no,solved,6673,
+"Claude Haiku 5.5, low effort",1,2026-12-25,10,no,solved,3102,
+"Claude Haiku 5.5, low effort",1,2026-12-25,11,yes,solved,2234,
+"Claude Haiku 5.5, low effort",1,2026-12-25,12,no,solved,21610,
+"Claude Haiku 5.5, low effort",1,2026-12-25,13,no,solved,2441,
+"Claude Haiku 5.5, low effort",1,2026-12-25,14,no,solved,6081,
+"Claude Haiku 5.5, low effort",1,2026-12-25,15,no,solved,5822,
+"Claude Haiku 5.5, low effort",1,2026-12-25,16,no,solved,2988,
+"Claude Haiku 5.5, low effort",1,2026-12-25,17,yes,solved,2394,
+"Claude Haiku 5.5, low effort",1,2026-12-25,18,no,solved,10250,
+"Claude Haiku 5.5, low effort",1,2026-12-25,19,no,solved,2998,
+"Claude Haiku 5.5, low effort",1,2026-12-25,20,no,solved,3339,
+"Claude Haiku 5.5, low effort",1,2026-12-25,21,no,solved,8638,
+"Claude Haiku 5.5, low effort",1,2026-12-25,22,no,solved,4198,
+"Claude Haiku 5.5, low effort",1,2026-12-25,23,yes,solved,1402,
+"Claude Haiku 5.5, low effort",1,2026-12-25,24,no,solved,4726,
+"Claude Haiku 5.5, low effort",1,2026-12-25,25,no,solved,2632,
+"Claude Haiku 5.5, low effort",1,2026-12-25,26,no,wrong answer,6953,
+"Claude Haiku 5.5, low effort",1,2026-12-25,27,no,solved,4329,
+"Claude Haiku 5.5, low effort",1,2026-12-25,28,no,solved,3521,
+"Claude Haiku 5.5, low effort",1,2026-12-25,29,yes,solved,2920,
+"Claude Haiku 5.5, low effort",1,2026-12-25,30,no,solved,3181,
+"Claude Haiku 5.5, low effort",1,2026-12-25,31,no,solved,1969,
+"Claude Haiku 5.5, low effort",1,2026-12-25,32,no,wrong answer,5481,
+"Claude Haiku 5.5, low effort",1,2026-12-25,33,no,solved,4234,
+"Claude Haiku 5.5, low effort",1,2026-12-25,34,no,solved,4886,
+"Claude Haiku 5.5, low effort",1,2026-12-25,35,yes,solved,2425,
+"Claude Haiku 5.5, low effort",1,2026-12-25,36,no,solved,3853,
+"Claude Haiku 5.5, low effort",1,2026-12-25,37,no,solved,4444,
+"Claude Haiku 5.5, low effort",1,2026-12-25,38,no,solved,9359,
+"Claude Haiku 5.5, low effort",1,2026-12-25,39,no,wrong answer,6918,
+"Claude Haiku 5.5, low effort",1,2026-12-25,40,no,solved,3841,
+"Claude Haiku 5.5, low effort",1,2026-12-25,41,yes,solved,1096,
+"Claude Haiku 5.5, low effort",1,2026-12-25,42,no,solved,8791,
+"Claude Haiku 5.5, low effort",1,2026-12-25,43,no,solved,3738,
+"Claude Haiku 5.5, low effort",1,2026-12-25,44,no,solved,4903,
+"Claude Haiku 5.5, low effort",1,2026-12-25,45,no,solved,2020,
+"Claude Haiku 5.5, low effort",1,2026-12-25,46,no,solved,4344,
+"Claude Haiku 5.5, low effort",1,2026-12-25,47,yes,solved,3188,
+"Claude Haiku 5.5, low effort",1,2026-12-25,48,no,solved,2444,
+"Claude Haiku 5.5, low effort",1,2026-12-25,49,no,solved,3164,
+"Claude Haiku 5.5, low effort",1,2026-12-25,50,no,solved,3829,
+"Claude Haiku 5.5, low effort",1,2026-12-25,51,no,solved,2984,
+"Claude Haiku 5.5, low effort",1,2026-12-25,52,no,wrong answer,5259,
+"Claude Haiku 5.5, low effort",1,2026-12-25,53,yes,solved,2230,
+"Claude Haiku 5.5, low effort",1,2026-12-25,54,no,solved,4082,
+"Claude Haiku 5.5, low effort",1,2026-12-25,55,no,solved,2894,
+NemoChonk Ultra,1,2026-12-21,1,no,solved,3683,139.8
+NemoChonk Ultra,1,2026-12-21,2,no,solved,13287,489.06
+NemoChonk Ultra,1,2026-12-21,3,no,solved,4333,169.52
+NemoChonk Ultra,1,2026-12-21,4,no,solved,2869,108.41
+NemoChonk Ultra,1,2026-12-21,5,yes,solved,1557,60.04
+NemoChonk Ultra,1,2026-12-21,6,no,solved,13718,504.45
+NemoChonk Ultra,1,2026-12-21,7,no,solved,8446,321.07
+NemoChonk Ultra,1,2026-12-21,8,no,solved,12806,474.08
+NemoChonk Ultra,1,2026-12-21,9,no,solved,14646,557.92
+NemoChonk Ultra,1,2026-12-21,10,no,solved,6134,233.37
+NemoChonk Ultra,1,2026-12-21,11,yes,solved,4625,179.34
+NemoChonk Ultra,1,2026-12-21,12,no,solved,15135,560.07
+NemoChonk Ultra,1,2026-12-21,13,no,solved,1890,73.35
+NemoChonk Ultra,1,2026-12-21,14,no,solved,13122,486.13
+NemoChonk Ultra,1,2026-12-21,15,no,solved,12781,464.31
+NemoChonk Ultra,1,2026-12-21,16,no,wrong answer,4102,149.93
+NemoChonk Ultra,1,2026-12-21,17,yes,solved,2259,85.66
+NemoChonk Ultra,1,2026-12-21,18,no,wrong answer,14016,493.04
+NemoChonk Ultra,1,2026-12-21,19,no,solved,4203,155.66
+NemoChonk Ultra,1,2026-12-21,20,no,solved,6278,225.64
+NemoChonk Ultra,1,2026-12-21,21,no,solved,13396,493.25
+NemoChonk Ultra,1,2026-12-21,22,no,solved,13055,486.6
+NemoChonk Ultra,1,2026-12-21,23,yes,solved,1368,51.96
+NemoChonk Ultra,1,2026-12-21,24,no,solved,10503,386.9
+NemoChonk Ultra,1,2026-12-21,25,no,solved,3405,127.45
+NemoChonk Ultra,1,2026-12-21,26,no,solved,13525,486.25
+NemoChonk Ultra,1,2026-12-21,27,no,solved,13173,484.03
+NemoChonk Ultra,1,2026-12-21,28,no,solved,7877,288.15
+NemoChonk Ultra,1,2026-12-21,29,yes,solved,7925,291.76
+NemoChonk Ultra,1,2026-12-21,30,no,solved,6443,235.56
+NemoChonk Ultra,1,2026-12-21,31,no,solved,1850,69.69
+NemoChonk Ultra,1,2026-12-21,32,no,wrong answer,12449,446.57
+NemoChonk Ultra,1,2026-12-21,33,no,solved,5021,185.61
+NemoChonk Ultra,1,2026-12-21,34,no,solved,7358,266.73
+NemoChonk Ultra,1,2026-12-21,35,yes,solved,1950,74.54
+NemoChonk Ultra,1,2026-12-21,36,no,solved,7885,282.63
+NemoChonk Ultra,1,2026-12-21,37,no,solved,12811,485.33
+NemoChonk Ultra,1,2026-12-21,38,no,wrong answer,13356,451.15
+NemoChonk Ultra,1,2026-12-21,39,no,solved,13279,466.99
+NemoChonk Ultra,1,2026-12-21,40,no,solved,6945,238.75
+NemoChonk Ultra,1,2026-12-21,41,yes,solved,5603,194.08
+NemoChonk Ultra,1,2026-12-21,42,no,solved,13549,436.43
+NemoChonk Ultra,1,2026-12-21,43,no,solved,5578,185.03
+NemoChonk Ultra,1,2026-12-21,44,no,solved,7557,257.05
+NemoChonk Ultra,1,2026-12-21,45,no,solved,8970,314.83
+NemoChonk Ultra,1,2026-12-21,46,no,solved,11168,385.02
+NemoChonk Ultra,1,2026-12-21,47,yes,solved,12846,426.1
+NemoChonk Ultra,1,2026-12-21,48,no,solved,3245,113.85
+NemoChonk Ultra,1,2026-12-21,49,no,solved,7213,246.53
+NemoChonk Ultra,1,2026-12-21,50,no,solved,10050,334.44
+NemoChonk Ultra,1,2026-12-21,51,no,solved,4505,157.59
+NemoChonk Ultra,1,2026-12-21,52,no,wrong answer,13116,444.58
+NemoChonk Ultra,1,2026-12-21,53,yes,solved,3694,127.13
+NemoChonk Ultra,1,2026-12-21,54,no,solved,9008,308.16
+NemoChonk Ultra,1,2026-12-21,55,no,solved,2833,98.5
+Muse Glimmer 1.5 30B,1,2026-12-23,1,no,solved,2998,137.6
+Muse Glimmer 1.5 30B,1,2026-12-23,2,no,solved,15405,712.23
+Muse Glimmer 1.5 30B,1,2026-12-23,3,no,solved,2952,134.96
+Muse Glimmer 1.5 30B,1,2026-12-23,4,no,solved,3585,166.32
+Muse Glimmer 1.5 30B,1,2026-12-23,5,yes,solved,2321,109.55
+Muse Glimmer 1.5 30B,1,2026-12-23,6,no,solved,12956,555.41
+Muse Glimmer 1.5 30B,1,2026-12-23,7,no,solved,4068,173.86
+Muse Glimmer 1.5 30B,1,2026-12-23,8,no,solved,9030,386.23
+Muse Glimmer 1.5 30B,1,2026-12-23,9,no,ran out of tokens,16384,702.44
+Muse Glimmer 1.5 30B,1,2026-12-23,10,no,solved,4274,182.44
+Muse Glimmer 1.5 30B,1,2026-12-23,11,yes,solved,3869,165.71
+Muse Glimmer 1.5 30B,1,2026-12-23,12,no,ran out of tokens,16384,703.1
+Muse Glimmer 1.5 30B,1,2026-12-23,13,no,solved,2807,119.97
+Muse Glimmer 1.5 30B,1,2026-12-23,14,no,solved,9474,416.96
+Muse Glimmer 1.5 30B,1,2026-12-23,15,no,solved,5921,265.82
+Muse Glimmer 1.5 30B,1,2026-12-23,16,no,wrong answer,2911,130.73
+Muse Glimmer 1.5 30B,1,2026-12-23,17,yes,solved,4494,202.33
+Muse Glimmer 1.5 30B,1,2026-12-23,18,no,ran out of tokens,16384,742.27
+Muse Glimmer 1.5 30B,1,2026-12-23,19,no,solved,5049,227.57
+Muse Glimmer 1.5 30B,1,2026-12-23,20,no,solved,4652,209.04
+Muse Glimmer 1.5 30B,1,2026-12-23,21,no,ran out of tokens,16384,742.34
+Muse Glimmer 1.5 30B,1,2026-12-23,22,no,solved,8761,395.42
+Muse Glimmer 1.5 30B,1,2026-12-23,23,yes,solved,3074,138.15
+Muse Glimmer 1.5 30B,1,2026-12-23,24,no,solved,7527,339.91
+Muse Glimmer 1.5 30B,1,2026-12-23,25,no,solved,3110,134.29
+Muse Glimmer 1.5 30B,1,2026-12-23,26,no,solved,8866,385.64
+Muse Glimmer 1.5 30B,1,2026-12-23,27,no,solved,15705,675.86
+Muse Glimmer 1.5 30B,1,2026-12-23,28,no,solved,4597,196.34
+Muse Glimmer 1.5 30B,1,2026-12-23,29,yes,solved,7542,322.5
+Muse Glimmer 1.5 30B,1,2026-12-23,30,no,solved,6468,276.09
+Muse Glimmer 1.5 30B,1,2026-12-23,31,no,solved,1982,84.73
+Muse Glimmer 1.5 30B,1,2026-12-23,32,no,solved,8882,379.81
+Muse Glimmer 1.5 30B,1,2026-12-23,33,no,solved,4786,204.65
+Muse Glimmer 1.5 30B,1,2026-12-23,34,no,solved,5189,221.76
+Muse Glimmer 1.5 30B,1,2026-12-23,35,yes,solved,2610,111.97
+Muse Glimmer 1.5 30B,1,2026-12-23,36,no,solved,6035,257.67
+Muse Glimmer 1.5 30B,1,2026-12-23,37,no,solved,6518,278.55
+Muse Glimmer 1.5 30B,1,2026-12-23,38,no,solved,14025,601.59
+Muse Glimmer 1.5 30B,1,2026-12-23,39,no,wrong answer,11482,491.51
+Muse Glimmer 1.5 30B,1,2026-12-23,40,no,solved,4386,187.27
+Muse Glimmer 1.5 30B,1,2026-12-23,41,yes,solved,3488,148.98
+Muse Glimmer 1.5 30B,1,2026-12-23,42,no,solved,15081,646.81
+Muse Glimmer 1.5 30B,1,2026-12-23,43,no,solved,3522,150.77
+Muse Glimmer 1.5 30B,1,2026-12-23,44,no,solved,10035,429.71
+Muse Glimmer 1.5 30B,1,2026-12-23,45,no,solved,7350,314.09
+Muse Glimmer 1.5 30B,1,2026-12-23,46,no,solved,5192,221.73
+Muse Glimmer 1.5 30B,1,2026-12-23,47,yes,solved,6152,263.16
+Muse Glimmer 1.5 30B,1,2026-12-23,48,no,solved,2870,122.55
+Muse Glimmer 1.5 30B,1,2026-12-23,49,no,solved,3662,156.78
+Muse Glimmer 1.5 30B,1,2026-12-23,50,no,solved,6450,275.79
+Muse Glimmer 1.5 30B,1,2026-12-23,51,no,solved,3912,167.09
+Muse Glimmer 1.5 30B,1,2026-12-23,52,no,wrong answer,9513,407.15
+Muse Glimmer 1.5 30B,1,2026-12-23,53,yes,solved,4540,194.21
+Muse Glimmer 1.5 30B,1,2026-12-23,54,no,solved,5080,217.44
+Muse Glimmer 1.5 30B,1,2026-12-23,55,no,solved,2859,122.17
+"Muse Glimmer 1.5 30B, retry with thinking limit",1,2026-12-23,9,no,solved,13999,600.33
+"Muse Glimmer 1.5 30B, retry with thinking limit",1,2026-12-23,12,no,wrong answer,15098,650.19
+"Muse Glimmer 1.5 30B, retry with thinking limit",1,2026-12-23,18,no,solved,13920,598.26
+"Muse Glimmer 1.5 30B, retry with thinking limit",1,2026-12-23,21,no,solved,13635,584.29
+Qwen4 35B-A3B,1,2026-12-05,1,no,solved,2648,32.28
+Qwen4 35B-A3B,1,2026-12-05,2,no,wrong answer,13654,181.57
+Qwen4 35B-A3B,1,2026-12-05,3,no,solved,3491,44.82
+Qwen4 35B-A3B,1,2026-12-05,4,no,solved,2301,29.52
+Qwen4 35B-A3B,1,2026-12-05,5,yes,solved,1712,21.46
+Qwen4 35B-A3B,1,2026-12-05,6,no,solved,14105,173.34
+Qwen4 35B-A3B,1,2026-12-05,7,no,wrong answer,5661,67.28
+Qwen4 35B-A3B,1,2026-12-05,8,no,wrong answer,5397,69.42
+Qwen4 35B-A3B,1,2026-12-05,9,no,solved,12064,155.42
+Qwen4 35B-A3B,1,2026-12-05,10,no,solved,2824,36.6
+Qwen4 35B-A3B,1,2026-12-05,11,yes,solved,2324,29.78
+Qwen4 35B-A3B,1,2026-12-05,12,no,ran out of tokens,16384,210.41
+Qwen4 35B-A3B,1,2026-12-05,13,no,solved,1810,21.96
+Qwen4 35B-A3B,1,2026-12-05,14,no,solved,7677,98.46
+Qwen4 35B-A3B,1,2026-12-05,15,no,solved,7958,102.2
+Qwen4 35B-A3B,1,2026-12-05,16,no,solved,5592,72.65
+Qwen4 35B-A3B,1,2026-12-05,17,yes,solved,1738,21.75
+Qwen4 35B-A3B,1,2026-12-05,18,no,solved,13899,173.89
+Qwen4 35B-A3B,1,2026-12-05,19,no,solved,4541,58.44
+Qwen4 35B-A3B,1,2026-12-05,20,no,solved,7135,89.36
+Qwen4 35B-A3B,1,2026-12-05,21,no,wrong answer,14009,179.57
+Qwen4 35B-A3B,1,2026-12-05,22,no,solved,9874,126.45
+Qwen4 35B-A3B,1,2026-12-05,23,yes,solved,1019,11.85
+Qwen4 35B-A3B,1,2026-12-05,24,no,wrong answer,4493,56.1
+Qwen4 35B-A3B,1,2026-12-05,25,no,solved,6092,75.18
+Qwen4 35B-A3B,1,2026-12-05,26,no,solved,10966,138.61
+Qwen4 35B-A3B,1,2026-12-05,27,no,solved,6794,86.81
+Qwen4 35B-A3B,1,2026-12-05,28,no,solved,4806,60.13
+Qwen4 35B-A3B,1,2026-12-05,29,yes,solved,2227,28.18
+Qwen4 35B-A3B,1,2026-12-05,30,no,solved,6807,85.53
+Qwen4 35B-A3B,1,2026-12-05,31,no,solved,1132,14.58
+Qwen4 35B-A3B,1,2026-12-05,32,no,solved,6844,85.6
+Qwen4 35B-A3B,1,2026-12-05,33,no,wrong answer,4713,59.22
+Qwen4 35B-A3B,1,2026-12-05,34,no,solved,7132,90.38
+Qwen4 35B-A3B,1,2026-12-05,35,yes,solved,802,9.42
+Qwen4 35B-A3B,1,2026-12-05,36,no,solved,6523,79.53
+Qwen4 35B-A3B,1,2026-12-05,37,no,solved,6532,81.24
+Qwen4 35B-A3B,1,2026-12-05,38,no,wrong answer,13705,171.67
+Qwen4 35B-A3B,1,2026-12-05,39,no,wrong answer,13660,178.88
+Qwen4 35B-A3B,1,2026-12-05,40,no,solved,6606,82.4
+Qwen4 35B-A3B,1,2026-12-05,41,yes,solved,1723,21.31
+Qwen4 35B-A3B,1,2026-12-05,42,no,wrong answer,12710,157.94
+Qwen4 35B-A3B,1,2026-12-05,43,no,solved,2925,36.99
+Qwen4 35B-A3B,1,2026-12-05,44,no,solved,7040,87.16
+Qwen4 35B-A3B,1,2026-12-05,45,no,solved,7857,105.73
+Qwen4 35B-A3B,1,2026-12-05,46,no,solved,4292,54.04
+Qwen4 35B-A3B,1,2026-12-05,47,yes,solved,12325,151.71
+Qwen4 35B-A3B,1,2026-12-05,48,no,solved,1963,24.71
+Qwen4 35B-A3B,1,2026-12-05,49,no,wrong answer,4298,51.24
+Qwen4 35B-A3B,1,2026-12-05,50,no,wrong answer,5194,67.11
+Qwen4 35B-A3B,1,2026-12-05,51,no,wrong answer,2751,36.3
+Qwen4 35B-A3B,1,2026-12-05,52,no,wrong answer,11411,145.47
+Qwen4 35B-A3B,1,2026-12-05,53,yes,solved,1496,18.79
+Qwen4 35B-A3B,1,2026-12-05,54,no,solved,6331,78.75
+Qwen4 35B-A3B,1,2026-12-05,55,no,solved,3060,37.75
+Qwen4 35B-A3B,2,2026-12-08,1,no,solved,2167,29.23
+Qwen4 35B-A3B,2,2026-12-08,2,no,wrong answer,13646,189.78
+Qwen4 35B-A3B,2,2026-12-08,3,no,solved,1954,24.65
+Qwen4 35B-A3B,2,2026-12-08,4,no,solved,2509,31.97
+Qwen4 35B-A3B,2,2026-12-08,5,yes,solved,1365,17.49
+Qwen4 35B-A3B,2,2026-12-08,6,no,wrong answer,13938,180.3
+Qwen4 35B-A3B,2,2026-12-08,7,no,wrong answer,3636,48.26
+Qwen4 35B-A3B,2,2026-12-08,8,no,solved,5859,76.56
+Qwen4 35B-A3B,2,2026-12-08,9,no,wrong answer,12367,160.56
+Qwen4 35B-A3B,2,2026-12-08,10,no,solved,2351,29.93
+Qwen4 35B-A3B,2,2026-12-08,11,yes,solved,3937,52.7
+Qwen4 35B-A3B,2,2026-12-08,12,no,wrong answer,15607,204.53
+Qwen4 35B-A3B,2,2026-12-08,13,no,solved,1400,17.5
+Qwen4 35B-A3B,2,2026-12-08,14,no,solved,7622,101.74
+Qwen4 35B-A3B,2,2026-12-08,15,no,solved,3468,46.87
+Qwen4 35B-A3B,2,2026-12-08,16,no,wrong answer,5950,80.09
+Qwen4 35B-A3B,2,2026-12-08,17,yes,solved,1528,18.66
+Qwen4 35B-A3B,2,2026-12-08,18,no,wrong answer,13818,177.44
+Qwen4 35B-A3B,2,2026-12-08,19,no,solved,4858,62.9
+Qwen4 35B-A3B,2,2026-12-08,20,no,solved,4589,60.45
+Qwen4 35B-A3B,2,2026-12-08,21,no,wrong answer,14193,197.32
+Qwen4 35B-A3B,2,2026-12-08,22,no,solved,13139,178.18
+Qwen4 35B-A3B,2,2026-12-08,23,yes,solved,1615,20.13
+Qwen4 35B-A3B,2,2026-12-08,24,no,solved,5703,74.13
+Qwen4 35B-A3B,2,2026-12-08,25,no,solved,3666,49.75
+Qwen4 35B-A3B,2,2026-12-08,26,no,solved,13692,215.41
+Qwen4 35B-A3B,2,2026-12-08,27,no,solved,13087,179.31
+Qwen4 35B-A3B,2,2026-12-08,28,no,solved,3663,54.18
+Qwen4 35B-A3B,2,2026-12-08,29,yes,solved,3450,49.45
+Qwen4 35B-A3B,2,2026-12-08,30,no,solved,4671,69.94
+Qwen4 35B-A3B,2,2026-12-08,31,no,solved,2193,29.16
+Qwen4 35B-A3B,2,2026-12-08,32,no,wrong answer,4819,67.29
+Qwen4 35B-A3B,2,2026-12-08,33,no,solved,5690,71.76
+Qwen4 35B-A3B,2,2026-12-08,34,no,solved,10584,146.14
+Qwen4 35B-A3B,2,2026-12-08,35,yes,solved,1056,13.09
+Qwen4 35B-A3B,2,2026-12-08,36,no,solved,7557,97.67
+Qwen4 35B-A3B,2,2026-12-08,37,no,solved,10542,138.65
+Qwen4 35B-A3B,2,2026-12-08,38,no,wrong answer,15993,202.45
+Qwen4 35B-A3B,2,2026-12-08,39,no,wrong answer,13554,184.38
+Qwen4 35B-A3B,2,2026-12-08,40,no,wrong answer,3468,47.71
+Qwen4 35B-A3B,2,2026-12-08,41,yes,solved,2429,33.05
+Qwen4 35B-A3B,2,2026-12-08,42,no,wrong answer,14217,190.68
+Qwen4 35B-A3B,2,2026-12-08,43,no,solved,2754,36.63
+Qwen4 35B-A3B,2,2026-12-08,44,no,solved,5495,73.07
+Qwen4 35B-A3B,2,2026-12-08,45,no,wrong answer,13970,191.76
+Qwen4 35B-A3B,2,2026-12-08,46,no,wrong answer,5812,76.77
+Qwen4 35B-A3B,2,2026-12-08,47,yes,solved,10140,128.78
+Qwen4 35B-A3B,2,2026-12-08,48,no,solved,6774,92.14
+Qwen4 35B-A3B,2,2026-12-08,49,no,wrong answer,4270,57.85
+Qwen4 35B-A3B,2,2026-12-08,50,no,solved,7383,97.87
+Qwen4 35B-A3B,2,2026-12-08,51,no,wrong answer,4390,59.49
+Qwen4 35B-A3B,2,2026-12-08,52,no,wrong answer,7336,97.31
+Qwen4 35B-A3B,2,2026-12-08,53,yes,solved,1646,20.89
+Qwen4 35B-A3B,2,2026-12-08,54,no,wrong answer,7381,96.93
+Qwen4 35B-A3B,2,2026-12-08,55,no,solved,2846,37.73
+Qwen4 35B-A3B,3,2026-12-08,1,no,solved,2559,33.35
+Qwen4 35B-A3B,3,2026-12-08,2,no,solved,13848,178.39
+Qwen4 35B-A3B,3,2026-12-08,3,no,wrong answer,2348,29.64
+Qwen4 35B-A3B,3,2026-12-08,4,no,solved,2005,24.38
+Qwen4 35B-A3B,3,2026-12-08,5,yes,solved,1285,16.15
+Qwen4 35B-A3B,3,2026-12-08,6,no,solved,12017,148.37
+Qwen4 35B-A3B,3,2026-12-08,7,no,wrong answer,1992,24.88
+Qwen4 35B-A3B,3,2026-12-08,8,no,wrong answer,5227,65.64
+Qwen4 35B-A3B,3,2026-12-08,9,no,solved,14464,187.7
+Qwen4 35B-A3B,3,2026-12-08,10,no,wrong answer,2802,35.29
+Qwen4 35B-A3B,3,2026-12-08,11,yes,solved,2534,30.67
+Qwen4 35B-A3B,3,2026-12-08,12,no,wrong answer,15305,192.26
+Qwen4 35B-A3B,3,2026-12-08,13,no,solved,1732,20.3
+Qwen4 35B-A3B,3,2026-12-08,14,no,solved,8121,103.97
+Qwen4 35B-A3B,3,2026-12-08,15,no,solved,6042,78.18
+Qwen4 35B-A3B,3,2026-12-08,16,no,solved,3707,46.51
+Qwen4 35B-A3B,3,2026-12-08,17,yes,solved,1130,14.13
+Qwen4 35B-A3B,3,2026-12-08,18,no,wrong answer,14099,178.54
+Qwen4 35B-A3B,3,2026-12-08,19,no,solved,3628,45.74
+Qwen4 35B-A3B,3,2026-12-08,20,no,wrong answer,5177,62.25
+Qwen4 35B-A3B,3,2026-12-08,21,no,wrong answer,13746,175.61
+Qwen4 35B-A3B,3,2026-12-08,22,no,wrong answer,13634,174.16
+Qwen4 35B-A3B,3,2026-12-08,23,yes,solved,1274,14.95
+Qwen4 35B-A3B,3,2026-12-08,24,no,solved,3722,45.69
+Qwen4 35B-A3B,3,2026-12-08,25,no,solved,3053,38.27
+Qwen4 35B-A3B,3,2026-12-08,26,no,solved,9156,115.99
+Qwen4 35B-A3B,3,2026-12-08,27,no,solved,5673,71.25
+Qwen4 35B-A3B,3,2026-12-08,28,no,solved,3461,43.2
+Qwen4 35B-A3B,3,2026-12-08,29,yes,solved,4600,59.53
+Qwen4 35B-A3B,3,2026-12-08,30,no,solved,7934,100.74
+Qwen4 35B-A3B,3,2026-12-08,31,no,solved,2087,25.35
+Qwen4 35B-A3B,3,2026-12-08,32,no,solved,6342,78.28
+Qwen4 35B-A3B,3,2026-12-08,33,no,solved,3250,40.19
+Qwen4 35B-A3B,3,2026-12-08,34,no,solved,5203,64.83
+Qwen4 35B-A3B,3,2026-12-08,35,yes,solved,1572,18.68
+Qwen4 35B-A3B,3,2026-12-08,36,no,solved,7493,93.9
+Qwen4 35B-A3B,3,2026-12-08,37,no,solved,8548,107.15
+Qwen4 35B-A3B,3,2026-12-08,38,no,solved,14082,176.55
+Qwen4 35B-A3B,3,2026-12-08,39,no,solved,8064,102.75
+Qwen4 35B-A3B,3,2026-12-08,40,no,wrong answer,6106,77.64
+Qwen4 35B-A3B,3,2026-12-08,41,yes,solved,2985,37.64
+Qwen4 35B-A3B,3,2026-12-08,42,no,wrong answer,8305,101.85
+Qwen4 35B-A3B,3,2026-12-08,43,no,solved,4761,59.47
+Qwen4 35B-A3B,3,2026-12-08,44,no,solved,5795,73.3
+Qwen4 35B-A3B,3,2026-12-08,45,no,solved,4659,60.58
+Qwen4 35B-A3B,3,2026-12-08,46,no,solved,5494,69.42
+Qwen4 35B-A3B,3,2026-12-08,47,yes,solved,9460,113.84
+Qwen4 35B-A3B,3,2026-12-08,48,no,solved,3275,40.35
+Qwen4 35B-A3B,3,2026-12-08,49,no,solved,3582,44.89
+Qwen4 35B-A3B,3,2026-12-08,50,no,solved,7636,95.49
+Qwen4 35B-A3B,3,2026-12-08,51,no,solved,3907,49.19
+Qwen4 35B-A3B,3,2026-12-08,52,no,wrong answer,13484,171.59
+Qwen4 35B-A3B,3,2026-12-08,53,yes,solved,5053,63.3
+Qwen4 35B-A3B,3,2026-12-08,54,no,solved,5071,61.91
+Qwen4 35B-A3B,3,2026-12-08,55,no,solved,2959,37.43
+Qwen4 35B-A3B,4,2026-12-07,1,no,solved,3738,44.38
+Qwen4 35B-A3B,4,2026-12-07,2,no,solved,13936,167.8
+Qwen4 35B-A3B,4,2026-12-07,3,no,solved,3690,43.73
+Qwen4 35B-A3B,4,2026-12-07,4,no,solved,2785,32.82
+Qwen4 35B-A3B,4,2026-12-07,5,yes,solved,1883,22.39
+Qwen4 35B-A3B,4,2026-12-07,6,no,wrong answer,14327,169.09
+Qwen4 35B-A3B,4,2026-12-07,7,no,wrong answer,5657,65.34
+Qwen4 35B-A3B,4,2026-12-07,8,no,solved,7377,86.8
+Qwen4 35B-A3B,4,2026-12-07,9,no,solved,14869,184.15
+Qwen4 35B-A3B,4,2026-12-07,10,no,solved,2472,28.24
+Qwen4 35B-A3B,4,2026-12-07,11,yes,solved,2929,33.56
+Qwen4 35B-A3B,4,2026-12-07,12,no,ran out of tokens,16384,193.02
+Qwen4 35B-A3B,4,2026-12-07,13,no,solved,1519,17.33
+Qwen4 35B-A3B,4,2026-12-07,14,no,solved,7842,95.58
+Qwen4 35B-A3B,4,2026-12-07,15,no,solved,3403,40.98
+Qwen4 35B-A3B,4,2026-12-07,16,no,solved,5596,63.9
+Qwen4 35B-A3B,4,2026-12-07,17,yes,solved,2193,25.26
+Qwen4 35B-A3B,4,2026-12-07,18,no,solved,14064,168.55
+Qwen4 35B-A3B,4,2026-12-07,19,no,solved,6093,72.71
+Qwen4 35B-A3B,4,2026-12-07,20,no,solved,5628,65.96
+Qwen4 35B-A3B,4,2026-12-07,21,no,wrong answer,14122,174.09
+Qwen4 35B-A3B,4,2026-12-07,22,no,solved,12687,150.15
+Qwen4 35B-A3B,4,2026-12-07,23,yes,solved,1705,21.07
+Qwen4 35B-A3B,4,2026-12-07,24,no,solved,5665,66.61
+Qwen4 35B-A3B,4,2026-12-07,25,no,solved,2065,24.82
+Qwen4 35B-A3B,4,2026-12-07,26,no,solved,5932,69.77
+Qwen4 35B-A3B,4,2026-12-07,27,no,solved,5762,68.85
+Qwen4 35B-A3B,4,2026-12-07,28,no,solved,3752,43.89
+Qwen4 35B-A3B,4,2026-12-07,29,yes,solved,2645,32.3
+Qwen4 35B-A3B,4,2026-12-07,30,no,solved,7054,84.66
+Qwen4 35B-A3B,4,2026-12-07,31,no,solved,1563,19.74
+Qwen4 35B-A3B,4,2026-12-07,32,no,wrong answer,6307,74.79
+Qwen4 35B-A3B,4,2026-12-07,33,no,wrong answer,5963,70.13
+Qwen4 35B-A3B,4,2026-12-07,34,no,solved,7424,88.41
+Qwen4 35B-A3B,4,2026-12-07,35,yes,solved,1116,11.45
+Qwen4 35B-A3B,4,2026-12-07,36,no,solved,7891,95.92
+Qwen4 35B-A3B,4,2026-12-07,37,no,wrong answer,9823,129.47
+Qwen4 35B-A3B,4,2026-12-07,38,no,wrong answer,11759,145.66
+Qwen4 35B-A3B,4,2026-12-07,39,no,wrong answer,13843,172.17
+Qwen4 35B-A3B,4,2026-12-07,40,no,solved,4463,53.62
+Qwen4 35B-A3B,4,2026-12-07,41,yes,solved,3852,46.51
+Qwen4 35B-A3B,4,2026-12-07,42,no,wrong answer,12190,142.32
+Qwen4 35B-A3B,4,2026-12-07,43,no,solved,3770,45.51
+Qwen4 35B-A3B,4,2026-12-07,44,no,solved,7449,92.19
+Qwen4 35B-A3B,4,2026-12-07,45,no,solved,10033,137.54
+Qwen4 35B-A3B,4,2026-12-07,46,no,wrong answer,6090,78.64
+Qwen4 35B-A3B,4,2026-12-07,47,yes,solved,11422,141.93
+Qwen4 35B-A3B,4,2026-12-07,48,no,solved,7544,96.34
+Qwen4 35B-A3B,4,2026-12-07,49,no,solved,4390,52.69
+Qwen4 35B-A3B,4,2026-12-07,50,no,solved,7102,90.55
+Qwen4 35B-A3B,4,2026-12-07,51,no,solved,4044,52.97
+Qwen4 35B-A3B,4,2026-12-07,52,no,wrong answer,10281,139.03
+Qwen4 35B-A3B,4,2026-12-07,53,yes,solved,1966,23.01
+Qwen4 35B-A3B,4,2026-12-07,54,no,wrong answer,3994,50.81
+Qwen4 35B-A3B,4,2026-12-07,55,no,solved,3052,36.08
+Qwen4 35B-A3B,5,2026-12-07,1,no,solved,1931,24.93
+Qwen4 35B-A3B,5,2026-12-07,2,no,solved,13637,175.29
+Qwen4 35B-A3B,5,2026-12-07,3,no,solved,3467,45.42
+Qwen4 35B-A3B,5,2026-12-07,4,no,solved,2757,38.44
+Qwen4 35B-A3B,5,2026-12-07,5,yes,solved,1516,20.69
+Qwen4 35B-A3B,5,2026-12-07,6,no,solved,12090,163.63
+Qwen4 35B-A3B,5,2026-12-07,7,no,solved,2689,36.89
+Qwen4 35B-A3B,5,2026-12-07,8,no,wrong answer,6361,78.34
+Qwen4 35B-A3B,5,2026-12-07,9,no,wrong answer,14842,192.69
+Qwen4 35B-A3B,5,2026-12-07,10,no,solved,2420,29.18
+Qwen4 35B-A3B,5,2026-12-07,11,yes,solved,2837,34.75
+Qwen4 35B-A3B,5,2026-12-07,12,no,solved,16069,199.69
+Qwen4 35B-A3B,5,2026-12-07,13,no,solved,1406,16.67
+Qwen4 35B-A3B,5,2026-12-07,14,no,solved,7586,96.77
+Qwen4 35B-A3B,5,2026-12-07,15,no,solved,6125,79.16
+Qwen4 35B-A3B,5,2026-12-07,16,no,wrong answer,5728,73.73
+Qwen4 35B-A3B,5,2026-12-07,17,yes,solved,2111,26.3
+Qwen4 35B-A3B,5,2026-12-07,18,no,solved,13909,172.89
+Qwen4 35B-A3B,5,2026-12-07,19,no,solved,4050,49.69
+Qwen4 35B-A3B,5,2026-12-07,20,no,solved,4041,49.32
+Qwen4 35B-A3B,5,2026-12-07,21,no,wrong answer,13858,180.3
+Qwen4 35B-A3B,5,2026-12-07,22,no,solved,13531,170.01
+Qwen4 35B-A3B,5,2026-12-07,23,yes,solved,1010,15.49
+Qwen4 35B-A3B,5,2026-12-07,24,no,solved,4327,53.92
+Qwen4 35B-A3B,5,2026-12-07,25,no,solved,3188,41.06
+Qwen4 35B-A3B,5,2026-12-07,26,no,solved,8024,101.77
+Qwen4 35B-A3B,5,2026-12-07,27,no,wrong answer,10361,137.95
+Qwen4 35B-A3B,5,2026-12-07,28,no,solved,3143,39.89
+Qwen4 35B-A3B,5,2026-12-07,29,yes,solved,4680,59.72
+Qwen4 35B-A3B,5,2026-12-07,30,no,solved,7572,109.37
+Qwen4 35B-A3B,5,2026-12-07,31,no,solved,1954,27.91
+Qwen4 35B-A3B,5,2026-12-07,32,no,solved,6587,91.07
+Qwen4 35B-A3B,5,2026-12-07,33,no,wrong answer,4489,61.97
+Qwen4 35B-A3B,5,2026-12-07,34,no,wrong answer,5745,79.13
+Qwen4 35B-A3B,5,2026-12-07,35,yes,solved,1164,15.28
+Qwen4 35B-A3B,5,2026-12-07,36,no,solved,3855,50.88
+Qwen4 35B-A3B,5,2026-12-07,37,no,solved,8325,111.93
+Qwen4 35B-A3B,5,2026-12-07,38,no,solved,13759,171.49
+Qwen4 35B-A3B,5,2026-12-07,39,no,wrong answer,12768,168.82
+Qwen4 35B-A3B,5,2026-12-07,40,no,solved,3035,39.78
+Qwen4 35B-A3B,5,2026-12-07,41,yes,solved,2032,25.02
+Qwen4 35B-A3B,5,2026-12-07,42,no,wrong answer,13982,178.93
+Qwen4 35B-A3B,5,2026-12-07,43,no,solved,2984,39.52
+Qwen4 35B-A3B,5,2026-12-07,44,no,solved,5831,74.38
+Qwen4 35B-A3B,5,2026-12-07,45,no,wrong answer,13020,207.0
+Qwen4 35B-A3B,5,2026-12-07,46,no,wrong answer,4507,61.15
+Qwen4 35B-A3B,5,2026-12-07,47,yes,solved,3811,50.02
+Qwen4 35B-A3B,5,2026-12-07,48,no,solved,2467,34.6
+Qwen4 35B-A3B,5,2026-12-07,49,no,wrong answer,6467,87.0
+Qwen4 35B-A3B,5,2026-12-07,50,no,wrong answer,6292,85.69
+Qwen4 35B-A3B,5,2026-12-07,51,no,wrong answer,4204,54.48
+Qwen4 35B-A3B,5,2026-12-07,52,no,wrong answer,8869,117.06
+Qwen4 35B-A3B,5,2026-12-07,53,yes,solved,1617,19.03
+Qwen4 35B-A3B,5,2026-12-07,54,no,solved,7009,83.7
+Qwen4 35B-A3B,5,2026-12-07,55,no,solved,2485,30.95
+"Dory2.0 4B, 2 loops",1,2026-12-25,1,no,ran out of tokens,16384,258.56
+"Dory2.0 4B, 2 loops",1,2026-12-25,2,no,ran out of tokens,16384,225.7
+"Dory2.0 4B, 2 loops",1,2026-12-25,3,no,solved,8630,109.08
+"Dory2.0 4B, 2 loops",1,2026-12-25,4,no,solved,10088,132.1
+"Dory2.0 4B, 2 loops",1,2026-12-25,5,yes,solved,9802,125.25
+"Dory2.0 4B, 2 loops",1,2026-12-25,6,no,ran out of tokens,16384,233.56
+"Dory2.0 4B, 2 loops",1,2026-12-25,7,no,ran out of tokens,16384,225.6
+"Dory2.0 4B, 2 loops",1,2026-12-25,8,no,ran out of tokens,16384,222.33
+"Dory2.0 4B, 2 loops",1,2026-12-25,9,no,ran out of tokens,16384,226.21
+"Dory2.0 4B, 2 loops",1,2026-12-25,10,no,wrong answer,9317,118.3
+"Dory2.0 4B, 2 loops",1,2026-12-25,11,yes,wrong answer,10808,127.08
+"Dory2.0 4B, 2 loops",1,2026-12-25,12,no,ran out of tokens,16384,234.73
+"Dory2.0 4B, 2 loops",1,2026-12-25,13,no,solved,7049,83.34
+"Dory2.0 4B, 2 loops",1,2026-12-25,14,no,wrong answer,15466,200.86
+"Dory2.0 4B, 2 loops",1,2026-12-25,15,no,solved,14240,189.56
+"Dory2.0 4B, 2 loops",1,2026-12-25,16,no,wrong answer,9482,124.67
+"Dory2.0 4B, 2 loops",1,2026-12-25,17,yes,solved,11975,148.73
+"Dory2.0 4B, 2 loops",1,2026-12-25,18,no,ran out of tokens,16384,236.14
+"Dory2.0 4B, 2 loops",1,2026-12-25,19,no,solved,10305,135.35
+"Dory2.0 4B, 2 loops",1,2026-12-25,20,no,solved,11970,157.88
+"Dory2.0 4B, 2 loops",1,2026-12-25,21,no,ran out of tokens,16384,233.41
+"Dory2.0 4B, 2 loops",1,2026-12-25,22,no,ran out of tokens,16384,230.12
+"Dory2.0 4B, 2 loops",1,2026-12-25,23,yes,solved,15550,193.65
+"Dory2.0 4B, 2 loops",1,2026-12-25,24,no,ran out of tokens,16384,214.5
+"Dory2.0 4B, 2 loops",1,2026-12-25,25,no,solved,9476,117.63
+"Dory2.0 4B, 2 loops",1,2026-12-25,26,no,ran out of tokens,16384,214.14
+"Dory2.0 4B, 2 loops",1,2026-12-25,27,no,wrong answer,13781,181.49
+"Dory2.0 4B, 2 loops",1,2026-12-25,28,no,solved,10324,129.94
+"Dory2.0 4B, 2 loops",1,2026-12-25,29,yes,wrong answer,8724,104.78
+"Dory2.0 4B, 2 loops",1,2026-12-25,30,no,wrong answer,10471,125.72
+"Dory2.0 4B, 2 loops",1,2026-12-25,31,no,solved,5480,68.6
+"Dory2.0 4B, 2 loops",1,2026-12-25,32,no,ran out of tokens,16384,218.7
+"Dory2.0 4B, 2 loops",1,2026-12-25,33,no,ran out of tokens,16384,213.13
+"Dory2.0 4B, 2 loops",1,2026-12-25,34,no,ran out of tokens,16384,209.31
+"Dory2.0 4B, 2 loops",1,2026-12-25,35,yes,ran out of tokens,16384,206.59
+"Dory2.0 4B, 2 loops",1,2026-12-25,36,no,wrong answer,12981,161.47
+"Dory2.0 4B, 2 loops",1,2026-12-25,37,no,solved,12632,162.62
+"Dory2.0 4B, 2 loops",1,2026-12-25,38,no,ran out of tokens,16384,232.46
+"Dory2.0 4B, 2 loops",1,2026-12-25,39,no,ran out of tokens,16384,233.78
+"Dory2.0 4B, 2 loops",1,2026-12-25,40,no,solved,9179,119.03
+"Dory2.0 4B, 2 loops",1,2026-12-25,41,yes,ran out of tokens,16384,215.9
+"Dory2.0 4B, 2 loops",1,2026-12-25,42,no,ran out of tokens,16384,239.55
+"Dory2.0 4B, 2 loops",1,2026-12-25,43,no,solved,9349,120.03
+"Dory2.0 4B, 2 loops",1,2026-12-25,44,no,ran out of tokens,16384,205.16
+"Dory2.0 4B, 2 loops",1,2026-12-25,45,no,ran out of tokens,16384,225.63
+"Dory2.0 4B, 2 loops",1,2026-12-25,46,no,solved,13934,187.46
+"Dory2.0 4B, 2 loops",1,2026-12-25,47,yes,ran out of tokens,16384,226.87
+"Dory2.0 4B, 2 loops",1,2026-12-25,48,no,wrong answer,12147,158.82
+"Dory2.0 4B, 2 loops",1,2026-12-25,49,no,ran out of tokens,16384,232.86
+"Dory2.0 4B, 2 loops",1,2026-12-25,50,no,ran out of tokens,16384,224.41
+"Dory2.0 4B, 2 loops",1,2026-12-25,51,no,solved,5044,59.27
+"Dory2.0 4B, 2 loops",1,2026-12-25,52,no,ran out of tokens,16384,228.27
+"Dory2.0 4B, 2 loops",1,2026-12-25,53,yes,solved,5044,59.02
+"Dory2.0 4B, 2 loops",1,2026-12-25,54,no,solved,12520,159.78
+"Dory2.0 4B, 2 loops",1,2026-12-25,55,no,solved,9368,114.9

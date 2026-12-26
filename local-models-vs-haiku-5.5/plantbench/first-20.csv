@@ -1,0 +1,121 @@
+model,date,task,result,bugs_fixed,bugs_total,broke_existing_tests,answer_problem,thinking_cut_off,output_tokens,seconds
+"Claude Haiku 5.5, medium effort",2026-12-24,1,solved,3,3,no,,,4626,
+"Claude Haiku 5.5, medium effort",2026-12-24,2,solved,3,3,no,,,3651,
+"Claude Haiku 5.5, medium effort",2026-12-24,3,solved,3,3,no,,,16352,
+"Claude Haiku 5.5, medium effort",2026-12-24,4,solved,3,3,no,,,3715,
+"Claude Haiku 5.5, medium effort",2026-12-24,5,solved,3,3,no,,,15231,
+"Claude Haiku 5.5, medium effort",2026-12-24,6,solved,3,3,no,,,10266,
+"Claude Haiku 5.5, medium effort",2026-12-24,7,solved,3,3,no,,,24059,
+"Claude Haiku 5.5, medium effort",2026-12-24,8,solved,3,3,no,,,5714,
+"Claude Haiku 5.5, medium effort",2026-12-24,9,solved,3,3,no,,,3608,
+"Claude Haiku 5.5, medium effort",2026-12-24,10,solved,3,3,no,,,4596,
+"Claude Haiku 5.5, medium effort",2026-12-24,11,solved,3,3,no,,,8404,
+"Claude Haiku 5.5, medium effort",2026-12-24,12,solved,3,3,no,,,4470,
+"Claude Haiku 5.5, medium effort",2026-12-24,13,solved,3,3,no,,,4124,
+"Claude Haiku 5.5, medium effort",2026-12-24,14,solved,3,3,no,,,11610,
+"Claude Haiku 5.5, medium effort",2026-12-24,15,solved,3,3,no,,,3595,
+"Claude Haiku 5.5, medium effort",2026-12-24,16,not solved,2,3,yes,,,30022,
+"Claude Haiku 5.5, medium effort",2026-12-24,17,solved,3,3,no,,,10119,
+"Claude Haiku 5.5, medium effort",2026-12-24,18,solved,3,3,no,,,4090,
+"Claude Haiku 5.5, medium effort",2026-12-24,19,solved,3,3,no,,,9676,
+"Claude Haiku 5.5, medium effort",2026-12-24,20,solved,3,3,no,,,9647,
+"Claude Haiku 5.5, low effort",2026-12-25,1,solved,3,3,no,,,4716,
+"Claude Haiku 5.5, low effort",2026-12-25,2,solved,3,3,no,,,2214,
+"Claude Haiku 5.5, low effort",2026-12-25,3,solved,3,3,no,,,6691,
+"Claude Haiku 5.5, low effort",2026-12-25,4,solved,3,3,no,,,3625,
+"Claude Haiku 5.5, low effort",2026-12-25,5,solved,3,3,no,,,10607,
+"Claude Haiku 5.5, low effort",2026-12-25,6,solved,3,3,no,,,15799,
+"Claude Haiku 5.5, low effort",2026-12-25,7,solved,3,3,no,,,9957,
+"Claude Haiku 5.5, low effort",2026-12-25,8,solved,3,3,no,,,5844,
+"Claude Haiku 5.5, low effort",2026-12-25,9,solved,3,3,no,,,3170,
+"Claude Haiku 5.5, low effort",2026-12-25,10,solved,3,3,no,,,2451,
+"Claude Haiku 5.5, low effort",2026-12-25,11,solved,3,3,no,,,5598,
+"Claude Haiku 5.5, low effort",2026-12-25,12,solved,3,3,no,,,2228,
+"Claude Haiku 5.5, low effort",2026-12-25,13,solved,3,3,no,,,4357,
+"Claude Haiku 5.5, low effort",2026-12-25,14,solved,3,3,no,,,9942,
+"Claude Haiku 5.5, low effort",2026-12-25,15,solved,3,3,no,,,3167,
+"Claude Haiku 5.5, low effort",2026-12-25,16,not solved,1,3,yes,,,17581,
+"Claude Haiku 5.5, low effort",2026-12-25,17,solved,3,3,no,,,4958,
+"Claude Haiku 5.5, low effort",2026-12-25,18,solved,3,3,no,,,3660,
+"Claude Haiku 5.5, low effort",2026-12-25,19,solved,3,3,no,,,6817,
+"Claude Haiku 5.5, low effort",2026-12-25,20,solved,3,3,no,,,5717,
+NemoChonk Ultra,2026-12-24,1,solved,3,3,no,,no,6751,228.28
+NemoChonk Ultra,2026-12-24,2,solved,3,3,no,,no,6145,200.95
+NemoChonk Ultra,2026-12-24,3,solved,3,3,no,,yes,12690,406.8
+NemoChonk Ultra,2026-12-24,4,solved,3,3,no,,no,4146,140.35
+NemoChonk Ultra,2026-12-24,5,solved,3,3,no,,no,10375,334.21
+NemoChonk Ultra,2026-12-24,6,solved,3,3,no,,yes,12650,402.05
+NemoChonk Ultra,2026-12-24,7,solved,3,3,no,,no,8861,278.28
+NemoChonk Ultra,2026-12-24,8,solved,3,3,no,,no,5463,182.95
+NemoChonk Ultra,2026-12-24,9,solved,3,3,no,,no,5468,178.1
+NemoChonk Ultra,2026-12-24,10,solved,3,3,no,,no,2270,79.1
+NemoChonk Ultra,2026-12-24,11,solved,3,3,no,,no,9404,309.5
+NemoChonk Ultra,2026-12-24,12,solved,3,3,no,,no,6844,227.81
+NemoChonk Ultra,2026-12-24,13,solved,3,3,no,,no,6987,235.68
+NemoChonk Ultra,2026-12-24,14,not solved,0,3,no,edit didn't fit the file,yes,12561,410.17
+NemoChonk Ultra,2026-12-24,15,solved,3,3,no,,no,5406,181.92
+NemoChonk Ultra,2026-12-24,16,not solved,2,3,yes,,yes,12731,394.84
+NemoChonk Ultra,2026-12-24,17,not solved,3,3,yes,,no,8295,279.85
+NemoChonk Ultra,2026-12-24,18,solved,3,3,no,,no,4845,156.23
+NemoChonk Ultra,2026-12-24,19,solved,3,3,no,,yes,12656,407.68
+NemoChonk Ultra,2026-12-24,20,solved,3,3,no,,yes,12572,410.1
+Muse Glimmer 1.5 30B,2026-12-24,1,solved,3,3,no,,no,4961,229.61
+Muse Glimmer 1.5 30B,2026-12-24,2,solved,3,3,no,,no,3694,168.78
+Muse Glimmer 1.5 30B,2026-12-24,3,solved,3,3,no,,yes,12749,565.64
+Muse Glimmer 1.5 30B,2026-12-24,4,solved,3,3,no,,no,3768,173.04
+Muse Glimmer 1.5 30B,2026-12-24,5,solved,3,3,no,,no,9439,416.47
+Muse Glimmer 1.5 30B,2026-12-24,6,solved,3,3,no,,no,8161,361.81
+Muse Glimmer 1.5 30B,2026-12-24,7,not solved,2,3,no,,yes,12811,574.95
+Muse Glimmer 1.5 30B,2026-12-24,8,solved,3,3,no,,no,9333,413.26
+Muse Glimmer 1.5 30B,2026-12-24,9,solved,3,3,no,,no,4495,203.77
+Muse Glimmer 1.5 30B,2026-12-24,10,solved,3,3,no,,no,2978,138.21
+Muse Glimmer 1.5 30B,2026-12-24,11,solved,3,3,no,,no,9723,428.07
+Muse Glimmer 1.5 30B,2026-12-24,12,solved,3,3,no,,no,5313,244.35
+Muse Glimmer 1.5 30B,2026-12-24,13,solved,3,3,no,,no,6719,299.61
+Muse Glimmer 1.5 30B,2026-12-24,14,solved,3,3,no,,yes,12744,561.95
+Muse Glimmer 1.5 30B,2026-12-24,15,solved,3,3,no,,no,4238,191.02
+Muse Glimmer 1.5 30B,2026-12-24,16,not solved,2,3,yes,,yes,12654,562.16
+Muse Glimmer 1.5 30B,2026-12-24,17,solved,3,3,no,,no,5096,242.45
+Muse Glimmer 1.5 30B,2026-12-24,18,solved,3,3,no,,no,7601,340.42
+Muse Glimmer 1.5 30B,2026-12-24,19,not solved,0,3,no,edit didn't fit the file,no,7906,358.58
+Muse Glimmer 1.5 30B,2026-12-24,20,solved,3,3,no,,no,10013,447.45
+Qwen4 35B-A3B,2026-12-24,2,solved,3,3,no,,yes,12813,160.3
+Qwen4 35B-A3B,2026-12-24,9,solved,3,3,no,,no,4863,61.94
+Qwen4 35B-A3B,2026-12-24,10,solved,3,3,no,,no,3126,43.02
+Qwen4 35B-A3B,2026-12-24,11,not solved,2,3,no,,yes,13414,158.3
+Qwen4 35B-A3B,2026-12-24,16,not solved,0,3,yes,,yes,13012,159.31
+Qwen4 35B-A3B,2026-12-24,18,solved,3,3,no,,no,7088,90.27
+Qwen4 35B-A3B,2026-12-24,12,solved,3,3,no,,no,11364,137.43
+Qwen4 35B-A3B,2026-12-24,14,not solved,0,3,no,edit didn't fit the file,yes,14959,176.68
+Qwen4 35B-A3B,2026-12-24,15,solved,3,3,no,,no,10561,129.16
+Qwen4 35B-A3B,2026-12-24,1,solved,3,3,no,,yes,13097,167.71
+Qwen4 35B-A3B,2026-12-24,3,not solved,0,3,yes,,yes,13365,157.91
+Qwen4 35B-A3B,2026-12-24,4,solved,3,3,no,,no,7056,90.53
+Qwen4 35B-A3B,2026-12-24,5,not solved,0,3,no,edit didn't fit the file,yes,14245,164.64
+Qwen4 35B-A3B,2026-12-24,6,not solved,1,3,yes,,yes,13798,172.03
+Qwen4 35B-A3B,2026-12-24,7,not solved,1,3,yes,,yes,13182,159.66
+Qwen4 35B-A3B,2026-12-24,8,not solved,1,3,no,,yes,13148,158.2
+Qwen4 35B-A3B,2026-12-24,13,not solved,2,3,yes,,yes,13080,152.0
+Qwen4 35B-A3B,2026-12-24,17,not solved,2,3,yes,,yes,13032,173.47
+Qwen4 35B-A3B,2026-12-24,19,not solved,2,3,yes,,yes,13733,163.55
+Qwen4 35B-A3B,2026-12-24,20,not solved,1,3,yes,,yes,12765,159.72
+"Dory2.0 4B, 2 loops",2026-12-25,1,not solved,0,3,no,edit didn't fit the file,yes,13210,274.52
+"Dory2.0 4B, 2 loops",2026-12-25,2,not solved,1,3,no,,yes,12868,261.76
+"Dory2.0 4B, 2 loops",2026-12-25,3,not solved,2,3,yes,,yes,14547,303.21
+"Dory2.0 4B, 2 loops",2026-12-25,4,not solved,0,3,no,edit didn't fit the file,yes,13914,285.01
+"Dory2.0 4B, 2 loops",2026-12-25,5,not solved,0,3,no,edit didn't fit the file,yes,15069,306.69
+"Dory2.0 4B, 2 loops",2026-12-25,6,not solved,0,3,no,edit didn't fit the file,yes,12632,256.92
+"Dory2.0 4B, 2 loops",2026-12-25,7,not solved,1,3,yes,,yes,14600,310.1
+"Dory2.0 4B, 2 loops",2026-12-25,8,not solved,0,3,no,ran out of tokens,yes,16384,335.21
+"Dory2.0 4B, 2 loops",2026-12-25,9,not solved,2,3,yes,,yes,14425,295.32
+"Dory2.0 4B, 2 loops",2026-12-25,10,not solved,0,3,no,edit didn't fit the file,yes,13084,265.3
+"Dory2.0 4B, 2 loops",2026-12-25,11,not solved,0,3,no,edit didn't fit the file,yes,13282,267.92
+"Dory2.0 4B, 2 loops",2026-12-25,12,not solved,0,3,no,edit didn't fit the file,yes,13019,270.99
+"Dory2.0 4B, 2 loops",2026-12-25,13,not solved,0,3,no,ran out of tokens,yes,16384,334.79
+"Dory2.0 4B, 2 loops",2026-12-25,14,not solved,0,3,no,no usable edit,yes,14013,287.96
+"Dory2.0 4B, 2 loops",2026-12-25,15,not solved,0,3,no,ran out of tokens,yes,16384,332.72
+"Dory2.0 4B, 2 loops",2026-12-25,16,not solved,0,3,no,ran out of tokens,yes,16384,338.4
+"Dory2.0 4B, 2 loops",2026-12-25,17,not solved,0,3,no,ran out of tokens,yes,16384,349.78
+"Dory2.0 4B, 2 loops",2026-12-25,18,not solved,0,3,no,edit didn't fit the file,yes,12833,266.26
+"Dory2.0 4B, 2 loops",2026-12-25,19,not solved,0,3,no,edit didn't fit the file,yes,14120,296.69
+"Dory2.0 4B, 2 loops",2026-12-25,20,not solved,1,3,yes,,yes,13105,270.94

@@ -1,0 +1,87 @@
+[strata] sampling defaults from the config: temperature=1.0, top_p=0.95, top_k=64
+loading the model (the first start takes a minute or two) ...
+[strata] starting the engine: reading the model's weights ...
+[strata] thinking level: high (reasoning_effort in the config; a request, or the Chat settings shared with other apps, can set its own)
+ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 32768 tokens)
+       open http://127.0.0.1:8080/ in a browser to chat; close this window to stop the model
+[strata] thinking: 4 of max 16 tokens, 16.0 tok/s, 1 s
+[strata] done: 16 tokens in 1 s (27.5 tok/s) (length, cancel=False) [request fcb948a10155, 2026-12-25 08:24:09]
+[strata] reading the prompt: 650 of 2,687 tokens, 1 s so far
+[strata] reading the prompt: 1,162 of 2,687 tokens, 3 s so far
+[strata] reading the prompt: 1,674 of 2,687 tokens, 4 s so far
+[strata] reading the prompt: 2,186 of 2,687 tokens, 6 s so far
+[strata] reading the prompt: 2,687 of 2,687 tokens, 7 s so far
+[strata] thinking: 27 of max 400 tokens, 26.5 tok/s, 8 s
+[strata] thinking: 53 of max 400 tokens, 26.0 tok/s, 9 s
+[strata] thinking: 79 of max 400 tokens, 25.9 tok/s, 10 s
+[strata] thinking: 105 of max 400 tokens, 25.8 tok/s, 11 s
+[strata] thinking: 131 of max 400 tokens, 25.8 tok/s, 12 s
+[strata] thinking: 157 of max 400 tokens, 25.8 tok/s, 13 s
+[strata] thinking: 183 of max 400 tokens, 25.8 tok/s, 14 s
+[strata] thinking: 209 of max 400 tokens, 25.7 tok/s, 15 s
+[strata] thinking: 235 of max 400 tokens, 25.7 tok/s, 16 s
+[strata] thinking: 261 of max 400 tokens, 25.7 tok/s, 17 s
+[strata] thinking: 287 of max 400 tokens, 25.7 tok/s, 18 s
+[strata] thinking: 313 of max 400 tokens, 25.7 tok/s, 19 s
+[strata] thinking: 339 of max 400 tokens, 25.7 tok/s, 20 s
+[strata] thinking: 365 of max 400 tokens, 25.7 tok/s, 21 s
+[strata] thinking: 391 of max 400 tokens, 25.7 tok/s, 22 s
+[strata] done: 400 tokens in 23 s (25.7 tok/s) (length, cancel=False) [request c4b016f903e1, 2026-12-25 08:24:32]
+[strata] reading the prompt: 512 of 2,687 tokens, 1 s so far
+[strata] reading the prompt: 1,024 of 2,687 tokens, 3 s so far
+[strata] reading the prompt: 1,536 of 2,687 tokens, 4 s so far
+[strata] reading the prompt: 2,048 of 2,687 tokens, 6 s so far
+[strata] reading the prompt: 2,560 of 2,687 tokens, 7 s so far
+[strata] thinking: 13 of max 400 tokens, 27.4 tok/s, 8 s
+[strata] thinking: 39 of max 400 tokens, 26.0 tok/s, 9 s
+[strata] thinking: 65 of max 400 tokens, 25.8 tok/s, 10 s
+[strata] thinking: 91 of max 400 tokens, 25.7 tok/s, 11 s
+[strata] thinking: 117 of max 400 tokens, 25.6 tok/s, 12 s
+[strata] thinking: 143 of max 400 tokens, 25.6 tok/s, 13 s
+[strata] thinking: 169 of max 400 tokens, 25.5 tok/s, 14 s
+[strata] thinking: 195 of max 400 tokens, 25.5 tok/s, 15 s
+[strata] thinking: 221 of max 400 tokens, 25.5 tok/s, 16 s
+[strata] thinking: 247 of max 400 tokens, 25.5 tok/s, 17 s
+[strata] thinking: 273 of max 400 tokens, 25.5 tok/s, 18 s
+[strata] thinking: 299 of max 400 tokens, 25.4 tok/s, 20 s
+[strata] thinking: 325 of max 400 tokens, 25.4 tok/s, 21 s
+[strata] thinking: 351 of max 400 tokens, 25.4 tok/s, 22 s
+[strata] thinking: 377 of max 400 tokens, 25.4 tok/s, 23 s
+[strata] done: 400 tokens in 24 s (25.4 tok/s) (length, cancel=False) [request 3d6bc8da517b, 2026-12-25 08:24:55]
+[strata] reading the prompt: 512 of 611 tokens, 1 s so far
+[strata] thinking: 13 of max 900 tokens, 27.6 tok/s, 2 s
+[strata] thinking: 39 of max 900 tokens, 26.3 tok/s, 3 s
+[strata] thinking: 65 of max 900 tokens, 26.1 tok/s, 4 s
+[strata] thinking: 91 of max 900 tokens, 25.9 tok/s, 5 s
+[strata] thinking: 117 of max 900 tokens, 25.9 tok/s, 6 s
+[strata] thinking: 143 of max 900 tokens, 25.8 tok/s, 8 s
+[strata] thinking: 169 of max 900 tokens, 25.8 tok/s, 9 s
+[strata] thinking: 195 of max 900 tokens, 25.8 tok/s, 10 s
+[strata] thinking: 221 of max 900 tokens, 25.8 tok/s, 11 s
+[strata] thinking: 247 of max 900 tokens, 25.8 tok/s, 12 s
+[strata] thinking: 273 of max 900 tokens, 25.8 tok/s, 13 s
+[strata] thinking: 299 of max 900 tokens, 25.7 tok/s, 14 s
+[strata] thinking: 325 of max 900 tokens, 25.7 tok/s, 15 s
+[strata] thinking: 351 of max 900 tokens, 25.7 tok/s, 16 s
+[strata] thinking: 377 of max 900 tokens, 25.8 tok/s, 17 s
+[strata] thinking: 403 of max 900 tokens, 25.8 tok/s, 18 s
+[strata] thinking: 429 of max 900 tokens, 25.8 tok/s, 19 s
+[strata] thinking: 455 of max 900 tokens, 25.8 tok/s, 20 s
+[strata] thinking: 481 of max 900 tokens, 25.8 tok/s, 21 s
+[strata] thinking: 507 of max 900 tokens, 25.8 tok/s, 22 s
+[strata] thinking: 533 of max 900 tokens, 25.8 tok/s, 23 s
+[strata] thinking: 559 of max 900 tokens, 25.8 tok/s, 24 s
+[strata] thinking: 585 of max 900 tokens, 25.8 tok/s, 25 s
+[strata] thinking: 611 of max 900 tokens, 25.8 tok/s, 26 s
+[strata] thinking: 637 of max 900 tokens, 25.8 tok/s, 27 s
+[strata] thinking: 663 of max 900 tokens, 25.8 tok/s, 28 s
+[strata] thinking: 689 of max 900 tokens, 25.8 tok/s, 29 s
+[strata] thinking: 715 of max 900 tokens, 25.8 tok/s, 30 s
+[strata] thinking: 741 of max 900 tokens, 25.8 tok/s, 31 s
+[strata] thinking: 767 of max 900 tokens, 25.8 tok/s, 32 s
+[strata] thinking: 793 of max 900 tokens, 25.8 tok/s, 33 s
+[strata] thinking: 819 of max 900 tokens, 25.8 tok/s, 34 s
+[strata] thinking: 845 of max 900 tokens, 25.8 tok/s, 35 s
+[strata] thinking: 871 of max 900 tokens, 25.7 tok/s, 36 s
+[strata] thinking: 897 of max 900 tokens, 25.7 tok/s, 37 s
+[strata] done: 900 tokens in 37 s (25.7 tok/s) (length, cancel=False) [request 07236505543e, 2026-12-25 08:25:32]

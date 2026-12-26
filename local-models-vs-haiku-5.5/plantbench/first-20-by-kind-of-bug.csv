@@ -1,0 +1,25 @@
+model,kind_of_bug,fixed,total
+"Claude Haiku 5.5, medium effort",Maths and statistics,11,11
+"Claude Haiku 5.5, medium effort",Memory over time,16,16
+"Claude Haiku 5.5, medium effort",Dates and missing data,16,16
+"Claude Haiku 5.5, medium effort",Conditions and edge cases,16,17
+"Claude Haiku 5.5, low effort",Maths and statistics,11,11
+"Claude Haiku 5.5, low effort",Memory over time,16,16
+"Claude Haiku 5.5, low effort",Dates and missing data,16,16
+"Claude Haiku 5.5, low effort",Conditions and edge cases,15,17
+NemoChonk Ultra,Maths and statistics,11,11
+NemoChonk Ultra,Memory over time,15,16
+NemoChonk Ultra,Dates and missing data,15,16
+NemoChonk Ultra,Conditions and edge cases,15,17
+Muse Glimmer 1.5 30B,Maths and statistics,10,11
+Muse Glimmer 1.5 30B,Memory over time,16,16
+Muse Glimmer 1.5 30B,Dates and missing data,15,16
+Muse Glimmer 1.5 30B,Conditions and edge cases,14,17
+Qwen4 35B-A3B,Maths and statistics,3,11
+Qwen4 35B-A3B,Memory over time,12,16
+Qwen4 35B-A3B,Dates and missing data,11,16
+Qwen4 35B-A3B,Conditions and edge cases,10,17
+"Dory2.0 4B, 2 loops",Maths and statistics,3,11
+"Dory2.0 4B, 2 loops",Memory over time,1,16
+"Dory2.0 4B, 2 loops",Dates and missing data,2,16
+"Dory2.0 4B, 2 loops",Conditions and edge cases,1,17

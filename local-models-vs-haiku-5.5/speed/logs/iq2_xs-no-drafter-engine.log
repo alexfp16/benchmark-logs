@@ -1,0 +1,4 @@
+[strata] 2026-12-25 08:23:58 engine started: %LOCALAPPDATA%/Strata\components\shapes\glimmer\engine\0.1.93-windows-x86_64-cuda-cuda13\strata-glimmer.exe --serve --model models\glimmer\Muse-Glimmer-1.5-30B-GSQ-RCO-IQ2_XS.gguf --ctx 32768 --parallel 1 --kv auto
+[glimmer] sm86_tiled: 0 Q4_K + 0 Q6_K + 7 Q3_K + 20 Q2_K + 0 IQ4_XS (1.10 GiB, +0.0 MiB) in 294 ms
+[glimmer] ready: arch=ampere kv_global=fp16(res=13/13,host_mib=0.0) kv_swa=fp16 ctx=32768 parallel=1 chunk=256 swa_ring=2304 draft=0(host_sel=0,ring=0) suffix=1 fp8_pf=0 nvfp4_pf=0 tile_mib=64 bp_head=0 gpu_emb=1 cpu_ffn=0/0 paged_pages=0
+rank 0 device bytes 9032006668 (8.41 GiB)
