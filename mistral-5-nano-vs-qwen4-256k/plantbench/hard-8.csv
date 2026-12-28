@@ -1,0 +1,25 @@
+model,token_limit,run,date,task,result,bugs_fixed,bugs_total,broke_existing_tests,answer_problem,thinking_cut_off,output_tokens,seconds
+Nano Ultra,16384,1,2026-12-25,1,solved,3,3,no,,yes,13184,437.82
+Nano Ultra,16384,1,2026-12-25,2,not solved,2,3,yes,,yes,12627,401.92
+Nano Ultra,16384,1,2026-12-25,3,solved,3,3,no,,no,12408,422.02
+Nano Ultra,16384,1,2026-12-25,4,not solved,0,3,no,edit didn't fit the file,yes,12606,440.7
+Nano Ultra,16384,1,2026-12-25,5,not solved,1,3,yes,,yes,13196,420.45
+Nano Ultra,16384,1,2026-12-25,6,not solved,2,3,yes,,yes,12554,391.27
+Nano Ultra,16384,1,2026-12-25,7,not solved,3,3,yes,,yes,12668,400.76
+Nano Ultra,16384,1,2026-12-25,8,not solved,1,3,yes,,yes,13017,434.75
+Nano IQ2_S,16384,1,2026-12-27,1,not solved,2,3,yes,,yes,13023,270.95
+Nano IQ2_S,16384,1,2026-12-27,2,not solved,2,3,yes,,yes,12639,256.74
+Nano IQ2_S,16384,1,2026-12-27,3,solved,3,3,no,,yes,12798,270.65
+Nano IQ2_S,16384,1,2026-12-27,4,not solved,0,3,no,edit didn't fit the file,yes,12644,277.09
+Nano IQ2_S,16384,1,2026-12-27,5,not solved,0,3,yes,,yes,12682,257.74
+Nano IQ2_S,16384,1,2026-12-27,6,not solved,2,3,yes,,yes,12553,250.62
+Nano IQ2_S,16384,1,2026-12-27,7,not solved,1,3,no,,yes,12705,256.76
+Nano IQ2_S,16384,1,2026-12-27,8,solved,3,3,no,,yes,13317,278.59
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-25,1,not solved,1,3,yes,,yes,13713,158.32
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-25,2,not solved,2,3,yes,,yes,13234,159.52
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-25,3,not solved,1,3,yes,,yes,12542,148.2
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-25,4,not solved,0,3,yes,,yes,13600,163.46
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-25,5,not solved,1,3,yes,,yes,12574,140.37
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-25,6,not solved,0,3,no,edit didn't fit the file,yes,14702,159.41
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-25,7,not solved,0,3,yes,,yes,13027,148.55
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-25,8,not solved,1,3,yes,,yes,13419,152.24

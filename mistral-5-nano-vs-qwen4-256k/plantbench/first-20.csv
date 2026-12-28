@@ -1,0 +1,121 @@
+model,token_limit,run,date,task,result,bugs_fixed,bugs_total,broke_existing_tests,answer_problem,thinking_cut_off,output_tokens,seconds
+Nano Ultra,16384,1,2026-12-24,1,solved,3,3,no,,no,6751,228.28
+Nano Ultra,16384,1,2026-12-24,2,solved,3,3,no,,no,6145,200.95
+Nano Ultra,16384,1,2026-12-24,3,solved,3,3,no,,yes,12690,406.8
+Nano Ultra,16384,1,2026-12-24,4,solved,3,3,no,,no,4146,140.35
+Nano Ultra,16384,1,2026-12-24,5,solved,3,3,no,,no,10375,334.21
+Nano Ultra,16384,1,2026-12-24,6,solved,3,3,no,,yes,12650,402.05
+Nano Ultra,16384,1,2026-12-24,7,solved,3,3,no,,no,8861,278.28
+Nano Ultra,16384,1,2026-12-24,8,solved,3,3,no,,no,5463,182.95
+Nano Ultra,16384,1,2026-12-24,9,solved,3,3,no,,no,5468,178.1
+Nano Ultra,16384,1,2026-12-24,10,solved,3,3,no,,no,2270,79.1
+Nano Ultra,16384,1,2026-12-24,11,solved,3,3,no,,no,9404,309.5
+Nano Ultra,16384,1,2026-12-24,12,solved,3,3,no,,no,6844,227.81
+Nano Ultra,16384,1,2026-12-24,13,solved,3,3,no,,no,6987,235.68
+Nano Ultra,16384,1,2026-12-24,14,not solved,0,3,no,edit didn't fit the file,yes,12561,410.17
+Nano Ultra,16384,1,2026-12-24,15,solved,3,3,no,,no,5406,181.92
+Nano Ultra,16384,1,2026-12-24,16,not solved,2,3,yes,,yes,12731,394.84
+Nano Ultra,16384,1,2026-12-24,17,not solved,3,3,yes,,no,8295,279.85
+Nano Ultra,16384,1,2026-12-24,18,solved,3,3,no,,no,4845,156.23
+Nano Ultra,16384,1,2026-12-24,19,solved,3,3,no,,yes,12656,407.68
+Nano Ultra,16384,1,2026-12-24,20,solved,3,3,no,,yes,12572,410.1
+Nano IQ2_S,16384,1,2026-12-27,1,solved,3,3,no,,no,12393,261.39
+Nano IQ2_S,16384,1,2026-12-27,2,not solved,0,3,no,edit didn't fit the file,no,7529,158.25
+Nano IQ2_S,16384,1,2026-12-27,3,solved,3,3,no,,no,11748,245.01
+Nano IQ2_S,16384,1,2026-12-27,4,solved,3,3,no,,no,3853,82.07
+Nano IQ2_S,16384,1,2026-12-27,5,solved,3,3,no,,yes,12757,263.17
+Nano IQ2_S,16384,1,2026-12-27,6,not solved,2,3,yes,,yes,12862,268.04
+Nano IQ2_S,16384,1,2026-12-27,7,solved,3,3,no,,yes,12549,256.72
+Nano IQ2_S,16384,1,2026-12-27,8,not solved,1,3,yes,,no,11336,235.5
+Nano IQ2_S,16384,1,2026-12-27,9,solved,3,3,no,,no,4632,100.65
+Nano IQ2_S,16384,1,2026-12-27,10,solved,3,3,no,,no,3329,73.24
+Nano IQ2_S,16384,1,2026-12-27,11,solved,3,3,no,,no,8392,176.53
+Nano IQ2_S,16384,1,2026-12-27,12,solved,3,3,no,,no,3579,81.28
+Nano IQ2_S,16384,1,2026-12-27,13,solved,3,3,no,,yes,12449,261.63
+Nano IQ2_S,16384,1,2026-12-27,14,not solved,0,3,no,edit didn't fit the file,yes,12560,275.41
+Nano IQ2_S,16384,1,2026-12-27,15,solved,3,3,no,,no,6038,127.77
+Nano IQ2_S,16384,1,2026-12-27,16,not solved,2,3,yes,,yes,12705,270.02
+Nano IQ2_S,16384,1,2026-12-27,17,solved,3,3,no,,no,9733,219.45
+Nano IQ2_S,16384,1,2026-12-27,18,not solved,0,3,no,edit didn't fit the file,no,7539,161.19
+Nano IQ2_S,16384,1,2026-12-27,19,solved,3,3,no,,no,8743,191.66
+Nano IQ2_S,16384,1,2026-12-27,20,solved,3,3,no,,no,8088,171.33
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,1,solved,3,3,no,,yes,13097,167.71
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,2,solved,3,3,no,,yes,12813,160.3
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,3,not solved,0,3,yes,,yes,13365,157.91
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,4,solved,3,3,no,,no,7056,90.53
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,5,not solved,0,3,no,edit didn't fit the file,yes,14245,164.64
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,6,not solved,1,3,yes,,yes,13798,172.03
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,7,not solved,1,3,yes,,yes,13182,159.66
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,8,not solved,1,3,no,,yes,13148,158.2
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,9,solved,3,3,no,,no,4863,61.94
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,10,solved,3,3,no,,no,3126,43.02
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,11,not solved,2,3,no,,yes,13414,158.3
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,12,solved,3,3,no,,no,11364,137.43
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,13,not solved,2,3,yes,,yes,13080,152.0
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,14,not solved,0,3,no,edit didn't fit the file,yes,14959,176.68
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,15,solved,3,3,no,,no,10561,129.16
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,16,not solved,0,3,yes,,yes,13012,159.31
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,17,not solved,2,3,yes,,yes,13032,173.47
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,18,solved,3,3,no,,no,7088,90.27
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,19,not solved,2,3,yes,,yes,13733,163.55
+Qwen4 UD-Q4_K_XL,16384,1,2026-12-24,20,not solved,1,3,yes,,yes,12765,159.72
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,1,solved,3,3,no,,no,6803,85.94
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,2,solved,3,3,no,,no,9675,117.42
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,3,not solved,0,3,no,edit didn't fit the file,yes,13321,147.9
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,4,solved,3,3,no,,yes,13324,148.51
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,5,not solved,0,3,no,edit didn't fit the file,yes,13495,151.7
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,6,solved,3,3,no,,yes,13084,156.17
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,7,not solved,0,3,yes,,yes,13067,158.03
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,8,not solved,0,3,no,edit didn't fit the file,yes,13845,176.83
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,9,solved,3,3,no,,no,8853,109.17
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,10,solved,3,3,no,,no,4768,58.79
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,11,solved,3,3,no,,yes,12827,146.51
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,12,solved,3,3,no,,no,5850,74.06
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,13,not solved,1,3,yes,,yes,12925,151.37
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,14,not solved,0,3,no,edit didn't fit the file,yes,12775,156.5
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,15,solved,3,3,no,,no,12043,144.02
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,16,not solved,0,3,no,edit didn't fit the file,yes,13784,161.44
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,17,not solved,0,3,yes,,yes,13058,151.26
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,18,solved,3,3,no,,no,4534,55.64
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,19,not solved,2,3,yes,,yes,13045,154.04
+Qwen4 UD-Q4_K_XL,16384,2,2026-12-27,20,not solved,1,3,yes,,yes,13490,160.03
+Nano IQ2_S,32768,1,2026-12-27,1,solved,3,3,no,,no,13699,283.25
+Nano IQ2_S,32768,1,2026-12-27,2,solved,3,3,no,,no,8224,169.92
+Nano IQ2_S,32768,1,2026-12-27,3,solved,3,3,no,,no,16803,344.48
+Nano IQ2_S,32768,1,2026-12-27,4,solved,3,3,no,,no,4029,85.06
+Nano IQ2_S,32768,1,2026-12-27,5,solved,3,3,no,,no,14005,280.83
+Nano IQ2_S,32768,1,2026-12-27,6,solved,3,3,no,,no,15205,304.25
+Nano IQ2_S,32768,1,2026-12-27,7,solved,3,3,no,,no,14365,292.31
+Nano IQ2_S,32768,1,2026-12-27,8,solved,3,3,no,,no,11421,233.08
+Nano IQ2_S,32768,1,2026-12-27,9,solved,3,3,no,,no,7156,147.08
+Nano IQ2_S,32768,1,2026-12-27,10,solved,3,3,no,,no,2820,62.2
+Nano IQ2_S,32768,1,2026-12-27,11,solved,3,3,no,,no,8505,172.67
+Nano IQ2_S,32768,1,2026-12-27,12,solved,3,3,no,,no,8056,173.49
+Nano IQ2_S,32768,1,2026-12-27,13,solved,3,3,no,,no,8025,164.65
+Nano IQ2_S,32768,1,2026-12-27,14,solved,3,3,no,,no,12739,264.31
+Nano IQ2_S,32768,1,2026-12-27,15,solved,3,3,no,,no,4455,94.16
+Nano IQ2_S,32768,1,2026-12-27,16,not solved,2,3,yes,,yes,25012,506.54
+Nano IQ2_S,32768,1,2026-12-27,17,solved,3,3,no,,no,9693,215.95
+Nano IQ2_S,32768,1,2026-12-27,18,solved,3,3,no,,no,6296,130.17
+Nano IQ2_S,32768,1,2026-12-27,19,solved,3,3,no,,no,10858,228.22
+Nano IQ2_S,32768,1,2026-12-27,20,solved,3,3,no,,no,11758,243.56
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,1,solved,3,3,no,,yes,25215,303.74
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,2,solved,3,3,no,,no,8071,98.15
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,3,not solved,2,3,yes,,yes,26092,284.02
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,4,solved,3,3,no,,no,4559,55.87
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,5,not solved,0,3,yes,,yes,25957,286.98
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,6,solved,3,3,no,,no,21946,256.45
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,7,not solved,2,3,yes,,yes,25435,280.73
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,8,not solved,1,3,yes,,yes,25683,307.19
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,9,solved,3,3,no,,no,5139,62.75
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,10,solved,3,3,no,,no,4611,56.63
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,11,solved,3,3,no,,yes,25462,292.9
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,12,solved,3,3,no,,no,1908,28.05
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,13,solved,3,3,no,,yes,25145,287.01
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,14,solved,3,3,no,,yes,25256,304.08
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,15,solved,3,3,no,,no,12426,147.02
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,16,not solved,1,3,yes,,yes,26782,317.57
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,17,not solved,2,3,yes,,yes,25452,301.31
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,18,solved,3,3,no,,no,8087,96.56
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,19,not solved,2,3,yes,,yes,26326,303.88
+Qwen4 UD-Q4_K_XL,32768,1,2026-12-27,20,solved,3,3,no,,yes,25541,305.44

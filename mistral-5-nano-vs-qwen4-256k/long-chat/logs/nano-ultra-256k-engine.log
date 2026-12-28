@@ -1,0 +1,81 @@
+[strata] 2026-12-27 18:21:17 engine started: %LOCALAPPDATA%/Strata\components\shapes\nemochonk\engine\0.1.96-windows-x86_64-cuda-cuda13\strata-nemochonk.exe --serve --model models\nemochonk\NemoChonk-Nano-95B-A7B-Ultra.strata --ctx 262144 --ram-gib 42.22
+[ncx] elastic KV ON (granule 2.0 MiB, ctx=262144, kv=bf16)
+[ncx] routing prior: Section 2 strp_prior_f32
+[ncx] Section 1 (4.95 GiB) read sequentially in 2.2s
+[ncx] ARCH NVIDIA GeForce RTX 3060: sm_86, 28 SMs, L2 2 MiB, VRAM 12.0 GiB (discrete) -> class Ampere, table: RTX 3090 sm_86 (82 SMs, 6 MiB L2, PCIe4 x16) nc-sm86 12-18 | w1 rows/warp 2, w2 passes 2, graphs on (T<=8), scratch 1/8 [16..128] slots, reserve 0.375 GiB, drafting default on, tmax 2048, experts int8 dp4a, int8 activations
+[ncx] PLAN: context 0.78 + trunk 4.33 + state 0.04 (kv_max 2.50 elastic) + scratch 1.26 + experts 4.99 (pool 1603) = 11.40 GiB of budget 11.77 GiB
+[ncx] trunk uploaded: 4.33 GiB in 3.4s
+[ncx] host link 13.0 GB/s (pinned H2D): CPU experts on (off at >= 18 GB/s)
+[ncx] CPU experts: 6 threads (avx2), misses of decode steps are computed in place from RAM; promotion after 2 misses
+[ncx] split miss policy: cpu_max_pinned=12 cpu_max_pageable=12 async_promo=on promo_budget=3 admit_margin=1.00
+[ncx] experts: POOL 1251 exact-size hot slots + 128 scratch x 3.19 MiB (4.29 GiB VRAM, elastic VMM), pinned RAM 42.21 GiB, pageable RAM 0.00 GiB, seeded 1251 hot experts in 32.9s
+[ncx] READY: trunk 4.33 GiB + experts 4.29 GiB (pool) + state 0.03 GiB; GPU used 11.03 GiB of 12.00 GiB (plan 11.40 GiB, delta -378 MiB); load 36.3s
+[ncx] serve: auto conversation cache = 1536 MiB (free RAM 6.3 GiB)
+[ncx] serve: speculative decode off (experts in VRAM 9%, expected hit mass 37%)
+[ncx] serve: host-RAM conversation cache ON (1536 MiB, 12 slots, min 1024 tokens)
+[kv] pos 16: mapped 0.047 GiB of 2.50 GiB reserved; device used 11.06 GiB
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 11.02 GiB
+[kv] pos 1745: mapped 0.047 GiB of 2.50 GiB reserved; device used 11.06 GiB
+[ncx] grouped prefill experts active on GPU0 (INT8 mma fused)
+[kv] pos 22309: mapped 0.234 GiB of 2.50 GiB reserved; device used 11.25 GiB
+[pp-pool] prefill chunk 4096 (super 20363, S=5, decode 2048): 1.54 GiB borrowed from 559 hot slots (559 evicted, 45%), 165 stg groups, 4 ms
+[pp-pool] + 64 staging slots (0.20 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 559 experts (0 reused untouched, zero copy), 0 ms issue (prefill 13.03s since begin)
+[pp-pool] PCIe during the prefill: 40.11 GiB of expert slabs uploaded in 13.03s = 3.08 GiB/s (3.31 GB/s) average, 13644 expert copies
+[kv] pos 40930: mapped 0.391 GiB of 2.50 GiB reserved; device used 11.42 GiB
+[pp-pool] prefill chunk 4096 (super 18440, S=5, decode 2048): 1.46 GiB borrowed from 533 hot slots (533 evicted, 43%), 165 stg groups, 4 ms
+[pp-pool] + 64 staging slots (0.20 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 533 experts (0 reused untouched, zero copy), 0 ms issue (prefill 12.10s since begin)
+[pp-pool] PCIe during the prefill: 40.03 GiB of expert slabs uploaded in 12.10s = 3.31 GiB/s (3.55 GB/s) average, 13618 expert copies
+[pp-pool] prefill chunk 4096 (super 4373, S=2, decode 2048): 0.87 GiB borrowed from 345 hot slots (345 evicted, 28%), 153 stg groups, 1 ms
+[pp-pool] + 64 staging slots (0.20 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 345 experts (0 reused untouched, zero copy), 0 ms issue (prefill 5.05s since begin)
+[pp-pool] PCIe during the prefill: 39.48 GiB of expert slabs uploaded in 5.05s = 7.82 GiB/s (8.40 GB/s) average, 13430 expert copies
+[kv] pos 49153: mapped 0.547 GiB of 2.50 GiB reserved; device used 11.54 GiB
+[kv] pos 68058: mapped 0.672 GiB of 2.50 GiB reserved; device used 11.66 GiB
+[pp-pool] prefill chunk 4096 (super 11742, S=3, decode 2048): 1.18 GiB borrowed from 444 hot slots (444 evicted, 35%), 157 stg groups, 3 ms
+[pp-pool] + 64 staging slots (0.20 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 444 experts (0 reused untouched, zero copy), 0 ms issue (prefill 8.83s since begin)
+[pp-pool] PCIe during the prefill: 39.74 GiB of expert slabs uploaded in 8.83s = 4.50 GiB/s (4.83 GB/s) average, 13529 expert copies
+[pp-pool] prefill chunk 4096 (super 9341, S=3, decode 2048): 1.08 GiB borrowed from 412 hot slots (412 evicted, 33%), 156 stg groups, 2 ms
+[pp-pool] + 64 staging slots (0.20 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 412 experts (0 reused untouched, zero copy), 0 ms issue (prefill 7.93s since begin)
+[pp-pool] PCIe during the prefill: 39.65 GiB of expert slabs uploaded in 7.93s = 5.00 GiB/s (5.37 GB/s) average, 13497 expert copies
+[kv] pos 77825: mapped 0.828 GiB of 2.50 GiB reserved; device used 11.81 GiB
+[kv] elastic pool shrink: hot slots 1251 -> 1228 (freed 0.059 GiB VRAM for KV growth)
+[kv] pos 98160: mapped 0.953 GiB of 2.50 GiB reserved; device used 11.89 GiB
+[pp-pool] prefill chunk 4096 (super 12347, S=4, decode 2048): 1.21 GiB borrowed from 452 hot slots (452 evicted, 37%), 159 stg groups, 3 ms
+[pp-pool] + 64 staging slots (0.20 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 452 experts (0 reused untouched, zero copy), 0 ms issue (prefill 10.30s since begin)
+[pp-pool] PCIe during the prefill: 39.86 GiB of expert slabs uploaded in 10.30s = 3.87 GiB/s (4.15 GB/s) average, 13560 expert copies
+[kv] elastic pool shrink: hot slots 1228 -> 1201 (freed 0.094 GiB VRAM for KV growth)
+[pp-pool] prefill chunk 4096 (super 4582, S=2, decode 2048): 0.88 GiB borrowed from 348 hot slots (348 evicted, 29%), 155 stg groups, 1 ms
+[pp-pool] + 64 staging slots (0.20 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 348 experts (0 reused untouched, zero copy), 0 ms issue (prefill 5.45s since begin)
+[pp-pool] PCIe during the prefill: 39.63 GiB of expert slabs uploaded in 5.45s = 7.27 GiB/s (7.81 GB/s) average, 13483 expert copies
+[kv] elastic pool shrink: hot slots 1201 -> 1180 (freed 0.062 GiB VRAM for KV growth)
+[kv] pos 106497: mapped 1.109 GiB of 2.50 GiB reserved; device used 11.88 GiB
+[kv] elastic pool shrink: hot slots 1180 -> 1160 (freed 0.062 GiB VRAM for KV growth)
+[kv] elastic pool shrink: hot slots 1160 -> 1130 (freed 0.094 GiB VRAM for KV growth)
+[kv] pos 127749: mapped 1.266 GiB of 2.50 GiB reserved; device used 11.88 GiB
+[pp-pool] prefill chunk 4096 (super 12759, S=4, decode 2048): 1.22 GiB borrowed from 457 hot slots (457 evicted, 40%), 164 stg groups, 1 ms
+[pp-pool] + 64 staging slots (0.20 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 457 experts (0 reused untouched, zero copy), 0 ms issue (prefill 10.92s since begin)
+[pp-pool] PCIe during the prefill: 40.17 GiB of expert slabs uploaded in 10.92s = 3.68 GiB/s (3.95 GB/s) average, 13663 expert copies
+[pp-pool] prefill chunk 2087 (super 2087, S=1, decode 2048): 0.37 GiB borrowed from 182 hot slots (182 evicted, 16%), 149 stg groups, 1 ms
+[pp-pool] + 64 staging slots (0.20 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 182 experts (0 reused untouched, zero copy), 0 ms issue (prefill 3.43s since begin)
+[pp-pool] PCIe during the prefill: 31.84 GiB of expert slabs uploaded in 3.43s = 9.28 GiB/s (9.97 GB/s) average, 10640 expert copies
+[kv] elastic pool shrink: hot slots 1130 -> 1110 (freed 0.062 GiB VRAM for KV growth)
+[kv] elastic pool shrink: hot slots 1110 -> 1080 (freed 0.094 GiB VRAM for KV growth)
+[kv] pos 139265: mapped 1.422 GiB of 2.50 GiB reserved; device used 11.88 GiB
+[kv] elastic pool shrink: hot slots 1080 -> 1059 (freed 0.062 GiB VRAM for KV growth)
+[kv] elastic pool shrink: hot slots 1059 -> 1030 (freed 0.094 GiB VRAM for KV growth)
+[kv] pos 162322: mapped 1.578 GiB of 2.50 GiB reserved; device used 11.88 GiB
+[pp-pool] prefill chunk 4096 (super 9186, S=3, decode 2048): 1.07 GiB borrowed from 410 hot slots (410 evicted, 40%), 167 stg groups, 2 ms
+[pp-pool] + 64 staging slots (0.20 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 410 experts (0 reused untouched, zero copy), 0 ms issue (prefill 11.40s since begin)
+[pp-pool] PCIe during the prefill: 40.33 GiB of expert slabs uploaded in 11.40s = 3.54 GiB/s (3.80 GB/s) average, 13716 expert copies
+[kv] elastic pool shrink: hot slots 1030 -> 1010 (freed 0.062 GiB VRAM for KV growth)
+[kv] elastic pool shrink: hot slots 1010 -> 977 (freed 0.094 GiB VRAM for KV growth)
+[kv] pos 172033: mapped 1.734 GiB of 2.50 GiB reserved; device used 11.89 GiB

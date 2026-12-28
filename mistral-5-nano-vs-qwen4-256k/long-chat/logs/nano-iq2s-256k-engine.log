@@ -1,0 +1,229 @@
+[strata] 2026-12-27 08:27:43 engine started: %LOCALAPPDATA%/Strata\components\shapes\nemochonk\engine\0.1.96-windows-x86_64-cuda-cuda13\strata-nemochonk.exe --serve --model NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-IQ2_S.gguf --ctx 262144 --elastic 1 --ram-gib 27.86
+[ncx] elastic KV ON (granule 2.0 MiB, ctx=262144, kv=bf16)
+[ncx] GGUF opened: 40 blocks (28 MoE x 512 experts = 27.86 GiB packed experts, routing prior: Strata 28x512)
+[ncx] Section 1 (0.00 GiB) read sequentially in 0.0s
+[ncx] ARCH NVIDIA GeForce RTX 3060: sm_86, 28 SMs, L2 2 MiB, VRAM 12.0 GiB (discrete) -> class Ampere, table: RTX 3090 sm_86 (82 SMs, 6 MiB L2, PCIe4 x16) nc-sm86 12-18 | w1 rows/warp 2, w2 passes 2, graphs on (T<=8), scratch 1/8 [16..128] slots, reserve 0.375 GiB, drafting default on, tmax 2048, experts int8 dp4a, int8 activations
+[ncx] PLAN: context 0.78 + trunk 2.25 + state 0.04 (kv_max 2.50 elastic) + scratch 1.29 + experts 7.04 (pool 2957) = 11.40 GiB of budget 11.77 GiB
+[ncx] trunk uploaded: 2.68 GiB in 2.1s
+[ncx] host link 13.0 GB/s (pinned H2D): CPU experts on (off at >= 18 GB/s)
+[ncx] CPU experts: 6 threads (avx2), misses of decode steps are computed in place from RAM; promotion after 2 misses
+[ncx] split miss policy: cpu_max_pinned=12 cpu_max_pageable=12 async_promo=on promo_budget=3 admit_margin=1.00
+[ncx] experts: POOL 2888 exact-size hot slots + 128 scratch x 2.44 MiB (5.71 GiB VRAM, elastic VMM), pinned RAM 27.86 GiB, pageable RAM 0.00 GiB, seeded 2888 hot experts in 27.3s
+[ncx] READY: trunk 2.68 GiB + experts 5.71 GiB (pool) + state 0.03 GiB; GPU used 10.95 GiB of 12.00 GiB (plan 11.40 GiB, delta -458 MiB); load 29.4s
+[ncx] serve: auto conversation cache = 7424 MiB (free RAM 20.2 GiB)
+[ncx] serve: speculative decode on (experts in VRAM 20%, expected hit mass 57%)
+[ncx] serve: host-RAM conversation cache ON (7424 MiB, 12 slots, min 1024 tokens)
+[kv] pos 16: mapped 0.047 GiB of 2.50 GiB reserved; device used 11.01 GiB
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 10.96 GiB
+[kv] pos 1751: mapped 0.047 GiB of 2.50 GiB reserved; device used 11.01 GiB
+[ncx] spec: pred 0/0 accepted, lookup 4/9 accepted, 177 tokens in 4858 ms
+[pp-pool] prefill chunk 4096 (super 7970, S=2, decode 2048): 1.29 GiB borrowed from 769 hot slots (769 evicted, 27%), 138 stg groups, 2 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 769 experts (0 reused untouched, zero copy), 1 ms issue (prefill 9.29s since begin)
+[pp-pool] PCIe during the prefill: 23.90 GiB of expert slabs uploaded in 9.29s = 2.57 GiB/s (2.76 GB/s) average, 12217 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 11/19 accepted, 64 tokens in 1334 ms
+[ncx] spec: pred 0/0 accepted, lookup 19/27 accepted, 133 tokens in 2567 ms
+[ncx] spec: pred 0/0 accepted, lookup 11/18 accepted, 136 tokens in 2706 ms
+[kv] pos 18057: mapped 0.203 GiB of 2.50 GiB reserved; device used 11.17 GiB
+[pp-pool] prefill chunk 4096 (super 7390, S=2, decode 2048): 1.26 GiB borrowed from 756 hot slots (756 evicted, 26%), 138 stg groups, 2 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 756 experts (0 reused untouched, zero copy), 1 ms issue (prefill 8.74s since begin)
+[pp-pool] PCIe during the prefill: 23.87 GiB of expert slabs uploaded in 8.74s = 2.73 GiB/s (2.93 GB/s) average, 12204 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 14/24 accepted, 32 tokens in 657 ms
+[pp-pool] prefill chunk 4096 (super 8042, S=2, decode 2048): 1.29 GiB borrowed from 771 hot slots (771 evicted, 27%), 138 stg groups, 2 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 770 experts (1 reused untouched, zero copy), 1 ms issue (prefill 9.50s since begin)
+[pp-pool] PCIe during the prefill: 23.90 GiB of expert slabs uploaded in 9.50s = 2.52 GiB/s (2.70 GB/s) average, 12219 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 13/28 accepted, 31 tokens in 653 ms
+[kv] pos 33955: mapped 0.359 GiB of 2.50 GiB reserved; device used 11.33 GiB
+[pp-pool] prefill chunk 4096 (super 7795, S=2, decode 2048): 1.28 GiB borrowed from 765 hot slots (765 evicted, 26%), 137 stg groups, 1 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 765 experts (0 reused untouched, zero copy), 1 ms issue (prefill 9.28s since begin)
+[pp-pool] PCIe during the prefill: 23.89 GiB of expert slabs uploaded in 9.28s = 2.58 GiB/s (2.76 GB/s) average, 12213 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 8/17 accepted, 34 tokens in 727 ms
+[pp-pool] prefill chunk 4096 (super 7835, S=2, decode 2048): 1.28 GiB borrowed from 766 hot slots (766 evicted, 27%), 139 stg groups, 2 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 766 experts (0 reused untouched, zero copy), 1 ms issue (prefill 9.35s since begin)
+[pp-pool] PCIe during the prefill: 23.89 GiB of expert slabs uploaded in 9.35s = 2.56 GiB/s (2.74 GB/s) average, 12214 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 14/28 accepted, 52 tokens in 1064 ms
+[ncx] spec: pred 0/0 accepted, lookup 14/21 accepted, 47 tokens in 786 ms
+[ncx] spec: pred 0/0 accepted, lookup 72/129 accepted, 1058 tokens in 22897 ms
+[ncx] spec: pred 0/0 accepted, lookup 67/116 accepted, 652 tokens in 13985 ms
+[kv] pos 45058: mapped 0.516 GiB of 2.50 GiB reserved; device used 11.49 GiB
+[ncx] spec: pred 0/0 accepted, lookup 236/364 accepted, 2153 tokens in 43402 ms
+[ncx] spec: pred 0/0 accepted, lookup 58/111 accepted, 1073 tokens in 23701 ms
+[ncx] spec: pred 0/0 accepted, lookup 58/121 accepted, 1368 tokens in 28807 ms
+[ncx] spec: pred 0/0 accepted, lookup 3/4 accepted, 30 tokens in 614 ms
+[ncx] spec: pred 0/0 accepted, lookup 227/374 accepted, 1987 tokens in 41946 ms
+[ncx] conv-cache: parked 52767 tokens (12 ckpts, 842.8 MiB) in 262.0 ms; slots=1/12 used=842.8/7424 MiB evictions=0
+[ncx] spec: pred 0/0 accepted, lookup 42/97 accepted, 330 tokens in 6886 ms
+[ncx] spec: pred 0/0 accepted, lookup 55/94 accepted, 290 tokens in 5925 ms
+[ncx] spec: pred 0/0 accepted, lookup 29/57 accepted, 135 tokens in 2769 ms
+[ncx] spec: pred 0/0 accepted, lookup 34/54 accepted, 162 tokens in 3073 ms
+[ncx] spec: pred 0/0 accepted, lookup 268/310 accepted, 663 tokens in 11306 ms
+[ncx] spec: pred 0/0 accepted, lookup 93/202 accepted, 1557 tokens in 33779 ms
+[ncx] spec: pred 0/0 accepted, lookup 1/3 accepted, 104 tokens in 2227 ms
+[ncx] spec: pred 0/0 accepted, lookup 14/25 accepted, 468 tokens in 9323 ms
+[ncx] spec: pred 0/0 accepted, lookup 76/127 accepted, 334 tokens in 6713 ms
+[ncx] spec: pred 0/0 accepted, lookup 152/268 accepted, 1525 tokens in 32061 ms
+[ncx] spec: pred 0/0 accepted, lookup 10/20 accepted, 192 tokens in 4314 ms
+[ncx] spec: pred 0/0 accepted, lookup 8/11 accepted, 83 tokens in 1958 ms
+[kv] pos 65706: mapped 0.672 GiB of 2.50 GiB reserved; device used 11.65 GiB
+[pp-pool] prefill chunk 4096 (super 5609, S=2, decode 2048): 1.19 GiB borrowed from 717 hot slots (717 evicted, 25%), 138 stg groups, 2 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 716 experts (1 reused untouched, zero copy), 1 ms issue (prefill 7.24s since begin)
+[pp-pool] PCIe during the prefill: 23.79 GiB of expert slabs uploaded in 7.24s = 3.28 GiB/s (3.53 GB/s) average, 12165 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 12/18 accepted, 32 tokens in 674 ms
+[pp-pool] prefill chunk 4096 (super 5601, S=2, decode 2048): 1.19 GiB borrowed from 717 hot slots (717 evicted, 25%), 138 stg groups, 2 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 716 experts (1 reused untouched, zero copy), 1 ms issue (prefill 7.22s since begin)
+[pp-pool] PCIe during the prefill: 23.79 GiB of expert slabs uploaded in 7.22s = 3.29 GiB/s (3.54 GB/s) average, 12165 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 10/22 accepted, 65 tokens in 1504 ms
+[pp-pool] prefill chunk 4096 (super 5909, S=2, decode 2048): 1.20 GiB borrowed from 724 hot slots (724 evicted, 25%), 138 stg groups, 1 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 724 experts (0 reused untouched, zero copy), 1 ms issue (prefill 7.59s since begin)
+[pp-pool] PCIe during the prefill: 23.81 GiB of expert slabs uploaded in 7.59s = 3.14 GiB/s (3.37 GB/s) average, 12172 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 12/24 accepted, 40 tokens in 847 ms
+[kv] pos 81344: mapped 0.828 GiB of 2.50 GiB reserved; device used 11.80 GiB
+[pp-pool] prefill chunk 3994 (super 3994, S=1, decode 2048): 0.95 GiB borrowed from 592 hot slots (592 evicted, 20%), 138 stg groups, 2 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 592 experts (0 reused untouched, zero copy), 1 ms issue (prefill 5.81s since begin)
+[pp-pool] PCIe during the prefill: 32.75 GiB of expert slabs uploaded in 5.81s = 5.64 GiB/s (6.06 GB/s) average, 16828 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 39/69 accepted, 423 tokens in 9094 ms
+[ncx] spec: pred 0/0 accepted, lookup 41/87 accepted, 892 tokens in 19369 ms
+[ncx] spec: pred 0/0 accepted, lookup 30/38 accepted, 146 tokens in 3156 ms
+[ncx] spec: pred 0/0 accepted, lookup 164/199 accepted, 424 tokens in 7235 ms
+[ncx] spec: pred 0/0 accepted, lookup 6/21 accepted, 49 tokens in 1164 ms
+[ncx] spec: pred 0/0 accepted, lookup 9/34 accepted, 243 tokens in 5620 ms
+[ncx] spec: pred 0/0 accepted, lookup 25/43 accepted, 124 tokens in 2673 ms
+[ncx] spec: pred 0/0 accepted, lookup 18/28 accepted, 73 tokens in 1611 ms
+[pp-pool] prefill chunk 4096 (super 4920, S=2, decode 2048): 1.16 GiB borrowed from 702 hot slots (702 evicted, 24%), 138 stg groups, 2 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 701 experts (1 reused untouched, zero copy), 1 ms issue (prefill 6.53s since begin)
+[pp-pool] PCIe during the prefill: 23.77 GiB of expert slabs uploaded in 6.53s = 3.64 GiB/s (3.91 GB/s) average, 12150 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 19/37 accepted, 36 tokens in 739 ms
+[kv] elastic pool shrink: hot slots 2888 -> 2846 (freed 0.068 GiB VRAM for KV growth)
+[kv] pos 94230: mapped 0.984 GiB of 2.50 GiB reserved; device used 11.89 GiB
+[pp-pool] prefill chunk 4096 (super 4739, S=2, decode 2048): 1.15 GiB borrowed from 698 hot slots (698 evicted, 25%), 138 stg groups, 2 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 698 experts (0 reused untouched, zero copy), 1 ms issue (prefill 6.60s since begin)
+[pp-pool] PCIe during the prefill: 23.84 GiB of expert slabs uploaded in 6.60s = 3.61 GiB/s (3.88 GB/s) average, 12188 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 11/29 accepted, 35 tokens in 808 ms
+[pp-pool] prefill chunk 4096 (super 4841, S=2, decode 2048): 1.16 GiB borrowed from 700 hot slots (700 evicted, 25%), 138 stg groups, 1 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 700 experts (0 reused untouched, zero copy), 1 ms issue (prefill 6.48s since begin)
+[pp-pool] PCIe during the prefill: 23.84 GiB of expert slabs uploaded in 6.48s = 3.68 GiB/s (3.95 GB/s) average, 12190 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 60/92 accepted, 536 tokens in 11034 ms
+[pp-pool] prefill chunk 2455 (super 2455, S=1, decode 2048): 0.59 GiB borrowed from 395 hot slots (395 evicted, 14%), 137 stg groups, 1 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 395 experts (0 reused untouched, zero copy), 0 ms issue (prefill 3.46s since begin)
+[pp-pool] PCIe during the prefill: 17.52 GiB of expert slabs uploaded in 3.46s = 5.07 GiB/s (5.44 GB/s) average, 9005 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 10/19 accepted, 87 tokens in 1909 ms
+[ncx] spec: pred 0/0 accepted, lookup 9/13 accepted, 40 tokens in 829 ms
+[kv] elastic pool shrink: hot slots 2846 -> 2813 (freed 0.062 GiB VRAM for KV growth)
+[ncx] spec: pred 0/0 accepted, lookup 13/21 accepted, 64 tokens in 1171 ms
+[ncx] spec: pred 0/0 accepted, lookup 9/14 accepted, 47 tokens in 907 ms
+[ncx] spec: pred 0/0 accepted, lookup 28/58 accepted, 429 tokens in 9679 ms
+[ncx] spec: pred 0/0 accepted, lookup 113/178 accepted, 517 tokens in 10397 ms
+[ncx] spec: pred 0/0 accepted, lookup 117/161 accepted, 330 tokens in 6079 ms
+[kv] elastic pool shrink: hot slots 2813 -> 2792 (freed 0.047 GiB VRAM for KV growth)
+[ncx] spec: pred 0/0 accepted, lookup 205/214 accepted, 356 tokens in 5015 ms
+[ncx] spec: pred 0/0 accepted, lookup 17/25 accepted, 35 tokens in 646 ms
+[ncx] spec: pred 0/0 accepted, lookup 85/191 accepted, 649 tokens in 13871 ms
+[kv] elastic pool shrink: hot slots 2792 -> 2764 (freed 0.047 GiB VRAM for KV growth)
+[kv] pos 110593: mapped 1.141 GiB of 2.50 GiB reserved; device used 11.89 GiB
+[ncx] spec: pred 0/0 accepted, lookup 257/487 accepted, 3382 tokens in 70800 ms
+[ncx] spec: pred 0/0 accepted, lookup 113/174 accepted, 710 tokens in 14576 ms
+[ncx] spec: pred 0/0 accepted, lookup 86/172 accepted, 1673 tokens in 35667 ms
+[ncx] spec: pred 0/0 accepted, lookup 14/21 accepted, 56 tokens in 1093 ms
+[ncx] spec: pred 0/0 accepted, lookup 233/271 accepted, 443 tokens in 7055 ms
+[ncx] spec: pred 0/0 accepted, lookup 183/210 accepted, 297 tokens in 4179 ms
+[ncx] spec: pred 0/0 accepted, lookup 24/45 accepted, 126 tokens in 2684 ms
+[ncx] spec: pred 0/0 accepted, lookup 208/217 accepted, 327 tokens in 4143 ms
+[ncx] spec: pred 0/0 accepted, lookup 93/265 accepted, 965 tokens in 21001 ms
+[ncx] spec: pred 0/0 accepted, lookup 47/105 accepted, 326 tokens in 7675 ms
+[ncx] spec: pred 0/0 accepted, lookup 31/47 accepted, 78 tokens in 1507 ms
+[kv] elastic pool shrink: hot slots 2764 -> 2726 (freed 0.078 GiB VRAM for KV growth)
+[pp-pool] prefill chunk 4096 (super 4243, S=2, decode 2048): 1.13 GiB borrowed from 690 hot slots (690 evicted, 25%), 139 stg groups, 2 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 690 experts (0 reused untouched, zero copy), 1 ms issue (prefill 6.12s since begin)
+[pp-pool] PCIe during the prefill: 24.04 GiB of expert slabs uploaded in 6.12s = 3.93 GiB/s (4.22 GB/s) average, 12300 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 26/31 accepted, 34 tokens in 519 ms
+[kv] elastic pool shrink: hot slots 2726 -> 2710 (freed 0.031 GiB VRAM for KV growth)
+[pp-pool] prefill chunk 4096 (super 4170, S=2, decode 2048): 1.13 GiB borrowed from 688 hot slots (688 evicted, 25%), 139 stg groups, 1 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 688 experts (0 reused untouched, zero copy), 1 ms issue (prefill 6.02s since begin)
+[pp-pool] PCIe during the prefill: 24.07 GiB of expert slabs uploaded in 6.02s = 4.00 GiB/s (4.29 GB/s) average, 12314 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 24/34 accepted, 33 tokens in 534 ms
+[kv] elastic pool shrink: hot slots 2710 -> 2680 (freed 0.047 GiB VRAM for KV growth)
+[kv] pos 129992: mapped 1.297 GiB of 2.50 GiB reserved; device used 11.89 GiB
+[pp-pool] prefill chunk 4096 (super 4168, S=2, decode 2048): 1.13 GiB borrowed from 688 hot slots (688 evicted, 26%), 139 stg groups, 1 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 688 experts (0 reused untouched, zero copy), 1 ms issue (prefill 5.99s since begin)
+[pp-pool] PCIe during the prefill: 24.13 GiB of expert slabs uploaded in 5.99s = 4.03 GiB/s (4.32 GB/s) average, 12344 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 18/26 accepted, 41 tokens in 824 ms
+[pp-pool] prefill chunk 2292 (super 2292, S=1, decode 2048): 0.55 GiB borrowed from 377 hot slots (377 evicted, 14%), 137 stg groups, 1 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 377 experts (0 reused untouched, zero copy), 0 ms issue (prefill 4.36s since begin)
+[pp-pool] PCIe during the prefill: 33.27 GiB of expert slabs uploaded in 4.36s = 7.63 GiB/s (8.20 GB/s) average, 17135 expert copies
+[kv] elastic pool shrink: hot slots 2680 -> 2647 (freed 0.062 GiB VRAM for KV growth)
+[ncx] spec: pred 0/0 accepted, lookup 443/773 accepted, 3755 tokens in 80524 ms
+[ncx] spec: pred 0/0 accepted, lookup 112/173 accepted, 736 tokens in 15536 ms
+[ncx] spec: pred 0/0 accepted, lookup 372/384 accepted, 517 tokens in 6316 ms
+[ncx] spec: pred 0/0 accepted, lookup 72/175 accepted, 1323 tokens in 29365 ms
+[kv] elastic pool shrink: hot slots 2647 -> 2631 (freed 0.031 GiB VRAM for KV growth)
+[ncx] spec: pred 0/0 accepted, lookup 41/83 accepted, 309 tokens in 7022 ms
+[kv] elastic pool shrink: hot slots 2631 -> 2598 (freed 0.062 GiB VRAM for KV growth)
+[kv] pos 143361: mapped 1.453 GiB of 2.50 GiB reserved; device used 11.89 GiB
+[ncx] spec: pred 0/0 accepted, lookup 450/728 accepted, 4353 tokens in 93123 ms
+[ncx] spec: pred 0/0 accepted, lookup 128/193 accepted, 478 tokens in 9210 ms
+[ncx] spec: pred 0/0 accepted, lookup 14/28 accepted, 62 tokens in 1563 ms
+[ncx] spec: pred 0/0 accepted, lookup 59/139 accepted, 1074 tokens in 24874 ms
+[ncx] spec: pred 0/0 accepted, lookup 23/50 accepted, 365 tokens in 8380 ms
+[ncx] spec: pred 0/0 accepted, lookup 20/38 accepted, 487 tokens in 11243 ms
+[ncx] spec: pred 0/0 accepted, lookup 4/5 accepted, 37 tokens in 848 ms
+[ncx] spec: pred 0/0 accepted, lookup 8/11 accepted, 34 tokens in 716 ms
+[ncx] spec: pred 0/0 accepted, lookup 28/53 accepted, 391 tokens in 8538 ms
+[ncx] spec: pred 0/0 accepted, lookup 66/110 accepted, 841 tokens in 18407 ms
+[ncx] spec: pred 0/0 accepted, lookup 45/61 accepted, 144 tokens in 2982 ms
+[ncx] spec: pred 0/0 accepted, lookup 122/171 accepted, 631 tokens in 12755 ms
+[kv] elastic pool shrink: hot slots 2598 -> 2565 (freed 0.062 GiB VRAM for KV growth)
+[ncx] spec: pred 0/0 accepted, lookup 13/31 accepted, 40 tokens in 926 ms
+[ncx] spec: pred 0/0 accepted, lookup 10/27 accepted, 141 tokens in 3478 ms
+[ncx] spec: pred 0/0 accepted, lookup 427/633 accepted, 2737 tokens in 57753 ms
+[ncx] spec: pred 0/0 accepted, lookup 209/360 accepted, 583 tokens in 11353 ms
+[kv] elastic pool shrink: hot slots 2565 -> 2543 (freed 0.047 GiB VRAM for KV growth)
+[ncx] spec: pred 0/0 accepted, lookup 132/140 accepted, 214 tokens in 3052 ms
+[ncx] spec: pred 0/0 accepted, lookup 467/497 accepted, 642 tokens in 8309 ms
+[ncx] spec: pred 0/0 accepted, lookup 144/307 accepted, 1833 tokens in 39940 ms
+[ncx] spec: pred 0/0 accepted, lookup 25/63 accepted, 237 tokens in 5936 ms
+[ncx] spec: pred 0/0 accepted, lookup 13/25 accepted, 261 tokens in 6363 ms
+[kv] elastic pool shrink: hot slots 2543 -> 2492 (freed 0.094 GiB VRAM for KV growth)
+[kv] pos 168443: mapped 1.641 GiB of 2.50 GiB reserved; device used 11.88 GiB
+[pp-pool] prefill chunk 4096 (super 9190, S=3, decode 2048): 1.34 GiB borrowed from 797 hot slots (797 evicted, 32%), 139 stg groups, 2 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 797 experts (0 reused untouched, zero copy), 1 ms issue (prefill 16.30s since begin)
+[pp-pool] PCIe during the prefill: 24.69 GiB of expert slabs uploaded in 16.30s = 1.51 GiB/s (1.63 GB/s) average, 12641 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 17/33 accepted, 46 tokens in 1296 ms
+[ncx] spec: pred 0/0 accepted, lookup 11/21 accepted, 42 tokens in 1119 ms
+[kv] elastic pool shrink: hot slots 2492 -> 2410 (freed 0.141 GiB VRAM for KV growth)
+[ncx] spec: pred 0/0 accepted, lookup 331/588 accepted, 5342 tokens in 120597 ms
+[ncx] spec: pred 0/0 accepted, lookup 174/268 accepted, 1074 tokens in 26232 ms
+[ncx] spec: pred 0/0 accepted, lookup 184/283 accepted, 1952 tokens in 44007 ms
+[ncx] spec: pred 0/0 accepted, lookup 15/15 accepted, 118 tokens in 2433 ms
+[ncx] spec: pred 0/0 accepted, lookup 77/158 accepted, 891 tokens in 20234 ms
+[kv] elastic pool shrink: hot slots 2410 -> 2377 (freed 0.062 GiB VRAM for KV growth)
+[kv] pos 180225: mapped 1.797 GiB of 2.50 GiB reserved; device used 11.89 GiB
+[ncx] spec: pred 0/0 accepted, lookup 296/363 accepted, 1479 tokens in 31847 ms
+[ncx] spec: pred 0/0 accepted, lookup 75/117 accepted, 1410 tokens in 33023 ms
+[ncx] spec: pred 0/0 accepted, lookup 243/306 accepted, 385 tokens in 6603 ms
+[ncx] spec: pred 0/0 accepted, lookup 40/90 accepted, 651 tokens in 15372 ms
+[ncx] spec: pred 0/0 accepted, lookup 10/45 accepted, 200 tokens in 5114 ms
+[ncx] spec: pred 0/0 accepted, lookup 238/354 accepted, 2368 tokens in 51805 ms
+[ncx] spec: pred 0/0 accepted, lookup 97/165 accepted, 490 tokens in 10685 ms
+[ncx] spec: pred 0/0 accepted, lookup 332/348 accepted, 476 tokens in 6667 ms
+[ncx] spec: pred 0/0 accepted, lookup 174/283 accepted, 971 tokens in 20721 ms
+[ncx] spec: pred 0/0 accepted, lookup 226/302 accepted, 347 tokens in 5368 ms
+[kv] elastic pool shrink: hot slots 2377 -> 2331 (freed 0.094 GiB VRAM for KV growth)
+[ncx] spec: pred 0/0 accepted, lookup 71/226 accepted, 800 tokens in 19081 ms
+[ncx] spec: pred 0/0 accepted, lookup 252/374 accepted, 1449 tokens in 31010 ms

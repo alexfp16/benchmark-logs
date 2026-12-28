@@ -1,0 +1,57 @@
+[strata] 2026-12-27 19:39:32 engine started: %LOCALAPPDATA%/Strata\components\shapes\nemochonk\engine\0.1.96-windows-x86_64-cuda-cuda13\strata-nemochonk.exe --serve --model NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-IQ2_S.gguf --ctx 262144 --elastic 1 --ram-gib 27.86
+[ncx] elastic KV ON (granule 2.0 MiB, ctx=262144, kv=bf16)
+[ncx] GGUF opened: 40 blocks (28 MoE x 512 experts = 27.86 GiB packed experts, routing prior: Strata 28x512)
+[ncx] Section 1 (0.00 GiB) read sequentially in 0.0s
+[ncx] ARCH NVIDIA GeForce RTX 3060: sm_86, 28 SMs, L2 2 MiB, VRAM 12.0 GiB (discrete) -> class Ampere, table: RTX 3090 sm_86 (82 SMs, 6 MiB L2, PCIe4 x16) nc-sm86 12-18 | w1 rows/warp 2, w2 passes 2, graphs on (T<=8), scratch 1/8 [16..128] slots, reserve 0.375 GiB, drafting default on, tmax 2048, experts int8 dp4a, int8 activations
+[ncx] PLAN: context 0.78 + trunk 2.25 + state 0.04 (kv_max 2.50 elastic) + scratch 1.29 + experts 7.04 (pool 2957) = 11.40 GiB of budget 11.77 GiB
+[ncx] trunk uploaded: 2.68 GiB in 4.9s
+[ncx] host link 12.9 GB/s (pinned H2D): CPU experts on (off at >= 18 GB/s)
+[ncx] CPU experts: 6 threads (avx2), misses of decode steps are computed in place from RAM; promotion after 2 misses
+[ncx] split miss policy: cpu_max_pinned=12 cpu_max_pageable=12 async_promo=on promo_budget=3 admit_margin=1.00
+[ncx] experts: POOL 2888 exact-size hot slots + 128 scratch x 2.44 MiB (5.71 GiB VRAM, elastic VMM), pinned RAM 27.86 GiB, pageable RAM 0.00 GiB, seeded 2888 hot experts in 27.8s
+[ncx] READY: trunk 2.68 GiB + experts 5.71 GiB (pool) + state 0.03 GiB; GPU used 10.98 GiB of 12.00 GiB (plan 11.40 GiB, delta -431 MiB); load 32.7s
+[ncx] serve: auto conversation cache = 7424 MiB (free RAM 20.4 GiB)
+[ncx] serve: speculative decode on (experts in VRAM 20%, expected hit mass 57%)
+[ncx] serve: host-RAM conversation cache ON (7424 MiB, 12 slots, min 1024 tokens)
+[kv] pos 16: mapped 0.047 GiB of 2.50 GiB reserved; device used 11.03 GiB
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 10.99 GiB
+[kv] pos 18: mapped 0.047 GiB of 2.50 GiB reserved; device used 11.04 GiB
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 10.99 GiB
+[kv] elastic pool shrink: hot slots 2888 -> 2402 (freed 0.896 GiB VRAM for KV growth)
+[kv] pos 186215: mapped 1.797 GiB of 2.50 GiB reserved; device used 11.89 GiB
+[pp-pool] prefill chunk 4096 (super 32768, S=8, decode 2048): 2.32 GiB borrowed from 1329 hot slots (1329 evicted, 55%), 149 stg groups, 92 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 1328 experts (1 reused untouched, zero copy), 1 ms issue (prefill 243.03s since begin)
+[pp-pool] PCIe during the prefill: 155.06 GiB of expert slabs uploaded in 243.03s = 0.64 GiB/s (0.69 GB/s) average, 79578 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 0/5 accepted, 139 tokens in 3733 ms
+[ncx] spec: pred 0/0 accepted, lookup 2/5 accepted, 155 tokens in 3418 ms
+[ncx] conv-cache: parked 186518 tokens (12 ckpts, 2155.3 MiB) in 722.9 ms; slots=1/12 used=2155.3/7424 MiB evictions=0
+[kv] elastic pool restore: hot slots 2402 -> 2888 (pool mapped 5.71 GiB)
+[kv] reset: unmapped 1.797 GiB (mapped now 0.000 GiB); device used 10.99 GiB
+[kv] pos 25: mapped 0.047 GiB of 2.50 GiB reserved; device used 11.03 GiB
+[ncx] spec: pred 0/0 accepted, lookup 14/23 accepted, 166 tokens in 3504 ms
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 10.99 GiB
+[kv] elastic pool shrink: hot slots 2888 -> 2402 (freed 0.896 GiB VRAM for KV growth)
+[kv] pos 186518: mapped 1.797 GiB of 2.50 GiB reserved; device used 11.89 GiB
+[ncx] conv-cache: restored 186518 tokens (1848.6 MiB H2D) in 377.3 ms
+[ncx] spec: pred 0/0 accepted, lookup 18/31 accepted, 97 tokens in 2169 ms
+[ncx] conv-cache: parked 186629 tokens (12 ckpts, 2156.6 MiB) in 618.8 ms; slots=1/12 used=2156.6/7424 MiB evictions=0
+[kv] elastic pool restore: hot slots 2402 -> 2888 (pool mapped 5.71 GiB)
+[kv] reset: unmapped 1.797 GiB (mapped now 0.000 GiB); device used 10.99 GiB
+[kv] pos 26: mapped 0.047 GiB of 2.50 GiB reserved; device used 11.04 GiB
+[ncx] spec: pred 0/0 accepted, lookup 10/16 accepted, 128 tokens in 2587 ms
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 10.99 GiB
+[kv] elastic pool shrink: hot slots 2888 -> 2402 (freed 0.896 GiB VRAM for KV growth)
+[kv] pos 186629: mapped 1.797 GiB of 2.50 GiB reserved; device used 11.89 GiB
+[ncx] conv-cache: restored 186629 tokens (1849.6 MiB H2D) in 358.9 ms
+[ncx] spec: pred 0/0 accepted, lookup 25/53 accepted, 101 tokens in 2315 ms
+[ncx] conv-cache: parked 186748 tokens (12 ckpts, 2158.0 MiB) in 618.0 ms; slots=1/12 used=2158.0/7424 MiB evictions=0
+[kv] elastic pool restore: hot slots 2402 -> 2888 (pool mapped 5.71 GiB)
+[kv] reset: unmapped 1.797 GiB (mapped now 0.000 GiB); device used 10.99 GiB
+[kv] pos 25: mapped 0.047 GiB of 2.50 GiB reserved; device used 11.04 GiB
+[ncx] spec: pred 0/0 accepted, lookup 13/16 accepted, 146 tokens in 2793 ms
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 11.00 GiB
+[kv] elastic pool shrink: hot slots 2888 -> 2397 (freed 0.912 GiB VRAM for KV growth)
+[kv] pos 186748: mapped 1.797 GiB of 2.50 GiB reserved; device used 11.88 GiB
+[ncx] conv-cache: restored 186748 tokens (1850.8 MiB H2D) in 347.1 ms
+[ncx] spec: pred 0/0 accepted, lookup 45/79 accepted, 162 tokens in 3360 ms

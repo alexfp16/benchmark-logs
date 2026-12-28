@@ -1,0 +1,186 @@
+[strata] 2026-12-27 11:21:44 engine started: %LOCALAPPDATA%/Strata\components\shapes\nemochonk\engine\0.1.96-windows-x86_64-cuda-cuda13\strata-nemochonk.exe --serve --model NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-IQ2_S.gguf --ctx 65536 --ram-gib 27.86
+[ncx] elastic KV ON (granule 2.0 MiB, ctx=65536, kv=bf16)
+[ncx] GGUF opened: 40 blocks (28 MoE x 512 experts = 27.86 GiB packed experts, routing prior: Strata 28x512)
+[ncx] Section 1 (0.00 GiB) read sequentially in 0.0s
+[ncx] ARCH NVIDIA GeForce RTX 3060: sm_86, 28 SMs, L2 2 MiB, VRAM 12.0 GiB (discrete) -> class Ampere, table: RTX 3090 sm_86 (82 SMs, 6 MiB L2, PCIe4 x16) nc-sm86 12-18 | w1 rows/warp 2, w2 passes 2, graphs on (T<=8), scratch 1/8 [16..128] slots, reserve 0.375 GiB, drafting default on, tmax 2048, experts int8 dp4a, int8 activations
+[ncx] PLAN: context 0.78 + trunk 2.25 + state 0.04 (kv_max 0.62 elastic) + scratch 1.28 + experts 7.05 (pool 2961) = 11.40 GiB of budget 11.77 GiB
+[ncx] trunk uploaded: 2.68 GiB in 3.9s
+[ncx] host link 13.0 GB/s (pinned H2D): CPU experts on (off at >= 18 GB/s)
+[ncx] CPU experts: 6 threads (avx2), misses of decode steps are computed in place from RAM; promotion after 2 misses
+[ncx] split miss policy: cpu_max_pinned=12 cpu_max_pageable=12 async_promo=on promo_budget=3 admit_margin=1.00
+[ncx] experts: POOL 2893 exact-size hot slots + 128 scratch x 2.44 MiB (5.72 GiB VRAM, elastic VMM), pinned RAM 27.86 GiB, pageable RAM 0.00 GiB, seeded 2893 hot experts in 27.8s
+[ncx] READY: trunk 2.68 GiB + experts 5.72 GiB (pool) + state 0.03 GiB; GPU used 10.98 GiB of 12.00 GiB (plan 11.40 GiB, delta -425 MiB); load 31.7s
+[ncx] serve: auto conversation cache = 6912 MiB (free RAM 19.2 GiB)
+[ncx] serve: speculative decode on (experts in VRAM 20%, expected hit mass 57%)
+[ncx] serve: host-RAM conversation cache ON (6912 MiB, 12 slots, min 1024 tokens)
+[kv] pos 16: mapped 0.047 GiB of 0.62 GiB reserved; device used 11.04 GiB
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 10.99 GiB
+[kv] pos 9462: mapped 0.125 GiB of 0.62 GiB reserved; device used 11.12 GiB
+[pp-pool] prefill chunk 4096 (super 9462, S=3, decode 2048): 1.35 GiB borrowed from 803 hot slots (803 evicted, 28%), 139 stg groups, 3 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 803 experts (0 reused untouched, zero copy), 1 ms issue (prefill 10.88s since begin)
+[pp-pool] PCIe during the prefill: 23.95 GiB of expert slabs uploaded in 10.88s = 2.20 GiB/s (2.36 GB/s) average, 12246 expert copies
+[kv] pos 20481: mapped 0.281 GiB of 0.62 GiB reserved; device used 11.27 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1979/3489 accepted, 16803 tokens in 333547 ms
+[ncx] conv-cache: parked 26264 tokens (4 ckpts, 365.1 MiB) in 170.2 ms; slots=1/12 used=365.1/6912 MiB evictions=0
+[kv] reset: unmapped 0.281 GiB (mapped now 0.000 GiB); device used 10.99 GiB
+[kv] pos 9316: mapped 0.125 GiB of 0.62 GiB reserved; device used 11.12 GiB
+[pp-pool] prefill chunk 4096 (super 9316, S=3, decode 2048): 1.34 GiB borrowed from 800 hot slots (800 evicted, 28%), 139 stg groups, 10 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 800 experts (0 reused untouched, zero copy), 1 ms issue (prefill 10.84s since begin)
+[pp-pool] PCIe during the prefill: 23.94 GiB of expert slabs uploaded in 10.84s = 2.21 GiB/s (2.37 GB/s) average, 12243 expert copies
+[kv] pos 20481: mapped 0.281 GiB of 0.62 GiB reserved; device used 11.28 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1434/2498 accepted, 13699 tokens in 272159 ms
+[ncx] conv-cache: parked 23014 tokens (4 ckpts, 333.4 MiB) in 92.5 ms; slots=2/12 used=698.5/6912 MiB evictions=0
+[kv] reset: unmapped 0.281 GiB (mapped now 0.000 GiB); device used 10.99 GiB
+[kv] pos 6652: mapped 0.078 GiB of 0.62 GiB reserved; device used 11.07 GiB
+[pp-pool] prefill chunk 4096 (super 6652, S=2, decode 2048): 1.23 GiB borrowed from 740 hot slots (740 evicted, 26%), 137 stg groups, 4 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 740 experts (0 reused untouched, zero copy), 1 ms issue (prefill 7.80s since begin)
+[pp-pool] PCIe during the prefill: 23.83 GiB of expert slabs uploaded in 7.80s = 3.05 GiB/s (3.28 GB/s) average, 12183 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 1049/1689 accepted, 8224 tokens in 161968 ms
+[ncx] conv-cache: parked 14875 tokens (3 ckpts, 226.7 MiB) in 45.2 ms; slots=3/12 used=925.2/6912 MiB evictions=0
+[kv] reset: unmapped 0.172 GiB (mapped now 0.000 GiB); device used 10.99 GiB
+[kv] pos 7061: mapped 0.078 GiB of 0.62 GiB reserved; device used 11.07 GiB
+[pp-pool] prefill chunk 4096 (super 7061, S=2, decode 2048): 1.25 GiB borrowed from 749 hot slots (749 evicted, 26%), 138 stg groups, 4 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 749 experts (0 reused untouched, zero copy), 1 ms issue (prefill 8.18s since begin)
+[pp-pool] PCIe during the prefill: 23.84 GiB of expert slabs uploaded in 8.18s = 2.91 GiB/s (3.13 GB/s) average, 12192 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 839/1211 accepted, 4029 tokens in 76781 ms
+[ncx] conv-cache: parked 11089 tokens (3 ckpts, 189.7 MiB) in 45.0 ms; slots=4/12 used=1114.9/6912 MiB evictions=0
+[kv] reset: unmapped 0.172 GiB (mapped now 0.000 GiB); device used 10.99 GiB
+[kv] pos 6070: mapped 0.078 GiB of 0.62 GiB reserved; device used 11.07 GiB
+[pp-pool] prefill chunk 4096 (super 6070, S=2, decode 2048): 1.21 GiB borrowed from 727 hot slots (727 evicted, 25%), 138 stg groups, 3 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 727 experts (0 reused untouched, zero copy), 1 ms issue (prefill 7.20s since begin)
+[pp-pool] PCIe during the prefill: 23.80 GiB of expert slabs uploaded in 7.20s = 3.31 GiB/s (3.55 GB/s) average, 12170 expert copies
+[kv] pos 16385: mapped 0.234 GiB of 0.62 GiB reserved; device used 11.24 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1934/3188 accepted, 14005 tokens in 273537 ms
+[ncx] conv-cache: parked 20074 tokens (3 ckpts, 277.5 MiB) in 105.5 ms; slots=5/12 used=1392.4/6912 MiB evictions=0
+[kv] reset: unmapped 0.234 GiB (mapped now 0.000 GiB); device used 11.00 GiB
+[kv] pos 6426: mapped 0.078 GiB of 0.62 GiB reserved; device used 11.08 GiB
+[pp-pool] prefill chunk 4096 (super 6426, S=2, decode 2048): 1.22 GiB borrowed from 735 hot slots (735 evicted, 25%), 138 stg groups, 4 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 735 experts (0 reused untouched, zero copy), 1 ms issue (prefill 7.52s since begin)
+[pp-pool] PCIe during the prefill: 23.82 GiB of expert slabs uploaded in 7.52s = 3.17 GiB/s (3.40 GB/s) average, 12178 expert copies
+[kv] pos 16385: mapped 0.234 GiB of 0.62 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 2182/3479 accepted, 15205 tokens in 296583 ms
+[ncx] conv-cache: parked 21630 tokens (3 ckpts, 292.7 MiB) in 110.6 ms; slots=6/12 used=1685.1/6912 MiB evictions=0
+[kv] reset: unmapped 0.234 GiB (mapped now 0.000 GiB); device used 10.99 GiB
+[kv] pos 11971: mapped 0.125 GiB of 0.62 GiB reserved; device used 11.12 GiB
+[pp-pool] prefill chunk 4096 (super 11971, S=3, decode 2048): 1.45 GiB borrowed from 859 hot slots (859 evicted, 30%), 138 stg groups, 6 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 859 experts (0 reused untouched, zero copy), 1 ms issue (prefill 13.60s since begin)
+[pp-pool] PCIe during the prefill: 24.05 GiB of expert slabs uploaded in 13.60s = 1.77 GiB/s (1.90 GB/s) average, 12302 expert copies
+[kv] pos 20482: mapped 0.281 GiB of 0.62 GiB reserved; device used 11.28 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1511/3015 accepted, 14365 tokens in 278546 ms
+[ncx] conv-cache: parked 26335 tokens (4 ckpts, 365.8 MiB) in 133.1 ms; slots=7/12 used=2051.0/6912 MiB evictions=0
+[kv] reset: unmapped 0.281 GiB (mapped now 0.000 GiB); device used 11.00 GiB
+[kv] pos 6556: mapped 0.078 GiB of 0.62 GiB reserved; device used 11.08 GiB
+[pp-pool] prefill chunk 4096 (super 6556, S=2, decode 2048): 1.23 GiB borrowed from 738 hot slots (738 evicted, 25%), 138 stg groups, 7 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 738 experts (0 reused untouched, zero copy), 1 ms issue (prefill 7.70s since begin)
+[pp-pool] PCIe during the prefill: 23.82 GiB of expert slabs uploaded in 7.70s = 3.09 GiB/s (3.32 GB/s) average, 12181 expert copies
+[kv] pos 16385: mapped 0.234 GiB of 0.62 GiB reserved; device used 11.26 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1910/2859 accepted, 11421 tokens in 225186 ms
+[ncx] conv-cache: parked 17976 tokens (3 ckpts, 257.0 MiB) in 93.6 ms; slots=8/12 used=2308.0/6912 MiB evictions=0
+[kv] reset: unmapped 0.234 GiB (mapped now 0.000 GiB); device used 11.03 GiB
+[kv] pos 6516: mapped 0.078 GiB of 0.62 GiB reserved; device used 11.11 GiB
+[pp-pool] prefill chunk 4096 (super 6516, S=2, decode 2048): 1.23 GiB borrowed from 737 hot slots (737 evicted, 25%), 137 stg groups, 5 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 737 experts (0 reused untouched, zero copy), 1 ms issue (prefill 7.77s since begin)
+[pp-pool] PCIe during the prefill: 23.82 GiB of expert slabs uploaded in 7.77s = 3.07 GiB/s (3.29 GB/s) average, 12180 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 817/1292 accepted, 7156 tokens in 139169 ms
+[ncx] conv-cache: parked 13671 tokens (3 ckpts, 214.9 MiB) in 45.3 ms; slots=9/12 used=2522.9/6912 MiB evictions=0
+[kv] reset: unmapped 0.172 GiB (mapped now 0.000 GiB); device used 11.00 GiB
+[kv] pos 6308: mapped 0.078 GiB of 0.62 GiB reserved; device used 11.08 GiB
+[pp-pool] prefill chunk 4096 (super 6308, S=2, decode 2048): 1.22 GiB borrowed from 733 hot slots (733 evicted, 25%), 137 stg groups, 2 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 733 experts (0 reused untouched, zero copy), 1 ms issue (prefill 7.20s since begin)
+[pp-pool] PCIe during the prefill: 23.81 GiB of expert slabs uploaded in 7.20s = 3.31 GiB/s (3.55 GB/s) average, 12176 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 330/536 accepted, 2820 tokens in 54897 ms
+[ncx] conv-cache: parked 9127 tokens (3 ckpts, 170.5 MiB) in 33.4 ms; slots=10/12 used=2693.5/6912 MiB evictions=0
+[kv] reset: unmapped 0.172 GiB (mapped now 0.000 GiB); device used 11.00 GiB
+[kv] pos 5531: mapped 0.078 GiB of 0.62 GiB reserved; device used 11.08 GiB
+[pp-pool] prefill chunk 4096 (super 5531, S=2, decode 2048): 1.18 GiB borrowed from 714 hot slots (714 evicted, 25%), 137 stg groups, 2 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 714 experts (0 reused untouched, zero copy), 1 ms issue (prefill 6.42s since begin)
+[pp-pool] PCIe during the prefill: 23.78 GiB of expert slabs uploaded in 6.41s = 3.71 GiB/s (3.98 GB/s) average, 12157 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 1014/1761 accepted, 8505 tokens in 166163 ms
+[ncx] conv-cache: parked 14035 tokens (3 ckpts, 218.5 MiB) in 44.5 ms; slots=11/12 used=2911.9/6912 MiB evictions=0
+[kv] reset: unmapped 0.172 GiB (mapped now 0.000 GiB); device used 10.99 GiB
+[kv] pos 9171: mapped 0.125 GiB of 0.62 GiB reserved; device used 11.12 GiB
+[pp-pool] prefill chunk 4096 (super 9171, S=3, decode 2048): 1.34 GiB borrowed from 797 hot slots (797 evicted, 28%), 139 stg groups, 6 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 797 experts (0 reused untouched, zero copy), 1 ms issue (prefill 10.66s since begin)
+[pp-pool] PCIe during the prefill: 23.93 GiB of expert slabs uploaded in 10.66s = 2.25 GiB/s (2.41 GB/s) average, 12240 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 968/1560 accepted, 8056 tokens in 162689 ms
+[ncx] conv-cache: parked 17226 tokens (4 ckpts, 276.8 MiB) in 97.2 ms; slots=12/12 used=3188.7/6912 MiB evictions=0
+[kv] reset: unmapped 0.219 GiB (mapped now 0.000 GiB); device used 11.00 GiB
+[kv] pos 6359: mapped 0.078 GiB of 0.62 GiB reserved; device used 11.08 GiB
+[pp-pool] prefill chunk 4096 (super 6359, S=2, decode 2048): 1.22 GiB borrowed from 734 hot slots (734 evicted, 25%), 137 stg groups, 4 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 734 experts (0 reused untouched, zero copy), 1 ms issue (prefill 7.57s since begin)
+[pp-pool] PCIe during the prefill: 23.82 GiB of expert slabs uploaded in 7.57s = 3.15 GiB/s (3.38 GB/s) average, 12177 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 945/1649 accepted, 8025 tokens in 156946 ms
+[ncx] conv-cache: parked 14383 tokens (3 ckpts, 221.9 MiB) in 78.4 ms; slots=12/12 used=3045.5/6912 MiB evictions=1
+[kv] reset: unmapped 0.172 GiB (mapped now 0.000 GiB); device used 11.00 GiB
+[kv] pos 7667: mapped 0.078 GiB of 0.62 GiB reserved; device used 11.08 GiB
+[pp-pool] prefill chunk 4096 (super 7667, S=2, decode 2048): 1.27 GiB borrowed from 762 hot slots (762 evicted, 26%), 138 stg groups, 7 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 762 experts (0 reused untouched, zero copy), 1 ms issue (prefill 8.82s since begin)
+[pp-pool] PCIe during the prefill: 23.87 GiB of expert slabs uploaded in 8.82s = 2.71 GiB/s (2.91 GB/s) average, 12205 expert copies
+[kv] pos 16385: mapped 0.234 GiB of 0.62 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1125/1889 accepted, 12739 tokens in 255342 ms
+[ncx] conv-cache: parked 20405 tokens (3 ckpts, 280.7 MiB) in 107.3 ms; slots=12/12 used=2992.9/6912 MiB evictions=2
+[kv] reset: unmapped 0.234 GiB (mapped now 0.000 GiB); device used 11.00 GiB
+[kv] pos 5605: mapped 0.078 GiB of 0.62 GiB reserved; device used 11.08 GiB
+[pp-pool] prefill chunk 4096 (super 5605, S=2, decode 2048): 1.19 GiB borrowed from 716 hot slots (716 evicted, 25%), 138 stg groups, 5 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 716 experts (0 reused untouched, zero copy), 1 ms issue (prefill 6.59s since begin)
+[pp-pool] PCIe during the prefill: 23.78 GiB of expert slabs uploaded in 6.59s = 3.61 GiB/s (3.88 GB/s) average, 12159 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 536/865 accepted, 4455 tokens in 87389 ms
+[ncx] conv-cache: parked 10059 tokens (3 ckpts, 179.6 MiB) in 40.1 ms; slots=12/12 used=2945.8/6912 MiB evictions=3
+[kv] reset: unmapped 0.172 GiB (mapped now 0.000 GiB); device used 11.00 GiB
+[kv] pos 7750: mapped 0.078 GiB of 0.62 GiB reserved; device used 11.08 GiB
+[pp-pool] prefill chunk 4096 (super 7750, S=2, decode 2048): 1.28 GiB borrowed from 764 hot slots (764 evicted, 26%), 138 stg groups, 3 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 764 experts (0 reused untouched, zero copy), 1 ms issue (prefill 8.89s since begin)
+[pp-pool] PCIe during the prefill: 23.87 GiB of expert slabs uploaded in 8.89s = 2.68 GiB/s (2.88 GB/s) average, 12207 expert copies
+[kv] pos 16385: mapped 0.234 GiB of 0.62 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1957/3802 accepted, 24576 tokens in 491777 ms
+[ncx] spec: pred 0/0 accepted, lookup 285/315 accepted, 420 tokens in 5432 ms
+[ncx] conv-cache: parked 32761 tokens (6 ckpts, 483.2 MiB) in 174.1 ms; slots=12/12 used=3239.3/6912 MiB evictions=4
+[kv] reset: unmapped 0.328 GiB (mapped now 0.000 GiB); device used 11.00 GiB
+[kv] pos 12488: mapped 0.156 GiB of 0.62 GiB reserved; device used 11.15 GiB
+[pp-pool] prefill chunk 4096 (super 12488, S=4, decode 2048): 1.47 GiB borrowed from 871 hot slots (871 evicted, 30%), 139 stg groups, 10 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 870 experts (1 reused untouched, zero copy), 1 ms issue (prefill 14.36s since begin)
+[pp-pool] PCIe during the prefill: 24.07 GiB of expert slabs uploaded in 14.36s = 1.68 GiB/s (1.80 GB/s) average, 12314 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 1097/1763 accepted, 9693 tokens in 201347 ms
+[ncx] conv-cache: parked 22180 tokens (5 ckpts, 352.4 MiB) in 130.3 ms; slots=12/12 used=3314.1/6912 MiB evictions=5
+[kv] reset: unmapped 0.250 GiB (mapped now 0.000 GiB); device used 10.99 GiB
+[kv] pos 7889: mapped 0.078 GiB of 0.62 GiB reserved; device used 11.07 GiB
+[pp-pool] prefill chunk 4096 (super 7889, S=2, decode 2048): 1.28 GiB borrowed from 767 hot slots (767 evicted, 27%), 138 stg groups, 5 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 767 experts (0 reused untouched, zero copy), 1 ms issue (prefill 9.00s since begin)
+[pp-pool] PCIe during the prefill: 23.88 GiB of expert slabs uploaded in 9.00s = 2.65 GiB/s (2.85 GB/s) average, 12210 expert copies
+[ncx] spec: pred 0/0 accepted, lookup 758/1235 accepted, 6296 tokens in 120952 ms
+[ncx] conv-cache: parked 14184 tokens (3 ckpts, 220.0 MiB) in 43.7 ms; slots=12/12 used=3241.4/6912 MiB evictions=6
+[kv] reset: unmapped 0.172 GiB (mapped now 0.000 GiB); device used 10.99 GiB
+[kv] pos 9749: mapped 0.125 GiB of 0.62 GiB reserved; device used 11.12 GiB
+[pp-pool] prefill chunk 4096 (super 9749, S=3, decode 2048): 1.36 GiB borrowed from 810 hot slots (810 evicted, 28%), 139 stg groups, 6 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 810 experts (0 reused untouched, zero copy), 1 ms issue (prefill 11.34s since begin)
+[pp-pool] PCIe during the prefill: 23.96 GiB of expert slabs uploaded in 11.34s = 2.11 GiB/s (2.27 GB/s) average, 12253 expert copies
+[kv] pos 20483: mapped 0.281 GiB of 0.62 GiB reserved; device used 11.27 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1051/1839 accepted, 10858 tokens in 216753 ms
+[ncx] conv-cache: parked 20606 tokens (4 ckpts, 309.8 MiB) in 118.1 ms; slots=12/12 used=3185.4/6912 MiB evictions=7
+[kv] reset: unmapped 0.281 GiB (mapped now 0.000 GiB); device used 10.99 GiB
+[kv] pos 7741: mapped 0.078 GiB of 0.62 GiB reserved; device used 11.07 GiB
+[pp-pool] prefill chunk 4096 (super 7741, S=2, decode 2048): 1.28 GiB borrowed from 763 hot slots (763 evicted, 26%), 138 stg groups, 6 ms
+[pp-pool] + 64 staging slots (0.15 GiB), scratch region now 192 slots (96/half)
+[pp-pool] restored 763 experts (0 reused untouched, zero copy), 1 ms issue (prefill 8.81s since begin)
+[pp-pool] PCIe during the prefill: 23.87 GiB of expert slabs uploaded in 8.81s = 2.71 GiB/s (2.91 GB/s) average, 12206 expert copies
+[kv] pos 16385: mapped 0.234 GiB of 0.62 GiB reserved; device used 11.22 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1104/1940 accepted, 11758 tokens in 234549 ms

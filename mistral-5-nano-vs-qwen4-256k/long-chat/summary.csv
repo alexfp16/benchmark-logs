@@ -1,0 +1,5 @@
+model,window,started,finished,minutes,tokens_written,replies,avg_writing_tok_s,peak_context,code_checks_passed,code_checks,memory_checks_passed,memory_checks,compaction,compactions,writing_min,waiting_for_first_token_min,compaction_min,tools_and_rest_min,longest_first_token_s
+Qwen4 UD-Q4_K_XL,256K,2026-12-26 23:39:13,2026-12-27 00:28:59,49.8,168882,124,74.6,249757,13,13,23,25,on,1,37.7,3.3,1.1,7.7,21.56
+Nano IQ2_S,256K,2026-12-27 08:28:18,2026-12-27 08:59:37,31.3,72034,113,47.4,190390,13,13,25,25,off,0,25.3,3.8,0.0,2.2,16.55
+Nano Ultra,256K,2026-12-27 18:21:57,2026-12-27 18:56:51,34.9,54036,74,30.8,177595,13,13,25,25,off,0,29.3,3.1,0.0,2.5,13.23
+Qwen4 UD-Q4_K_XL,64K,2026-12-27 00:30:52,2026-12-27 02:38:16,127.4,350952,193,86.4,61317,13,13,23,25,on,27,67.7,11.0,41.8,6.9,51.86

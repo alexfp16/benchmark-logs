@@ -1,0 +1,265 @@
+[strata] 2026-12-27 02:59:08 engine started: %LOCALAPPDATA%/Strata\components\shapes\nemochonk\engine\0.1.96-windows-x86_64-cuda-cuda13\strata-nemochonk.exe --serve --model models\nemochonk\NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-IQ2_S.gguf --ctx 32768 --ram-gib 27.86
+[ncx] elastic KV ON (granule 2.0 MiB, ctx=32768, kv=bf16)
+[ncx] GGUF opened: 40 blocks (28 MoE x 512 experts = 27.86 GiB packed experts, routing prior: Strata 28x512)
+[ncx] Section 1 (0.00 GiB) read sequentially in 0.0s
+[ncx] ARCH NVIDIA GeForce RTX 3060: sm_86, 28 SMs, L2 2 MiB, VRAM 12.0 GiB (discrete) -> class Ampere, table: RTX 3090 sm_86 (82 SMs, 6 MiB L2, PCIe4 x16) nc-sm86 12-18 | w1 rows/warp 2, w2 passes 2, graphs on (T<=8), scratch 1/8 [16..128] slots, reserve 0.375 GiB, drafting default on, tmax 2048, experts int8 dp4a, int8 activations
+[ncx] PLAN: context 0.78 + trunk 2.25 + state 0.04 (kv_max 0.31 elastic) + scratch 1.28 + experts 7.05 (pool 2963) = 11.40 GiB of budget 11.77 GiB
+[ncx] trunk uploaded: 2.68 GiB in 5.1s
+[ncx] host link 13.0 GB/s (pinned H2D): CPU experts on (off at >= 18 GB/s)
+[ncx] CPU experts: 6 threads (avx2), misses of decode steps are computed in place from RAM; promotion after 2 misses
+[ncx] split miss policy: cpu_max_pinned=12 cpu_max_pageable=12 async_promo=on promo_budget=3 admit_margin=1.00
+[ncx] experts: POOL 2895 exact-size hot slots + 128 scratch x 2.44 MiB (5.72 GiB VRAM, elastic VMM), pinned RAM 27.86 GiB, pageable RAM 0.00 GiB, seeded 2895 hot experts in 27.4s
+[ncx] READY: trunk 2.68 GiB + experts 5.72 GiB (pool) + state 0.03 GiB; GPU used 11.17 GiB of 12.00 GiB (plan 11.40 GiB, delta -236 MiB); load 32.5s
+[ncx] serve: auto conversation cache = 4864 MiB (free RAM 14.3 GiB)
+[ncx] serve: speculative decode on (experts in VRAM 20%, expected hit mass 57%)
+[ncx] serve: host-RAM conversation cache ON (4864 MiB, 12 slots, min 1024 tokens)
+[kv] pos 16: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.22 GiB
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 11.18 GiB
+[kv] pos 381: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 174/291 accepted, 2138 tokens in 44561 ms
+[ncx] conv-cache: parked 2518 tokens (2 ckpts, 78.8 MiB) in 19.2 ms; slots=1/12 used=78.8/4864 MiB evictions=0
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 535: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[kv] pos 12289: mapped 0.203 GiB of 0.31 GiB reserved; device used 11.39 GiB
+[ncx] spec: pred 0/0 accepted, lookup 625/1432 accepted, 12288 tokens in 242207 ms
+[ncx] spec: pred 0/0 accepted, lookup 172/305 accepted, 989 tokens in 19342 ms
+[ncx] conv-cache: parked 13827 tokens (5 ckpts, 270.8 MiB) in 61.4 ms; slots=2/12 used=349.6/4864 MiB evictions=0
+[kv] reset: unmapped 0.203 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 371: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 171/332 accepted, 4411 tokens in 91732 ms
+[ncx] conv-cache: parked 4781 tokens (2 ckpts, 100.9 MiB) in 20.0 ms; slots=3/12 used=450.5/4864 MiB evictions=0
+[kv] reset: unmapped 0.109 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 379: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 369/583 accepted, 3651 tokens in 71610 ms
+[ncx] conv-cache: parked 4029 tokens (2 ckpts, 93.6 MiB) in 18.1 ms; slots=4/12 used=544.0/4864 MiB evictions=0
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 323: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 935/1407 accepted, 5518 tokens in 102214 ms
+[ncx] conv-cache: parked 5840 tokens (2 ckpts, 111.3 MiB) in 26.0 ms; slots=5/12 used=655.3/4864 MiB evictions=0
+[kv] reset: unmapped 0.109 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 516: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[kv] pos 12289: mapped 0.203 GiB of 0.31 GiB reserved; device used 11.39 GiB
+[ncx] spec: pred 0/0 accepted, lookup 536/1067 accepted, 12288 tokens in 242593 ms
+[ncx] spec: pred 0/0 accepted, lookup 462/711 accepted, 1477 tokens in 24933 ms
+[ncx] conv-cache: parked 14296 tokens (5 ckpts, 275.3 MiB) in 52.8 ms; slots=6/12 used=930.6/4864 MiB evictions=0
+[kv] reset: unmapped 0.203 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 487: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1174/1841 accepted, 8635 tokens in 167712 ms
+[ncx] conv-cache: parked 9121 tokens (2 ckpts, 143.3 MiB) in 40.8 ms; slots=7/12 used=1074.0/4864 MiB evictions=0
+[kv] reset: unmapped 0.141 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 471: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[kv] pos 12289: mapped 0.203 GiB of 0.31 GiB reserved; device used 11.42 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1037/1840 accepted, 12288 tokens in 241080 ms
+[ncx] spec: pred 0/0 accepted, lookup 152/274 accepted, 588 tokens in 10660 ms
+[ncx] conv-cache: parked 13362 tokens (5 ckpts, 266.2 MiB) in 76.9 ms; slots=8/12 used=1340.2/4864 MiB evictions=0
+[kv] reset: unmapped 0.203 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 330: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[kv] pos 12289: mapped 0.203 GiB of 0.31 GiB reserved; device used 11.42 GiB
+[ncx] spec: pred 0/0 accepted, lookup 335/851 accepted, 12288 tokens in 252918 ms
+[ncx] spec: pred 0/0 accepted, lookup 178/292 accepted, 2228 tokens in 44701 ms
+[ncx] conv-cache: parked 14861 tokens (5 ckpts, 280.9 MiB) in 67.1 ms; slots=9/12 used=1621.0/4864 MiB evictions=0
+[kv] reset: unmapped 0.203 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 351: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 446/794 accepted, 4578 tokens in 90168 ms
+[ncx] conv-cache: parked 4928 tokens (2 ckpts, 102.4 MiB) in 24.2 ms; slots=10/12 used=1723.4/4864 MiB evictions=0
+[kv] reset: unmapped 0.109 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 619: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 610/848 accepted, 3825 tokens in 74660 ms
+[ncx] conv-cache: parked 4443 tokens (2 ckpts, 97.6 MiB) in 21.7 ms; slots=11/12 used=1821.0/4864 MiB evictions=0
+[kv] reset: unmapped 0.109 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 909: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[kv] pos 12289: mapped 0.203 GiB of 0.31 GiB reserved; device used 11.39 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1112/2290 accepted, 12288 tokens in 241846 ms
+[ncx] spec: pred 0/0 accepted, lookup 491/886 accepted, 2853 tokens in 53282 ms
+[ncx] conv-cache: parked 16065 tokens (5 ckpts, 292.6 MiB) in 85.5 ms; slots=12/12 used=2113.6/4864 MiB evictions=0
+[kv] reset: unmapped 0.203 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 535: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 232/386 accepted, 2153 tokens in 42824 ms
+[ncx] conv-cache: parked 2687 tokens (2 ckpts, 80.5 MiB) in 17.4 ms; slots=12/12 used=2115.3/4864 MiB evictions=1
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 452: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 516/996 accepted, 10528 tokens in 216962 ms
+[ncx] conv-cache: parked 10979 tokens (2 ckpts, 161.5 MiB) in 37.3 ms; slots=12/12 used=2006.0/4864 MiB evictions=2
+[kv] reset: unmapped 0.141 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 301: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 679/1108 accepted, 7471 tokens in 150078 ms
+[ncx] conv-cache: parked 7771 tokens (2 ckpts, 130.1 MiB) in 28.3 ms; slots=12/12 used=2035.2/4864 MiB evictions=3
+[kv] reset: unmapped 0.109 GiB (mapped now 0.000 GiB); device used 11.26 GiB
+[kv] pos 342: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.31 GiB
+[ncx] spec: pred 0/0 accepted, lookup 353/623 accepted, 3819 tokens in 75415 ms
+[ncx] conv-cache: parked 4160 tokens (2 ckpts, 94.8 MiB) in 20.2 ms; slots=12/12 used=2036.5/4864 MiB evictions=4
+[kv] reset: unmapped 0.109 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 482: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 500/615 accepted, 2701 tokens in 50034 ms
+[ncx] conv-cache: parked 3182 tokens (2 ckpts, 85.3 MiB) in 16.3 ms; slots=12/12 used=2010.5/4864 MiB evictions=5
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 463: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[kv] pos 12289: mapped 0.203 GiB of 0.31 GiB reserved; device used 11.39 GiB
+[ncx] spec: pred 0/0 accepted, lookup 506/954 accepted, 12288 tokens in 240658 ms
+[ncx] spec: pred 0/0 accepted, lookup 450/611 accepted, 2299 tokens in 41872 ms
+[ncx] conv-cache: parked 15065 tokens (5 ckpts, 282.9 MiB) in 61.3 ms; slots=12/12 used=2018.0/4864 MiB evictions=6
+[kv] reset: unmapped 0.203 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 438: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 508/690 accepted, 4702 tokens in 93385 ms
+[ncx] conv-cache: parked 5139 tokens (2 ckpts, 104.4 MiB) in 22.9 ms; slots=12/12 used=1979.1/4864 MiB evictions=7
+[kv] reset: unmapped 0.109 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 401: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 221/452 accepted, 5435 tokens in 109095 ms
+[ncx] conv-cache: parked 5835 tokens (2 ckpts, 111.2 MiB) in 23.6 ms; slots=12/12 used=1824.1/4864 MiB evictions=8
+[kv] reset: unmapped 0.109 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 366: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[kv] pos 12289: mapped 0.203 GiB of 0.31 GiB reserved; device used 11.42 GiB
+[ncx] spec: pred 0/0 accepted, lookup 193/501 accepted, 12288 tokens in 249297 ms
+[ncx] spec: pred 0/0 accepted, lookup 55/99 accepted, 1300 tokens in 26629 ms
+[ncx] conv-cache: parked 13969 tokens (5 ckpts, 272.1 MiB) in 52.1 ms; slots=12/12 used=1815.4/4864 MiB evictions=9
+[kv] reset: unmapped 0.203 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 416: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 358/656 accepted, 9488 tokens in 195987 ms
+[ncx] conv-cache: parked 9903 tokens (2 ckpts, 151.0 MiB) in 31.6 ms; slots=12/12 used=1864.0/4864 MiB evictions=10
+[kv] reset: unmapped 0.141 GiB (mapped now 0.000 GiB); device used 11.18 GiB
+[kv] pos 414: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 330/380 accepted, 1411 tokens in 25122 ms
+[ncx] conv-cache: parked 1824 tokens (2 ckpts, 72.0 MiB) in 13.7 ms; slots=12/12 used=1838.4/4864 MiB evictions=11
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 410: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[kv] pos 12292: mapped 0.203 GiB of 0.31 GiB reserved; device used 11.39 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1391/2227 accepted, 12606 tokens in 250243 ms
+[ncx] conv-cache: parked 13015 tokens (2 ckpts, 181.4 MiB) in 37.6 ms; slots=12/12 used=1727.2/4864 MiB evictions=12
+[kv] reset: unmapped 0.203 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 447: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 659/986 accepted, 4953 tokens in 97540 ms
+[ncx] conv-cache: parked 5399 tokens (2 ckpts, 107.0 MiB) in 22.2 ms; slots=12/12 used=1753.7/4864 MiB evictions=13
+[kv] reset: unmapped 0.109 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 521: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[kv] pos 12289: mapped 0.203 GiB of 0.31 GiB reserved; device used 11.39 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1335/2279 accepted, 12288 tokens in 242674 ms
+[ncx] spec: pred 0/0 accepted, lookup 303/443 accepted, 1084 tokens in 18848 ms
+[ncx] conv-cache: parked 13908 tokens (5 ckpts, 271.5 MiB) in 58.3 ms; slots=12/12 used=1863.8/4864 MiB evictions=14
+[kv] reset: unmapped 0.203 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 290: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[kv] pos 12289: mapped 0.203 GiB of 0.31 GiB reserved; device used 11.39 GiB
+[ncx] spec: pred 0/0 accepted, lookup 569/1289 accepted, 12288 tokens in 253699 ms
+[ncx] spec: pred 0/0 accepted, lookup 659/695 accepted, 899 tokens in 10009 ms
+[ncx] conv-cache: parked 13492 tokens (5 ckpts, 267.5 MiB) in 51.7 ms; slots=12/12 used=2001.1/4864 MiB evictions=15
+[kv] reset: unmapped 0.203 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 373: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 829/1159 accepted, 8075 tokens in 159279 ms
+[ncx] conv-cache: parked 8447 tokens (2 ckpts, 136.7 MiB) in 29.8 ms; slots=12/12 used=2043.0/4864 MiB evictions=16
+[kv] reset: unmapped 0.141 GiB (mapped now 0.000 GiB); device used 11.22 GiB
+[kv] pos 521: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.27 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1169/1658 accepted, 9515 tokens in 186801 ms
+[ncx] conv-cache: parked 10035 tokens (2 ckpts, 152.3 MiB) in 32.3 ms; slots=12/12 used=2110.0/4864 MiB evictions=17
+[kv] reset: unmapped 0.141 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 468: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 885/1499 accepted, 9587 tokens in 194965 ms
+[ncx] conv-cache: parked 10054 tokens (2 ckpts, 152.4 MiB) in 33.9 ms; slots=12/12 used=1979.6/4864 MiB evictions=18
+[kv] reset: unmapped 0.141 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 435: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 238/293 accepted, 2123 tokens in 41434 ms
+[ncx] conv-cache: parked 2557 tokens (2 ckpts, 79.2 MiB) in 17.0 ms; slots=12/12 used=1954.3/4864 MiB evictions=19
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 552: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 637/1289 accepted, 9427 tokens in 189523 ms
+[ncx] conv-cache: parked 9978 tokens (2 ckpts, 151.7 MiB) in 32.9 ms; slots=12/12 used=1994.8/4864 MiB evictions=20
+[kv] reset: unmapped 0.141 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 326: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 397/711 accepted, 4693 tokens in 95422 ms
+[ncx] conv-cache: parked 5018 tokens (2 ckpts, 103.2 MiB) in 23.4 ms; slots=12/12 used=1825.9/4864 MiB evictions=21
+[kv] reset: unmapped 0.109 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 410: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1034/1679 accepted, 9137 tokens in 178418 ms
+[ncx] conv-cache: parked 9546 tokens (2 ckpts, 147.5 MiB) in 33.7 ms; slots=12/12 used=1822.4/4864 MiB evictions=22
+[kv] reset: unmapped 0.141 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 566: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 543/727 accepted, 2163 tokens in 39251 ms
+[ncx] conv-cache: parked 2728 tokens (2 ckpts, 80.9 MiB) in 17.6 ms; slots=12/12 used=1831.3/4864 MiB evictions=23
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 331: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 632/1055 accepted, 6771 tokens in 132913 ms
+[ncx] conv-cache: parked 7101 tokens (2 ckpts, 123.6 MiB) in 27.3 ms; slots=12/12 used=1773.5/4864 MiB evictions=24
+[kv] reset: unmapped 0.109 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 328: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[kv] pos 12289: mapped 0.203 GiB of 0.31 GiB reserved; device used 11.42 GiB
+[ncx] spec: pred 0/0 accepted, lookup 636/1044 accepted, 12388 tokens in 260002 ms
+[ncx] conv-cache: parked 12715 tokens (2 ckpts, 178.5 MiB) in 38.5 ms; slots=12/12 used=1845.0/4864 MiB evictions=25
+[kv] reset: unmapped 0.203 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 595: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[kv] pos 12289: mapped 0.203 GiB of 0.31 GiB reserved; device used 11.39 GiB
+[ncx] spec: pred 0/0 accepted, lookup 878/1743 accepted, 12288 tokens in 239478 ms
+[ncx] spec: pred 0/0 accepted, lookup 115/201 accepted, 1021 tokens in 19714 ms
+[ncx] conv-cache: parked 13919 tokens (5 ckpts, 271.7 MiB) in 54.1 ms; slots=12/12 used=1845.1/4864 MiB evictions=26
+[kv] reset: unmapped 0.203 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 360: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[kv] pos 12289: mapped 0.203 GiB of 0.31 GiB reserved; device used 11.42 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1103/2032 accepted, 12288 tokens in 252538 ms
+[ncx] spec: pred 0/0 accepted, lookup 213/309 accepted, 804 tokens in 15256 ms
+[ncx] conv-cache: parked 13467 tokens (5 ckpts, 267.2 MiB) in 55.5 ms; slots=12/12 used=1844.8/4864 MiB evictions=27
+[kv] reset: unmapped 0.203 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 331: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 738/1130 accepted, 7532 tokens in 149454 ms
+[ncx] conv-cache: parked 7862 tokens (2 ckpts, 131.0 MiB) in 28.0 ms; slots=12/12 used=1839.1/4864 MiB evictions=28
+[kv] reset: unmapped 0.109 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 352: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 396/580 accepted, 3123 tokens in 59445 ms
+[ncx] conv-cache: parked 3474 tokens (2 ckpts, 88.1 MiB) in 20.2 ms; slots=12/12 used=1775.0/4864 MiB evictions=29
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 467: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[kv] pos 12289: mapped 0.203 GiB of 0.31 GiB reserved; device used 11.39 GiB
+[ncx] spec: pred 0/0 accepted, lookup 949/1986 accepted, 12288 tokens in 238917 ms
+[ncx] spec: pred 0/0 accepted, lookup 175/286 accepted, 1295 tokens in 24314 ms
+[ncx] conv-cache: parked 14065 tokens (5 ckpts, 273.1 MiB) in 53.6 ms; slots=12/12 used=1895.6/4864 MiB evictions=30
+[kv] reset: unmapped 0.203 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 581: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 685/1038 accepted, 5401 tokens in 104250 ms
+[ncx] conv-cache: parked 5981 tokens (2 ckpts, 112.6 MiB) in 22.8 ms; slots=12/12 used=1929.1/4864 MiB evictions=31
+[kv] reset: unmapped 0.109 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 456: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1167/1769 accepted, 7653 tokens in 148679 ms
+[ncx] conv-cache: parked 8108 tokens (2 ckpts, 133.4 MiB) in 28.8 ms; slots=12/12 used=1910.8/4864 MiB evictions=32
+[kv] reset: unmapped 0.109 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 305: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[kv] pos 12289: mapped 0.203 GiB of 0.31 GiB reserved; device used 11.39 GiB
+[ncx] spec: pred 0/0 accepted, lookup 712/1506 accepted, 12288 tokens in 259563 ms
+[ncx] spec: pred 0/0 accepted, lookup 179/231 accepted, 460 tokens in 8084 ms
+[ncx] conv-cache: parked 13068 tokens (5 ckpts, 263.3 MiB) in 53.5 ms; slots=12/12 used=2070.9/4864 MiB evictions=33
+[kv] reset: unmapped 0.203 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 383: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 660/930 accepted, 6916 tokens in 134022 ms
+[ncx] conv-cache: parked 7298 tokens (2 ckpts, 125.5 MiB) in 27.6 ms; slots=12/12 used=2048.9/4864 MiB evictions=34
+[kv] reset: unmapped 0.109 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 534: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1103/1597 accepted, 11279 tokens in 217289 ms
+[ncx] conv-cache: parked 11812 tokens (2 ckpts, 169.6 MiB) in 36.7 ms; slots=12/12 used=2137.7/4864 MiB evictions=35
+[kv] reset: unmapped 0.141 GiB (mapped now 0.000 GiB); device used 11.22 GiB
+[kv] pos 339: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.27 GiB
+[ncx] spec: pred 0/0 accepted, lookup 87/166 accepted, 2924 tokens in 59671 ms
+[ncx] conv-cache: parked 3262 tokens (2 ckpts, 86.1 MiB) in 17.8 ms; slots=12/12 used=2100.2/4864 MiB evictions=36
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 11.22 GiB
+[kv] pos 543: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.27 GiB
+[ncx] spec: pred 0/0 accepted, lookup 147/329 accepted, 4529 tokens in 94519 ms
+[ncx] conv-cache: parked 5071 tokens (2 ckpts, 103.7 MiB) in 24.0 ms; slots=12/12 used=2025.5/4864 MiB evictions=37
+[kv] reset: unmapped 0.109 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 439: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 894/1663 accepted, 10031 tokens in 197661 ms
+[ncx] conv-cache: parked 10469 tokens (2 ckpts, 156.5 MiB) in 36.6 ms; slots=12/12 used=1910.4/4864 MiB evictions=38
+[kv] reset: unmapped 0.141 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 352: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 405/628 accepted, 2934 tokens in 59888 ms
+[ncx] conv-cache: parked 3285 tokens (2 ckpts, 86.3 MiB) in 19.8 ms; slots=12/12 used=1729.4/4864 MiB evictions=39
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 448: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[kv] pos 12289: mapped 0.203 GiB of 0.31 GiB reserved; device used 11.39 GiB
+[ncx] spec: pred 0/0 accepted, lookup 1077/1662 accepted, 12288 tokens in 240586 ms
+[ncx] spec: pred 0/0 accepted, lookup 384/450 accepted, 674 tokens in 8884 ms
+[ncx] conv-cache: parked 13425 tokens (5 ckpts, 266.8 MiB) in 51.0 ms; slots=12/12 used=1865.2/4864 MiB evictions=40
+[kv] reset: unmapped 0.203 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 468: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 450/540 accepted, 2486 tokens in 45963 ms
+[ncx] conv-cache: parked 2953 tokens (2 ckpts, 83.0 MiB) in 16.7 ms; slots=12/12 used=1860.1/4864 MiB evictions=41
+[kv] reset: unmapped 0.047 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 584: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 508/1005 accepted, 9315 tokens in 191427 ms
+[ncx] conv-cache: parked 9898 tokens (2 ckpts, 150.9 MiB) in 34.3 ms; slots=12/12 used=1738.0/4864 MiB evictions=42
+[kv] reset: unmapped 0.141 GiB (mapped now 0.000 GiB); device used 11.19 GiB
+[kv] pos 382: mapped 0.047 GiB of 0.31 GiB reserved; device used 11.23 GiB
+[ncx] spec: pred 0/0 accepted, lookup 147/269 accepted, 3320 tokens in 70033 ms
