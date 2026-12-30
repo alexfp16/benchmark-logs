@@ -1,6 +1,8 @@
 # 32 GB of RAM and an RTX 3060 12 GB: which local model should you run?
 
-Logs for my video that compares four local models with 64 GB of RAM and with Windows capped at 32 GB.
+Logs for this video: [Best Local LLM for 32GB RAM: Qwen4, Mistral 5 Nano or Glimmer?](https://youtu.be/WINktklbZp8)
+
+It compares four local models with 64 GB of RAM and with Windows capped at 32 GB.
 
 ![Writing speed of all four models with 64 GB and 32 GB](speed/speed-64-vs-32.png)
 
