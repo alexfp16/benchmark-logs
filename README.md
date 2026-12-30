@@ -8,6 +8,7 @@ RTX 3060 12 GB, so if you have a similar card you can rerun the speed tests and 
 | [Muse Glimmer 1.5 30B on RTX 3060 12GB](https://youtu.be/gQc8XtuKOhk) | [muse-glimmer-1.5-30b](muse-glimmer-1.5-30b/) |
 | [New local LLMs vs Claude Haiku 5.5 on 12GB](https://youtu.be/NXsVC9q6KCo) | [local-models-vs-haiku-5.5](local-models-vs-haiku-5.5/) |
 | [Mistral 5 Nano vs Qwen4 at 256K on 12GB](https://youtu.be/4dSobW4ra7A) | [mistral-5-nano-vs-qwen4-256k](mistral-5-nano-vs-qwen4-256k/) |
+| Which local model to run with 32 GB of RAM and a 12GB GPU | [32gb-ram-which-model](32gb-ram-which-model/) |
 
 ## What's in a folder
 

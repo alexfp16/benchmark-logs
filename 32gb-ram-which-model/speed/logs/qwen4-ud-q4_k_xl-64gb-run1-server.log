@@ -1,0 +1,117 @@
+[strata] Qwen4-35B-A3B: The engine keeps 8 GiB of RAM free for the system and your programs (STRATA_RAM_KEEP_GIB in this model's environment changes it, 0 turns it off)
+[strata] Qwen4-35B-A3B: this NVIDIA card runs the wide-window kernels for parallel chats by default (STRATA_KQP_PARALLEL=1 STRATA_KQP_CUDA=1); set STRATA_KQP_PARALLEL=0 in the run config's env (or the environment) to turn it off
+loading the model (the first start takes a minute or two) ...
+[strata] Qwen4-35B-A3B: using --prefill auto (A2 default; set --prefill 4096 to keep the old chunk)
+[strata] Qwen4-35B-A3B: this single-chat start runs lookup windows of up to 12 tokens (--lookup-max-t 12, the 8-row build's default) on the wide-window engine package, with the KQP switches (the same answers as the 8-row engine); set STRATA_LOOKUP_MAX_T=0 or STRATA_KQP_PARALLEL=0 in the run config's env (or the environment) to leave it out (KQP off on a wide package differs numerically from 0.2.33)
+[strata] Qwen4-35B-A3B: Windows: 960 MiB of video memory are kept free for the display and your programs (setup wrote 512, below the point where the display driver pages GPU memory to RAM); `--vram-reserve-mib N` in this model's options sets a number
+[strata] note: config args has --spec 2, overridden to --spec 3 by qwen4_mtp_spec=3 (set --spec in user_args or via `strata launch --set spec=...` to pin it)
+[strata] starting the engine: reading the model's weights ...
+[strata] loading the experts into RAM (about 24 GB) and locking part of them for the GPU.
+         YOUR PC CAN BE SLOW OR STOP RESPONDING FOR 1-3 MINUTES NOW - this is normal.
+         Please wait and don't close this window; the server says when it is ready.
+[strata] experts loaded: 19.92 GiB at 3.26 GiB/s (24 s so far)
+[strata] filling the GPU's expert cache (2747 experts, 5.34 GiB of VRAM) ...
+[strata] almost ready ...
+[strata] thinking level: high (effort "high" in the config; a request, or the Chat settings shared with other apps, can set its own)
+ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 131072 tokens)
+       open http://127.0.0.1:8080/ in a browser to chat; close this window to stop the model
+[strata] done: 64 tokens in 1 s (86.9 tok/s) (length, cancel=False), expert cache 84.2% hit (+3.3% of the routed experts over PCIe) [request 49c71afee17a, 2026-12-30 13:04:40]
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] thinking: 64 of max 700 tokens, 105.8 tok/s, 1 s
+[strata] thinking: 162 of max 700 tokens, 100.9 tok/s, 2 s
+[strata] thinking: 269 of max 700 tokens, 103.0 tok/s, 3 s
+[strata] thinking: 390 of max 700 tokens, 107.3 tok/s, 4 s
+[strata] thinking: 523 of max 700 tokens, 112.8 tok/s, 5 s
+[strata] thinking: 629 of max 700 tokens, 111.2 tok/s, 6 s
+[strata] done: 700 tokens in 7 s (109.0 tok/s) (length, cancel=False), expert cache 86.3% hit (+3.2% of the routed experts over PCIe) [request 5bb9355ecd11, 2026-12-30 13:04:47]
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] thinking: 45 of max 700 tokens, 81.9 tok/s, 1 s
+[strata] thinking: 122 of max 700 tokens, 78.0 tok/s, 2 s
+[strata] thinking: 221 of max 700 tokens, 86.0 tok/s, 3 s
+[strata] thinking: 313 of max 700 tokens, 87.6 tok/s, 4 s
+[strata] thinking: 397 of max 700 tokens, 86.3 tok/s, 5 s
+[strata] answering: 496 of max 700 tokens, 88.2 tok/s, 6 s
+[strata] answering: 598 of max 700 tokens, 90.2 tok/s, 7 s
+[strata] answering: 698 of max 700 tokens, 91.4 tok/s, 8 s
+[strata] done: 700 tokens in 8 s (91.2 tok/s) (length, cancel=False), expert cache 87.6% hit (+2.1% of the routed experts over PCIe) [request dcd791c9e687, 2026-12-30 13:04:56]
+[strata] thinking: 52 of max 700 tokens, 87.0 tok/s, 1 s
+[strata] thinking: 172 of max 700 tokens, 107.2 tok/s, 2 s
+[strata] answering: 289 of max 700 tokens, 110.4 tok/s, 3 s
+[strata] answering: 396 of max 700 tokens, 108.6 tok/s, 4 s
+[strata] answering: 510 of max 700 tokens, 109.7 tok/s, 5 s
+[strata] answering: 621 of max 700 tokens, 109.7 tok/s, 6 s
+[strata] done: 700 tokens in 7 s (109.9 tok/s) (length, cancel=False), expert cache 87.2% hit (+2.8% of the routed experts over PCIe) [request 9e3dd9287e20, 2026-12-30 13:05:04]
+[strata] thinking: 48 of max 700 tokens, 86.8 tok/s, 1 s
+[strata] thinking: 146 of max 700 tokens, 93.0 tok/s, 2 s
+[strata] thinking: 263 of max 700 tokens, 101.5 tok/s, 3 s
+[strata] thinking: 390 of max 700 tokens, 108.2 tok/s, 4 s
+[strata] thinking: 517 of max 700 tokens, 112.0 tok/s, 5 s
+[strata] thinking: 623 of max 700 tokens, 110.9 tok/s, 6 s
+[strata] done: 700 tokens in 7 s (108.0 tok/s) (length, cancel=False), expert cache 85.2% hit (+3.3% of the routed experts over PCIe) [request 05235aff9ef2, 2026-12-30 13:05:12]
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] thinking: 51 of max 700 tokens, 88.1 tok/s, 1 s
+[strata] thinking: 140 of max 700 tokens, 88.2 tok/s, 2 s
+[strata] thinking: 235 of max 700 tokens, 90.5 tok/s, 3 s
+[strata] answering: 330 of max 700 tokens, 91.3 tok/s, 4 s
+[strata] answering: 426 of max 700 tokens, 92.3 tok/s, 5 s
+[strata] answering: 529 of max 700 tokens, 94.0 tok/s, 6 s
+[strata] answering: 625 of max 700 tokens, 94.0 tok/s, 7 s
+[strata] done: 700 tokens in 8 s (93.1 tok/s) (length, cancel=False), expert cache 87.3% hit (+2.4% of the routed experts over PCIe) [request 448b7786afe3, 2026-12-30 13:05:21]
+[strata] thinking: 56 of max 700 tokens, 90.3 tok/s, 1 s
+[strata] thinking: 180 of max 700 tokens, 110.1 tok/s, 2 s
+[strata] answering: 297 of max 700 tokens, 111.7 tok/s, 3 s
+[strata] answering: 406 of max 700 tokens, 110.7 tok/s, 4 s
+[strata] answering: 518 of max 700 tokens, 110.8 tok/s, 5 s
+[strata] answering: 623 of max 700 tokens, 109.7 tok/s, 6 s
+[strata] done: 700 tokens in 7 s (109.5 tok/s) (length, cancel=False), expert cache 87.1% hit (+2.8% of the routed experts over PCIe) [request 2b2346365e75, 2026-12-30 13:05:29]
+[strata] reading the prompt: 2,033 of 2,037 tokens, 1 s so far
+[strata] thinking: 69 of max 500 tokens, 79.7 tok/s, 2 s
+[strata] thinking: 167 of max 500 tokens, 88.9 tok/s, 3 s
+[strata] thinking: 263 of max 500 tokens, 91.1 tok/s, 4 s
+[strata] thinking: 357 of max 500 tokens, 91.7 tok/s, 5 s
+[strata] thinking: 465 of max 500 tokens, 95.0 tok/s, 6 s
+[strata] done: 500 tokens in 7 s (95.5 tok/s) (length, cancel=False), expert cache 83.9% hit (+3.9% of the routed experts over PCIe) [request 7533a50b6c0f, 2026-12-30 13:05:37]
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] reading the prompt: 8,152 of 40,763 tokens, 3 s so far
+[strata] reading the prompt: 16,304 of 40,763 tokens, 7 s so far
+[strata] reading the prompt: 24,456 of 40,763 tokens, 10 s so far
+[strata] reading the prompt: 32,608 of 40,763 tokens, 14 s so far
+[strata] reading the prompt: 40,759 of 40,763 tokens, 17 s so far
+[strata] thinking: 65 of max 500 tokens, 95.8 tok/s, 18 s
+[strata] thinking: 152 of max 500 tokens, 90.3 tok/s, 19 s
+[strata] thinking: 242 of max 500 tokens, 89.9 tok/s, 20 s
+[strata] thinking: 328 of max 500 tokens, 88.5 tok/s, 21 s
+[strata] thinking: 413 of max 500 tokens, 87.8 tok/s, 22 s
+[strata] thinking: 497 of max 500 tokens, 86.8 tok/s, 23 s
+[strata] done: 500 tokens in 23 s (86.6 tok/s) (length, cancel=False), expert cache 85.5% hit (+3.1% of the routed experts over PCIe) [request 7a9d59e12789, 2026-12-30 13:06:02]
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] reading the prompt: 7,890 of 71,014 tokens, 3 s so far
+[strata] reading the prompt: 15,780 of 71,014 tokens, 7 s so far
+[strata] reading the prompt: 23,670 of 71,014 tokens, 10 s so far
+[strata] reading the prompt: 31,560 of 71,014 tokens, 13 s so far
+[strata] reading the prompt: 39,450 of 71,014 tokens, 17 s so far
+[strata] reading the prompt: 47,340 of 71,014 tokens, 20 s so far
+[strata] reading the prompt: 55,230 of 71,014 tokens, 24 s so far
+[strata] reading the prompt: 63,120 of 71,014 tokens, 27 s so far
+[strata] reading the prompt: 71,010 of 71,014 tokens, 31 s so far
+[strata] thinking: 70 of max 500 tokens, 102.8 tok/s, 32 s
+[strata] thinking: 153 of max 500 tokens, 90.3 tok/s, 33 s
+[strata] thinking: 246 of max 500 tokens, 90.8 tok/s, 34 s
+[strata] thinking: 333 of max 500 tokens, 89.6 tok/s, 35 s
+[strata] thinking: 416 of max 500 tokens, 88.0 tok/s, 36 s
+[strata] done: 500 tokens in 37 s (87.8 tok/s) (length, cancel=False), expert cache 86.6% hit (+2.2% of the routed experts over PCIe) [request 6face0dca684, 2026-12-30 13:06:40]
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] reading the prompt: 7,959 of 111,425 tokens, 8 s so far
+[strata] reading the prompt: 23,877 of 111,425 tokens, 15 s so far
+[strata] reading the prompt: 39,795 of 111,425 tokens, 23 s so far
+[strata] reading the prompt: 55,713 of 111,425 tokens, 31 s so far
+[strata] reading the prompt: 71,631 of 111,425 tokens, 39 s so far
+[strata] reading the prompt: 87,549 of 111,425 tokens, 47 s so far
+[strata] reading the prompt: 103,467 of 111,425 tokens, 56 s so far
+[strata] thinking: 59 of max 500 tokens, 81.6 tok/s, 57 s
+[strata] thinking: 131 of max 500 tokens, 75.7 tok/s, 58 s
+[strata] thinking: 231 of max 500 tokens, 84.2 tok/s, 59 s
+[strata] thinking: 321 of max 500 tokens, 85.5 tok/s, 60 s
+[strata] thinking: 424 of max 500 tokens, 89.1 tok/s, 61 s
+[strata] done: 500 tokens in 62 s (91.1 tok/s) (length, cancel=False), expert cache 85.5% hit (+3.0% of the routed experts over PCIe) [request b116c53679a9, 2026-12-30 13:07:44]
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
