@@ -1,0 +1,13 @@
+model,engine,started,test,prompt_tokens,output_tokens,first_token_s,total_s,writing_tok_s
+Nano IQ2_S,Strata 0.2.44,2026-12-27 02:42:44,short-1,51,1500,0.7,32.7,46.9
+Nano IQ2_S,Strata 0.2.44,2026-12-27 02:42:44,short-2,51,1500,0.7,31.3,48.9
+Nano IQ2_S,Strata 0.2.44,2026-12-27 02:42:44,long-1,16615,890,19.0,38.5,45.6
+Nano IQ2_S,Strata 0.2.44,2026-12-27 02:42:44,long-2,16615,716,19.0,34.6,46.0
+Nano Ultra,Strata 0.2.44,2026-12-27 02:50:08,short-1,51,1500,1.1,48.8,31.4
+Nano Ultra,Strata 0.2.44,2026-12-27 02:50:08,short-2,51,1500,1.1,47.7,32.2
+Nano Ultra,Strata 0.2.44,2026-12-27 02:50:08,long-1,16615,700,10.7,33.0,31.3
+Nano Ultra,Strata 0.2.44,2026-12-27 02:50:08,long-2,16615,521,10.6,26.8,32.1
+Nano IQ2_S,llama.cpp b13638,2026-12-27 07:13:46,short-1,51,1500,3.4,88.1,17.7
+Nano IQ2_S,llama.cpp b13638,2026-12-27 07:13:46,short-2,51,1500,0.3,83.9,17.9
+Nano IQ2_S,llama.cpp b13638,2026-12-27 07:13:46,long-1,16615,703,74.0,112.9,18.0
+Nano IQ2_S,llama.cpp b13638,2026-12-27 07:13:46,long-2,16615,687,72.3,110.3,18.1

@@ -1,0 +1,2145 @@
+[strata] sampling defaults from the config: temperature=1.0, top_p=1.0, min_p=0.005
+loading the model (the first start takes a minute or two) ...
+[strata] starting the engine: reading the model's weights ...
+[strata] still starting (20 s) - please wait ...
+[strata] NemoChonk-Nano-95B-A7B: reasoning effort is high for requests that name none; sampling temperature 1.0, top_p 1.0, min_p 0.005 unless the request says
+ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 98304 tokens)
+       open http://127.0.0.1:8080/ in a browser to chat; close this window to stop the model
+[strata] reading the prompt: 3,105 of 3,105 tokens, 4 s so far
+[strata] thinking: 16 of budget 30720 (max 40960) tokens, 18.9 tok/s, 5 s
+[strata] thinking: 41 of budget 30720 (max 40960) tokens, 21.9 tok/s, 6 s
+[strata] thinking: 71 of budget 30720 (max 40960) tokens, 24.7 tok/s, 7 s
+[strata] thinking: 96 of budget 30720 (max 40960) tokens, 24.6 tok/s, 8 s
+[strata] thinking: 124 of budget 30720 (max 40960) tokens, 25.2 tok/s, 9 s
+[strata] thinking: 154 of budget 30720 (max 40960) tokens, 25.8 tok/s, 10 s
+[strata] thinking: 185 of budget 30720 (max 40960) tokens, 26.5 tok/s, 11 s
+[strata] thinking: 216 of budget 30720 (max 40960) tokens, 27.0 tok/s, 12 s
+[strata] thinking: 242 of budget 30720 (max 40960) tokens, 26.8 tok/s, 13 s
+[strata] thinking: 271 of budget 30720 (max 40960) tokens, 27.0 tok/s, 14 s
+[strata] thinking: 304 of budget 30720 (max 40960) tokens, 27.5 tok/s, 15 s
+[strata] thinking: 327 of budget 30720 (max 40960) tokens, 27.1 tok/s, 16 s
+[strata] thinking: 358 of budget 30720 (max 40960) tokens, 27.4 tok/s, 17 s
+[strata] thinking: 388 of budget 30720 (max 40960) tokens, 27.5 tok/s, 18 s
+[strata] thinking: 420 of budget 30720 (max 40960) tokens, 27.8 tok/s, 19 s
+[strata] thinking: 453 of budget 30720 (max 40960) tokens, 28.2 tok/s, 20 s
+[strata] thinking: 487 of budget 30720 (max 40960) tokens, 28.5 tok/s, 21 s
+[strata] thinking: 521 of budget 30720 (max 40960) tokens, 28.8 tok/s, 22 s
+[strata] thinking: 555 of budget 30720 (max 40960) tokens, 29.0 tok/s, 23 s
+[strata] thinking: 591 of budget 30720 (max 40960) tokens, 29.3 tok/s, 24 s
+[strata] thinking: 625 of budget 30720 (max 40960) tokens, 29.5 tok/s, 25 s
+[strata] thinking: 658 of budget 30720 (max 40960) tokens, 29.7 tok/s, 26 s
+[strata] thinking: 690 of budget 30720 (max 40960) tokens, 29.8 tok/s, 27 s
+[strata] thinking: 725 of budget 30720 (max 40960) tokens, 30.0 tok/s, 28 s
+[strata] thinking: 760 of budget 30720 (max 40960) tokens, 30.1 tok/s, 29 s
+[strata] thinking: 791 of budget 30720 (max 40960) tokens, 30.1 tok/s, 30 s
+[strata] thinking: 824 of budget 30720 (max 40960) tokens, 30.2 tok/s, 31 s
+[strata] thinking: 858 of budget 30720 (max 40960) tokens, 30.3 tok/s, 32 s
+[strata] thinking: 890 of budget 30720 (max 40960) tokens, 30.4 tok/s, 33 s
+[strata] thinking: 924 of budget 30720 (max 40960) tokens, 30.5 tok/s, 34 s
+[strata] thinking: 960 of budget 30720 (max 40960) tokens, 30.6 tok/s, 35 s
+[strata] thinking: 995 of budget 30720 (max 40960) tokens, 30.8 tok/s, 36 s
+[strata] thinking: 1032 of budget 30720 (max 40960) tokens, 30.9 tok/s, 37 s
+[strata] thinking: 1068 of budget 30720 (max 40960) tokens, 31.1 tok/s, 38 s
+[strata] thinking: 1105 of budget 30720 (max 40960) tokens, 31.2 tok/s, 39 s
+[strata] thinking: 1141 of budget 30720 (max 40960) tokens, 31.3 tok/s, 40 s
+[strata] thinking: 1175 of budget 30720 (max 40960) tokens, 31.4 tok/s, 41 s
+[strata] thinking: 1210 of budget 30720 (max 40960) tokens, 31.5 tok/s, 42 s
+[strata] thinking: 1244 of budget 30720 (max 40960) tokens, 31.5 tok/s, 43 s
+[strata] thinking: 1279 of budget 30720 (max 40960) tokens, 31.6 tok/s, 44 s
+[strata] thinking: 1312 of budget 30720 (max 40960) tokens, 31.6 tok/s, 45 s
+[strata] thinking: 1344 of budget 30720 (max 40960) tokens, 31.6 tok/s, 46 s
+[strata] thinking: 1381 of budget 30720 (max 40960) tokens, 31.7 tok/s, 47 s
+[strata] thinking: 1415 of budget 30720 (max 40960) tokens, 31.8 tok/s, 48 s
+[strata] thinking: 1451 of budget 30720 (max 40960) tokens, 31.8 tok/s, 49 s
+[strata] thinking: 1485 of budget 30720 (max 40960) tokens, 31.9 tok/s, 50 s
+[strata] thinking: 1521 of budget 30720 (max 40960) tokens, 32.0 tok/s, 51 s
+[strata] thinking: 1554 of budget 30720 (max 40960) tokens, 32.0 tok/s, 52 s
+[strata] thinking: 1590 of budget 30720 (max 40960) tokens, 32.0 tok/s, 53 s
+[strata] thinking: 1626 of budget 30720 (max 40960) tokens, 32.1 tok/s, 54 s
+[strata] thinking: 1661 of budget 30720 (max 40960) tokens, 32.2 tok/s, 55 s
+[strata] thinking: 1693 of budget 30720 (max 40960) tokens, 32.1 tok/s, 56 s
+[strata] thinking: 1730 of budget 30720 (max 40960) tokens, 32.2 tok/s, 57 s
+[strata] thinking: 1766 of budget 30720 (max 40960) tokens, 32.3 tok/s, 58 s
+[strata] thinking: 1803 of budget 30720 (max 40960) tokens, 32.4 tok/s, 59 s
+[strata] thinking: 1840 of budget 30720 (max 40960) tokens, 32.4 tok/s, 60 s
+[strata] thinking: 1875 of budget 30720 (max 40960) tokens, 32.5 tok/s, 61 s
+[strata] thinking: 1908 of budget 30720 (max 40960) tokens, 32.5 tok/s, 62 s
+[strata] thinking: 1941 of budget 30720 (max 40960) tokens, 32.5 tok/s, 63 s
+[strata] thinking: 1977 of budget 30720 (max 40960) tokens, 32.5 tok/s, 64 s
+[strata] thinking: 2013 of budget 30720 (max 40960) tokens, 32.6 tok/s, 65 s
+[strata] thinking: 2049 of budget 30720 (max 40960) tokens, 32.6 tok/s, 66 s
+[strata] thinking: 2087 of budget 30720 (max 40960) tokens, 32.7 tok/s, 68 s
+[strata] thinking: 2126 of budget 30720 (max 40960) tokens, 32.8 tok/s, 69 s
+[strata] thinking: 2162 of budget 30720 (max 40960) tokens, 32.8 tok/s, 70 s
+[strata] thinking: 2195 of budget 30720 (max 40960) tokens, 32.8 tok/s, 71 s
+[strata] thinking: 2232 of budget 30720 (max 40960) tokens, 32.9 tok/s, 72 s
+[strata] thinking: 2270 of budget 30720 (max 40960) tokens, 33.0 tok/s, 73 s
+[strata] thinking: 2308 of budget 30720 (max 40960) tokens, 33.0 tok/s, 74 s
+[strata] thinking: 2346 of budget 30720 (max 40960) tokens, 33.1 tok/s, 75 s
+[strata] thinking: 2383 of budget 30720 (max 40960) tokens, 33.2 tok/s, 76 s
+[strata] thinking: 2420 of budget 30720 (max 40960) tokens, 33.2 tok/s, 77 s
+[strata] thinking: 2456 of budget 30720 (max 40960) tokens, 33.2 tok/s, 78 s
+[strata] thinking: 2496 of budget 30720 (max 40960) tokens, 33.3 tok/s, 79 s
+[strata] thinking: 2537 of budget 30720 (max 40960) tokens, 33.4 tok/s, 80 s
+[strata] thinking: 2574 of budget 30720 (max 40960) tokens, 33.5 tok/s, 81 s
+[strata] thinking: 2610 of budget 30720 (max 40960) tokens, 33.5 tok/s, 82 s
+[strata] thinking: 2645 of budget 30720 (max 40960) tokens, 33.5 tok/s, 83 s
+[strata] thinking: 2680 of budget 30720 (max 40960) tokens, 33.5 tok/s, 84 s
+[strata] thinking: 2712 of budget 30720 (max 40960) tokens, 33.5 tok/s, 85 s
+[strata] thinking: 2746 of budget 30720 (max 40960) tokens, 33.5 tok/s, 86 s
+[strata] thinking: 2782 of budget 30720 (max 40960) tokens, 33.5 tok/s, 87 s
+[strata] thinking: 2817 of budget 30720 (max 40960) tokens, 33.5 tok/s, 88 s
+[strata] thinking: 2852 of budget 30720 (max 40960) tokens, 33.5 tok/s, 89 s
+[strata] thinking: 2888 of budget 30720 (max 40960) tokens, 33.6 tok/s, 90 s
+[strata] thinking: 2926 of budget 30720 (max 40960) tokens, 33.6 tok/s, 91 s
+[strata] thinking: 2963 of budget 30720 (max 40960) tokens, 33.6 tok/s, 92 s
+[strata] thinking: 3000 of budget 30720 (max 40960) tokens, 33.7 tok/s, 93 s
+[strata] thinking: 3036 of budget 30720 (max 40960) tokens, 33.7 tok/s, 94 s
+[strata] thinking: 3072 of budget 30720 (max 40960) tokens, 33.7 tok/s, 95 s
+[strata] thinking: 3107 of budget 30720 (max 40960) tokens, 33.7 tok/s, 96 s
+[strata] thinking: 3144 of budget 30720 (max 40960) tokens, 33.7 tok/s, 97 s
+[strata] thinking: 3181 of budget 30720 (max 40960) tokens, 33.8 tok/s, 98 s
+[strata] thinking: 3218 of budget 30720 (max 40960) tokens, 33.8 tok/s, 99 s
+[strata] thinking: 3256 of budget 30720 (max 40960) tokens, 33.8 tok/s, 100 s
+[strata] thinking: 3292 of budget 30720 (max 40960) tokens, 33.9 tok/s, 101 s
+[strata] thinking: 3330 of budget 30720 (max 40960) tokens, 33.9 tok/s, 102 s
+[strata] thinking: 3368 of budget 30720 (max 40960) tokens, 33.9 tok/s, 103 s
+[strata] thinking: 3401 of budget 30720 (max 40960) tokens, 33.9 tok/s, 104 s
+[strata] thinking: 3436 of budget 30720 (max 40960) tokens, 33.9 tok/s, 105 s
+[strata] thinking: 3470 of budget 30720 (max 40960) tokens, 33.9 tok/s, 106 s
+[strata] thinking: 3506 of budget 30720 (max 40960) tokens, 33.9 tok/s, 107 s
+[strata] thinking: 3540 of budget 30720 (max 40960) tokens, 33.9 tok/s, 108 s
+[strata] thinking: 3572 of budget 30720 (max 40960) tokens, 33.9 tok/s, 109 s
+[strata] thinking: 3605 of budget 30720 (max 40960) tokens, 33.9 tok/s, 110 s
+[strata] thinking: 3635 of budget 30720 (max 40960) tokens, 33.9 tok/s, 111 s
+[strata] thinking: 3669 of budget 30720 (max 40960) tokens, 33.9 tok/s, 112 s
+[strata] thinking: 3703 of budget 30720 (max 40960) tokens, 33.9 tok/s, 113 s
+[strata] thinking: 3735 of budget 30720 (max 40960) tokens, 33.8 tok/s, 114 s
+[strata] thinking: 3769 of budget 30720 (max 40960) tokens, 33.8 tok/s, 115 s
+[strata] thinking: 3805 of budget 30720 (max 40960) tokens, 33.8 tok/s, 116 s
+[strata] thinking: 3837 of budget 30720 (max 40960) tokens, 33.8 tok/s, 117 s
+[strata] thinking: 3870 of budget 30720 (max 40960) tokens, 33.8 tok/s, 118 s
+[strata] thinking: 3904 of budget 30720 (max 40960) tokens, 33.8 tok/s, 119 s
+[strata] thinking: 3939 of budget 30720 (max 40960) tokens, 33.8 tok/s, 120 s
+[strata] thinking: 3975 of budget 30720 (max 40960) tokens, 33.8 tok/s, 121 s
+[strata] thinking: 4011 of budget 30720 (max 40960) tokens, 33.9 tok/s, 122 s
+[strata] thinking: 4044 of budget 30720 (max 40960) tokens, 33.8 tok/s, 123 s
+[strata] thinking: 4079 of budget 30720 (max 40960) tokens, 33.8 tok/s, 124 s
+[strata] thinking: 4115 of budget 30720 (max 40960) tokens, 33.9 tok/s, 125 s
+[strata] thinking: 4147 of budget 30720 (max 40960) tokens, 33.8 tok/s, 126 s
+[strata] thinking: 4179 of budget 30720 (max 40960) tokens, 33.8 tok/s, 127 s
+[strata] thinking: 4212 of budget 30720 (max 40960) tokens, 33.8 tok/s, 128 s
+[strata] thinking: 4245 of budget 30720 (max 40960) tokens, 33.8 tok/s, 129 s
+[strata] thinking: 4278 of budget 30720 (max 40960) tokens, 33.8 tok/s, 130 s
+[strata] thinking: 4313 of budget 30720 (max 40960) tokens, 33.8 tok/s, 131 s
+[strata] thinking: 4348 of budget 30720 (max 40960) tokens, 33.8 tok/s, 132 s
+[strata] thinking: 4384 of budget 30720 (max 40960) tokens, 33.8 tok/s, 133 s
+[strata] thinking: 4420 of budget 30720 (max 40960) tokens, 33.8 tok/s, 134 s
+[strata] thinking: 4457 of budget 30720 (max 40960) tokens, 33.9 tok/s, 135 s
+[strata] thinking: 4490 of budget 30720 (max 40960) tokens, 33.8 tok/s, 136 s
+[strata] thinking: 4524 of budget 30720 (max 40960) tokens, 33.8 tok/s, 137 s
+[strata] thinking: 4558 of budget 30720 (max 40960) tokens, 33.8 tok/s, 138 s
+[strata] thinking: 4594 of budget 30720 (max 40960) tokens, 33.8 tok/s, 139 s
+[strata] thinking: 4630 of budget 30720 (max 40960) tokens, 33.9 tok/s, 140 s
+[strata] thinking: 4665 of budget 30720 (max 40960) tokens, 33.9 tok/s, 141 s
+[strata] thinking: 4703 of budget 30720 (max 40960) tokens, 33.9 tok/s, 142 s
+[strata] thinking: 4742 of budget 30720 (max 40960) tokens, 33.9 tok/s, 143 s
+[strata] thinking: 4779 of budget 30720 (max 40960) tokens, 33.9 tok/s, 144 s
+[strata] thinking: 4817 of budget 30720 (max 40960) tokens, 34.0 tok/s, 145 s
+[strata] thinking: 4855 of budget 30720 (max 40960) tokens, 34.0 tok/s, 146 s
+[strata] thinking: 4891 of budget 30720 (max 40960) tokens, 34.0 tok/s, 148 s
+[strata] thinking: 4925 of budget 30720 (max 40960) tokens, 34.0 tok/s, 149 s
+[strata] thinking: 4959 of budget 30720 (max 40960) tokens, 34.0 tok/s, 150 s
+[strata] thinking: 4995 of budget 30720 (max 40960) tokens, 34.0 tok/s, 151 s
+[strata] thinking: 5031 of budget 30720 (max 40960) tokens, 34.0 tok/s, 152 s
+[strata] thinking: 5066 of budget 30720 (max 40960) tokens, 34.0 tok/s, 153 s
+[strata] thinking: 5102 of budget 30720 (max 40960) tokens, 34.0 tok/s, 154 s
+[strata] thinking: 5139 of budget 30720 (max 40960) tokens, 34.0 tok/s, 155 s
+[strata] thinking: 5176 of budget 30720 (max 40960) tokens, 34.1 tok/s, 156 s
+[strata] thinking: 5214 of budget 30720 (max 40960) tokens, 34.1 tok/s, 157 s
+[strata] thinking: 5249 of budget 30720 (max 40960) tokens, 34.1 tok/s, 158 s
+[strata] thinking: 5287 of budget 30720 (max 40960) tokens, 34.1 tok/s, 159 s
+[strata] thinking: 5318 of budget 30720 (max 40960) tokens, 34.1 tok/s, 160 s
+[strata] thinking: 5353 of budget 30720 (max 40960) tokens, 34.1 tok/s, 161 s
+[strata] thinking: 5386 of budget 30720 (max 40960) tokens, 34.1 tok/s, 162 s
+[strata] thinking: 5421 of budget 30720 (max 40960) tokens, 34.1 tok/s, 163 s
+[strata] thinking: 5458 of budget 30720 (max 40960) tokens, 34.1 tok/s, 164 s
+[strata] thinking: 5495 of budget 30720 (max 40960) tokens, 34.1 tok/s, 165 s
+[strata] thinking: 5532 of budget 30720 (max 40960) tokens, 34.1 tok/s, 166 s
+[strata] thinking: 5568 of budget 30720 (max 40960) tokens, 34.1 tok/s, 167 s
+[strata] thinking: 5604 of budget 30720 (max 40960) tokens, 34.1 tok/s, 168 s
+[strata] thinking: 5638 of budget 30720 (max 40960) tokens, 34.1 tok/s, 169 s
+[strata] thinking: 5672 of budget 30720 (max 40960) tokens, 34.1 tok/s, 170 s
+[strata] thinking: 5708 of budget 30720 (max 40960) tokens, 34.1 tok/s, 171 s
+[strata] thinking: 5742 of budget 30720 (max 40960) tokens, 34.1 tok/s, 172 s
+[strata] thinking: 5776 of budget 30720 (max 40960) tokens, 34.1 tok/s, 173 s
+[strata] thinking: 5814 of budget 30720 (max 40960) tokens, 34.2 tok/s, 174 s
+[strata] thinking: 5851 of budget 30720 (max 40960) tokens, 34.2 tok/s, 175 s
+[strata] thinking: 5890 of budget 30720 (max 40960) tokens, 34.2 tok/s, 176 s
+[strata] thinking: 5927 of budget 30720 (max 40960) tokens, 34.2 tok/s, 177 s
+[strata] thinking: 5964 of budget 30720 (max 40960) tokens, 34.2 tok/s, 178 s
+[strata] thinking: 6000 of budget 30720 (max 40960) tokens, 34.2 tok/s, 179 s
+[strata] thinking: 6033 of budget 30720 (max 40960) tokens, 34.2 tok/s, 180 s
+[strata] thinking: 6068 of budget 30720 (max 40960) tokens, 34.2 tok/s, 181 s
+[strata] thinking: 6102 of budget 30720 (max 40960) tokens, 34.2 tok/s, 182 s
+[strata] thinking: 6135 of budget 30720 (max 40960) tokens, 34.2 tok/s, 183 s
+[strata] thinking: 6169 of budget 30720 (max 40960) tokens, 34.2 tok/s, 184 s
+[strata] thinking: 6206 of budget 30720 (max 40960) tokens, 34.2 tok/s, 185 s
+[strata] thinking: 6245 of budget 30720 (max 40960) tokens, 34.2 tok/s, 186 s
+[strata] thinking: 6283 of budget 30720 (max 40960) tokens, 34.2 tok/s, 187 s
+[strata] thinking: 6319 of budget 30720 (max 40960) tokens, 34.3 tok/s, 188 s
+[strata] thinking: 6353 of budget 30720 (max 40960) tokens, 34.3 tok/s, 189 s
+[strata] thinking: 6388 of budget 30720 (max 40960) tokens, 34.3 tok/s, 190 s
+[strata] thinking: 6421 of budget 30720 (max 40960) tokens, 34.2 tok/s, 191 s
+[strata] thinking: 6454 of budget 30720 (max 40960) tokens, 34.2 tok/s, 192 s
+[strata] thinking: 6489 of budget 30720 (max 40960) tokens, 34.2 tok/s, 193 s
+[strata] thinking: 6525 of budget 30720 (max 40960) tokens, 34.2 tok/s, 194 s
+[strata] thinking: 6562 of budget 30720 (max 40960) tokens, 34.3 tok/s, 195 s
+[strata] thinking: 6597 of budget 30720 (max 40960) tokens, 34.3 tok/s, 196 s
+[strata] thinking: 6633 of budget 30720 (max 40960) tokens, 34.3 tok/s, 197 s
+[strata] thinking: 6667 of budget 30720 (max 40960) tokens, 34.3 tok/s, 198 s
+[strata] thinking: 6701 of budget 30720 (max 40960) tokens, 34.3 tok/s, 199 s
+[strata] thinking: 6734 of budget 30720 (max 40960) tokens, 34.2 tok/s, 200 s
+[strata] thinking: 6765 of budget 30720 (max 40960) tokens, 34.2 tok/s, 201 s
+[strata] thinking: 6799 of budget 30720 (max 40960) tokens, 34.2 tok/s, 202 s
+[strata] thinking: 6834 of budget 30720 (max 40960) tokens, 34.2 tok/s, 203 s
+[strata] thinking: 6866 of budget 30720 (max 40960) tokens, 34.2 tok/s, 204 s
+[strata] thinking: 6901 of budget 30720 (max 40960) tokens, 34.2 tok/s, 205 s
+[strata] thinking: 6937 of budget 30720 (max 40960) tokens, 34.2 tok/s, 206 s
+[strata] thinking: 6973 of budget 30720 (max 40960) tokens, 34.2 tok/s, 207 s
+[strata] thinking: 7007 of budget 30720 (max 40960) tokens, 34.2 tok/s, 208 s
+[strata] thinking: 7042 of budget 30720 (max 40960) tokens, 34.2 tok/s, 209 s
+[strata] thinking: 7078 of budget 30720 (max 40960) tokens, 34.2 tok/s, 211 s
+[strata] thinking: 7110 of budget 30720 (max 40960) tokens, 34.2 tok/s, 212 s
+[strata] thinking: 7145 of budget 30720 (max 40960) tokens, 34.2 tok/s, 213 s
+[strata] thinking: 7178 of budget 30720 (max 40960) tokens, 34.2 tok/s, 214 s
+[strata] thinking: 7212 of budget 30720 (max 40960) tokens, 34.2 tok/s, 215 s
+[strata] thinking: 7245 of budget 30720 (max 40960) tokens, 34.2 tok/s, 216 s
+[strata] thinking: 7282 of budget 30720 (max 40960) tokens, 34.2 tok/s, 217 s
+[strata] thinking: 7320 of budget 30720 (max 40960) tokens, 34.2 tok/s, 218 s
+[strata] thinking: 7358 of budget 30720 (max 40960) tokens, 34.2 tok/s, 219 s
+[strata] thinking: 7395 of budget 30720 (max 40960) tokens, 34.2 tok/s, 220 s
+[strata] thinking: 7427 of budget 30720 (max 40960) tokens, 34.2 tok/s, 221 s
+[strata] thinking: 7461 of budget 30720 (max 40960) tokens, 34.2 tok/s, 222 s
+[strata] thinking: 7493 of budget 30720 (max 40960) tokens, 34.2 tok/s, 223 s
+[strata] thinking: 7525 of budget 30720 (max 40960) tokens, 34.2 tok/s, 224 s
+[strata] thinking: 7561 of budget 30720 (max 40960) tokens, 34.2 tok/s, 225 s
+[strata] thinking: 7596 of budget 30720 (max 40960) tokens, 34.2 tok/s, 226 s
+[strata] thinking: 7634 of budget 30720 (max 40960) tokens, 34.2 tok/s, 227 s
+[strata] thinking: 7670 of budget 30720 (max 40960) tokens, 34.2 tok/s, 228 s
+[strata] thinking: 7698 of budget 30720 (max 40960) tokens, 34.2 tok/s, 229 s
+[strata] thinking: 7724 of budget 30720 (max 40960) tokens, 34.2 tok/s, 230 s
+[strata] thinking: 7752 of budget 30720 (max 40960) tokens, 34.1 tok/s, 231 s
+[strata] thinking: 7781 of budget 30720 (max 40960) tokens, 34.1 tok/s, 232 s
+[strata] thinking: 7809 of budget 30720 (max 40960) tokens, 34.1 tok/s, 233 s
+[strata] thinking: 7838 of budget 30720 (max 40960) tokens, 34.1 tok/s, 234 s
+[strata] thinking: 7869 of budget 30720 (max 40960) tokens, 34.0 tok/s, 235 s
+[strata] thinking: 7900 of budget 30720 (max 40960) tokens, 34.0 tok/s, 236 s
+[strata] thinking: 7930 of budget 30720 (max 40960) tokens, 34.0 tok/s, 237 s
+[strata] thinking: 7964 of budget 30720 (max 40960) tokens, 34.0 tok/s, 238 s
+[strata] thinking: 7999 of budget 30720 (max 40960) tokens, 34.0 tok/s, 239 s
+[strata] thinking: 8033 of budget 30720 (max 40960) tokens, 34.0 tok/s, 240 s
+[strata] thinking: 8066 of budget 30720 (max 40960) tokens, 34.0 tok/s, 241 s
+[strata] thinking: 8098 of budget 30720 (max 40960) tokens, 34.0 tok/s, 242 s
+[strata] thinking: 8132 of budget 30720 (max 40960) tokens, 34.0 tok/s, 243 s
+[strata] thinking: 8167 of budget 30720 (max 40960) tokens, 34.0 tok/s, 244 s
+[strata] thinking: 8202 of budget 30720 (max 40960) tokens, 34.0 tok/s, 245 s
+[strata] thinking: 8237 of budget 30720 (max 40960) tokens, 34.0 tok/s, 246 s
+[strata] thinking: 8271 of budget 30720 (max 40960) tokens, 34.0 tok/s, 247 s
+[strata] thinking: 8304 of budget 30720 (max 40960) tokens, 34.0 tok/s, 248 s
+[strata] thinking: 8340 of budget 30720 (max 40960) tokens, 34.0 tok/s, 249 s
+[strata] thinking: 8375 of budget 30720 (max 40960) tokens, 34.0 tok/s, 250 s
+[strata] thinking: 8412 of budget 30720 (max 40960) tokens, 34.0 tok/s, 251 s
+[strata] thinking: 8446 of budget 30720 (max 40960) tokens, 34.0 tok/s, 252 s
+[strata] thinking: 8480 of budget 30720 (max 40960) tokens, 34.0 tok/s, 253 s
+[strata] thinking: 8513 of budget 30720 (max 40960) tokens, 34.0 tok/s, 254 s
+[strata] thinking: 8544 of budget 30720 (max 40960) tokens, 34.0 tok/s, 255 s
+[strata] thinking: 8576 of budget 30720 (max 40960) tokens, 34.0 tok/s, 256 s
+[strata] thinking: 8607 of budget 30720 (max 40960) tokens, 34.0 tok/s, 257 s
+[strata] thinking: 8639 of budget 30720 (max 40960) tokens, 34.0 tok/s, 258 s
+[strata] thinking: 8675 of budget 30720 (max 40960) tokens, 34.0 tok/s, 259 s
+[strata] thinking: 8709 of budget 30720 (max 40960) tokens, 34.0 tok/s, 260 s
+[strata] thinking: 8743 of budget 30720 (max 40960) tokens, 34.0 tok/s, 261 s
+[strata] thinking: 8778 of budget 30720 (max 40960) tokens, 34.0 tok/s, 262 s
+[strata] thinking: 8813 of budget 30720 (max 40960) tokens, 34.0 tok/s, 263 s
+[strata] thinking: 8846 of budget 30720 (max 40960) tokens, 33.9 tok/s, 264 s
+[strata] thinking: 8879 of budget 30720 (max 40960) tokens, 33.9 tok/s, 265 s
+[strata] thinking: 8913 of budget 30720 (max 40960) tokens, 33.9 tok/s, 266 s
+[strata] thinking: 8947 of budget 30720 (max 40960) tokens, 33.9 tok/s, 267 s
+[strata] thinking: 8979 of budget 30720 (max 40960) tokens, 33.9 tok/s, 268 s
+[strata] thinking: 9016 of budget 30720 (max 40960) tokens, 33.9 tok/s, 269 s
+[strata] thinking: 9052 of budget 30720 (max 40960) tokens, 33.9 tok/s, 270 s
+[strata] thinking: 9085 of budget 30720 (max 40960) tokens, 33.9 tok/s, 271 s
+[strata] thinking: 9120 of budget 30720 (max 40960) tokens, 33.9 tok/s, 272 s
+[strata] thinking: 9156 of budget 30720 (max 40960) tokens, 34.0 tok/s, 273 s
+[strata] thinking: 9188 of budget 30720 (max 40960) tokens, 33.9 tok/s, 274 s
+[strata] thinking: 9220 of budget 30720 (max 40960) tokens, 33.9 tok/s, 275 s
+[strata] thinking: 9254 of budget 30720 (max 40960) tokens, 33.9 tok/s, 276 s
+[strata] thinking: 9287 of budget 30720 (max 40960) tokens, 33.9 tok/s, 277 s
+[strata] thinking: 9318 of budget 30720 (max 40960) tokens, 33.9 tok/s, 278 s
+[strata] thinking: 9353 of budget 30720 (max 40960) tokens, 33.9 tok/s, 279 s
+[strata] thinking: 9387 of budget 30720 (max 40960) tokens, 33.9 tok/s, 280 s
+[strata] thinking: 9424 of budget 30720 (max 40960) tokens, 33.9 tok/s, 281 s
+[strata] thinking: 9459 of budget 30720 (max 40960) tokens, 33.9 tok/s, 282 s
+[strata] thinking: 9494 of budget 30720 (max 40960) tokens, 33.9 tok/s, 283 s
+[strata] thinking: 9526 of budget 30720 (max 40960) tokens, 33.9 tok/s, 285 s
+[strata] thinking: 9558 of budget 30720 (max 40960) tokens, 33.9 tok/s, 286 s
+[strata] thinking: 9591 of budget 30720 (max 40960) tokens, 33.9 tok/s, 287 s
+[strata] thinking: 9625 of budget 30720 (max 40960) tokens, 33.9 tok/s, 288 s
+[strata] thinking: 9660 of budget 30720 (max 40960) tokens, 33.9 tok/s, 289 s
+[strata] thinking: 9695 of budget 30720 (max 40960) tokens, 33.9 tok/s, 290 s
+[strata] thinking: 9731 of budget 30720 (max 40960) tokens, 33.9 tok/s, 291 s
+[strata] thinking: 9765 of budget 30720 (max 40960) tokens, 33.9 tok/s, 292 s
+[strata] thinking: 9802 of budget 30720 (max 40960) tokens, 33.9 tok/s, 293 s
+[strata] thinking: 9837 of budget 30720 (max 40960) tokens, 33.9 tok/s, 294 s
+[strata] thinking: 9873 of budget 30720 (max 40960) tokens, 33.9 tok/s, 295 s
+[strata] thinking: 9904 of budget 30720 (max 40960) tokens, 33.9 tok/s, 296 s
+[strata] thinking: 9934 of budget 30720 (max 40960) tokens, 33.9 tok/s, 297 s
+[strata] thinking: 9967 of budget 30720 (max 40960) tokens, 33.9 tok/s, 298 s
+[strata] thinking: 10000 of budget 30720 (max 40960) tokens, 33.9 tok/s, 299 s
+[strata] thinking: 10035 of budget 30720 (max 40960) tokens, 33.9 tok/s, 300 s
+[strata] thinking: 10072 of budget 30720 (max 40960) tokens, 33.9 tok/s, 301 s
+[strata] thinking: 10106 of budget 30720 (max 40960) tokens, 33.9 tok/s, 302 s
+[strata] thinking: 10139 of budget 30720 (max 40960) tokens, 33.9 tok/s, 303 s
+[strata] thinking: 10173 of budget 30720 (max 40960) tokens, 33.9 tok/s, 304 s
+[strata] thinking: 10209 of budget 30720 (max 40960) tokens, 33.9 tok/s, 305 s
+[strata] thinking: 10241 of budget 30720 (max 40960) tokens, 33.9 tok/s, 306 s
+[strata] thinking: 10275 of budget 30720 (max 40960) tokens, 33.9 tok/s, 307 s
+[strata] thinking: 10310 of budget 30720 (max 40960) tokens, 33.9 tok/s, 308 s
+[strata] thinking: 10344 of budget 30720 (max 40960) tokens, 33.9 tok/s, 309 s
+[strata] thinking: 10374 of budget 30720 (max 40960) tokens, 33.9 tok/s, 310 s
+[strata] thinking: 10406 of budget 30720 (max 40960) tokens, 33.9 tok/s, 311 s
+[strata] thinking: 10438 of budget 30720 (max 40960) tokens, 33.9 tok/s, 312 s
+[strata] thinking: 10470 of budget 30720 (max 40960) tokens, 33.9 tok/s, 313 s
+[strata] thinking: 10505 of budget 30720 (max 40960) tokens, 33.9 tok/s, 314 s
+[strata] thinking: 10542 of budget 30720 (max 40960) tokens, 33.9 tok/s, 315 s
+[strata] thinking: 10579 of budget 30720 (max 40960) tokens, 33.9 tok/s, 316 s
+[strata] thinking: 10609 of budget 30720 (max 40960) tokens, 33.9 tok/s, 317 s
+[strata] thinking: 10640 of budget 30720 (max 40960) tokens, 33.8 tok/s, 318 s
+[strata] thinking: 10670 of budget 30720 (max 40960) tokens, 33.8 tok/s, 319 s
+[strata] thinking: 10702 of budget 30720 (max 40960) tokens, 33.8 tok/s, 320 s
+[strata] thinking: 10735 of budget 30720 (max 40960) tokens, 33.8 tok/s, 321 s
+[strata] thinking: 10770 of budget 30720 (max 40960) tokens, 33.8 tok/s, 322 s
+[strata] thinking: 10805 of budget 30720 (max 40960) tokens, 33.8 tok/s, 323 s
+[strata] thinking: 10840 of budget 30720 (max 40960) tokens, 33.8 tok/s, 324 s
+[strata] thinking: 10876 of budget 30720 (max 40960) tokens, 33.8 tok/s, 325 s
+[strata] thinking: 10908 of budget 30720 (max 40960) tokens, 33.8 tok/s, 326 s
+[strata] thinking: 10943 of budget 30720 (max 40960) tokens, 33.8 tok/s, 327 s
+[strata] thinking: 10980 of budget 30720 (max 40960) tokens, 33.8 tok/s, 328 s
+[strata] thinking: 11010 of budget 30720 (max 40960) tokens, 33.8 tok/s, 329 s
+[strata] thinking: 11045 of budget 30720 (max 40960) tokens, 33.8 tok/s, 330 s
+[strata] thinking: 11082 of budget 30720 (max 40960) tokens, 33.8 tok/s, 331 s
+[strata] thinking: 11118 of budget 30720 (max 40960) tokens, 33.8 tok/s, 332 s
+[strata] thinking: 11154 of budget 30720 (max 40960) tokens, 33.8 tok/s, 333 s
+[strata] thinking: 11185 of budget 30720 (max 40960) tokens, 33.8 tok/s, 334 s
+[strata] thinking: 11216 of budget 30720 (max 40960) tokens, 33.8 tok/s, 335 s
+[strata] thinking: 11249 of budget 30720 (max 40960) tokens, 33.8 tok/s, 336 s
+[strata] thinking: 11284 of budget 30720 (max 40960) tokens, 33.8 tok/s, 337 s
+[strata] thinking: 11320 of budget 30720 (max 40960) tokens, 33.8 tok/s, 338 s
+[strata] thinking: 11355 of budget 30720 (max 40960) tokens, 33.8 tok/s, 339 s
+[strata] thinking: 11392 of budget 30720 (max 40960) tokens, 33.8 tok/s, 340 s
+[strata] thinking: 11429 of budget 30720 (max 40960) tokens, 33.8 tok/s, 341 s
+[strata] thinking: 11466 of budget 30720 (max 40960) tokens, 33.8 tok/s, 342 s
+[strata] thinking: 11504 of budget 30720 (max 40960) tokens, 33.9 tok/s, 343 s
+[strata] thinking: 11542 of budget 30720 (max 40960) tokens, 33.9 tok/s, 344 s
+[strata] thinking: 11580 of budget 30720 (max 40960) tokens, 33.9 tok/s, 345 s
+[strata] thinking: 11619 of budget 30720 (max 40960) tokens, 33.9 tok/s, 346 s
+[strata] thinking: 11655 of budget 30720 (max 40960) tokens, 33.9 tok/s, 347 s
+[strata] thinking: 11689 of budget 30720 (max 40960) tokens, 33.9 tok/s, 349 s
+[strata] thinking: 11724 of budget 30720 (max 40960) tokens, 33.9 tok/s, 350 s
+[strata] thinking: 11760 of budget 30720 (max 40960) tokens, 33.9 tok/s, 351 s
+[strata] thinking: 11796 of budget 30720 (max 40960) tokens, 33.9 tok/s, 352 s
+[strata] thinking: 11831 of budget 30720 (max 40960) tokens, 33.9 tok/s, 353 s
+[strata] thinking: 11868 of budget 30720 (max 40960) tokens, 33.9 tok/s, 354 s
+[strata] thinking: 11906 of budget 30720 (max 40960) tokens, 33.9 tok/s, 355 s
+[strata] thinking: 11942 of budget 30720 (max 40960) tokens, 33.9 tok/s, 356 s
+[strata] thinking: 11975 of budget 30720 (max 40960) tokens, 33.9 tok/s, 357 s
+[strata] thinking: 12011 of budget 30720 (max 40960) tokens, 33.9 tok/s, 358 s
+[strata] thinking: 12046 of budget 30720 (max 40960) tokens, 33.9 tok/s, 359 s
+[strata] thinking: 12079 of budget 30720 (max 40960) tokens, 33.9 tok/s, 360 s
+[strata] thinking: 12113 of budget 30720 (max 40960) tokens, 33.9 tok/s, 361 s
+[strata] thinking: 12147 of budget 30720 (max 40960) tokens, 33.9 tok/s, 362 s
+[strata] thinking: 12179 of budget 30720 (max 40960) tokens, 33.9 tok/s, 363 s
+[strata] thinking: 12213 of budget 30720 (max 40960) tokens, 33.9 tok/s, 364 s
+[strata] thinking: 12251 of budget 30720 (max 40960) tokens, 33.9 tok/s, 365 s
+[strata] thinking: 12289 of budget 30720 (max 40960) tokens, 33.9 tok/s, 366 s
+[strata] thinking: 12326 of budget 30720 (max 40960) tokens, 34.0 tok/s, 367 s
+[strata] thinking: 12363 of budget 30720 (max 40960) tokens, 34.0 tok/s, 368 s
+[strata] thinking: 12398 of budget 30720 (max 40960) tokens, 34.0 tok/s, 369 s
+[strata] thinking: 12429 of budget 30720 (max 40960) tokens, 34.0 tok/s, 370 s
+[strata] thinking: 12460 of budget 30720 (max 40960) tokens, 33.9 tok/s, 371 s
+[strata] thinking: 12494 of budget 30720 (max 40960) tokens, 33.9 tok/s, 372 s
+[strata] thinking: 12530 of budget 30720 (max 40960) tokens, 33.9 tok/s, 373 s
+[strata] thinking: 12563 of budget 30720 (max 40960) tokens, 33.9 tok/s, 374 s
+[strata] thinking: 12598 of budget 30720 (max 40960) tokens, 33.9 tok/s, 375 s
+[strata] thinking: 12636 of budget 30720 (max 40960) tokens, 34.0 tok/s, 376 s
+[strata] thinking: 12672 of budget 30720 (max 40960) tokens, 34.0 tok/s, 377 s
+[strata] thinking: 12709 of budget 30720 (max 40960) tokens, 34.0 tok/s, 378 s
+[strata] thinking: 12741 of budget 30720 (max 40960) tokens, 34.0 tok/s, 379 s
+[strata] thinking: 12776 of budget 30720 (max 40960) tokens, 34.0 tok/s, 380 s
+[strata] thinking: 12811 of budget 30720 (max 40960) tokens, 34.0 tok/s, 381 s
+[strata] thinking: 12847 of budget 30720 (max 40960) tokens, 34.0 tok/s, 382 s
+[strata] thinking: 12882 of budget 30720 (max 40960) tokens, 34.0 tok/s, 383 s
+[strata] thinking: 12916 of budget 30720 (max 40960) tokens, 34.0 tok/s, 384 s
+[strata] thinking: 12952 of budget 30720 (max 40960) tokens, 34.0 tok/s, 385 s
+[strata] thinking: 12988 of budget 30720 (max 40960) tokens, 34.0 tok/s, 386 s
+[strata] thinking: 13023 of budget 30720 (max 40960) tokens, 34.0 tok/s, 387 s
+[strata] thinking: 13060 of budget 30720 (max 40960) tokens, 34.0 tok/s, 388 s
+[strata] thinking: 13097 of budget 30720 (max 40960) tokens, 34.0 tok/s, 389 s
+[strata] thinking: 13125 of budget 30720 (max 40960) tokens, 34.0 tok/s, 390 s
+[strata] thinking: 13156 of budget 30720 (max 40960) tokens, 34.0 tok/s, 391 s
+[strata] thinking: 13187 of budget 30720 (max 40960) tokens, 34.0 tok/s, 392 s
+[strata] thinking: 13220 of budget 30720 (max 40960) tokens, 34.0 tok/s, 393 s
+[strata] thinking: 13252 of budget 30720 (max 40960) tokens, 33.9 tok/s, 394 s
+[strata] thinking: 13286 of budget 30720 (max 40960) tokens, 33.9 tok/s, 395 s
+[strata] thinking: 13321 of budget 30720 (max 40960) tokens, 33.9 tok/s, 396 s
+[strata] thinking: 13356 of budget 30720 (max 40960) tokens, 33.9 tok/s, 397 s
+[strata] thinking: 13392 of budget 30720 (max 40960) tokens, 34.0 tok/s, 398 s
+[strata] thinking: 13429 of budget 30720 (max 40960) tokens, 34.0 tok/s, 399 s
+[strata] thinking: 13463 of budget 30720 (max 40960) tokens, 34.0 tok/s, 400 s
+[strata] thinking: 13496 of budget 30720 (max 40960) tokens, 34.0 tok/s, 401 s
+[strata] thinking: 13531 of budget 30720 (max 40960) tokens, 34.0 tok/s, 402 s
+[strata] thinking: 13568 of budget 30720 (max 40960) tokens, 34.0 tok/s, 403 s
+[strata] thinking: 13602 of budget 30720 (max 40960) tokens, 34.0 tok/s, 404 s
+[strata] thinking: 13636 of budget 30720 (max 40960) tokens, 34.0 tok/s, 405 s
+[strata] thinking: 13671 of budget 30720 (max 40960) tokens, 34.0 tok/s, 406 s
+[strata] thinking: 13708 of budget 30720 (max 40960) tokens, 34.0 tok/s, 407 s
+[strata] thinking: 13744 of budget 30720 (max 40960) tokens, 34.0 tok/s, 408 s
+[strata] thinking: 13779 of budget 30720 (max 40960) tokens, 34.0 tok/s, 409 s
+[strata] thinking: 13814 of budget 30720 (max 40960) tokens, 34.0 tok/s, 410 s
+[strata] thinking: 13850 of budget 30720 (max 40960) tokens, 34.0 tok/s, 411 s
+[strata] thinking: 13887 of budget 30720 (max 40960) tokens, 34.0 tok/s, 412 s
+[strata] thinking: 13921 of budget 30720 (max 40960) tokens, 34.0 tok/s, 413 s
+[strata] thinking: 13953 of budget 30720 (max 40960) tokens, 34.0 tok/s, 414 s
+[strata] thinking: 13986 of budget 30720 (max 40960) tokens, 34.0 tok/s, 415 s
+[strata] thinking: 14020 of budget 30720 (max 40960) tokens, 34.0 tok/s, 416 s
+[strata] thinking: 14054 of budget 30720 (max 40960) tokens, 34.0 tok/s, 417 s
+[strata] thinking: 14090 of budget 30720 (max 40960) tokens, 34.0 tok/s, 418 s
+[strata] thinking: 14123 of budget 30720 (max 40960) tokens, 34.0 tok/s, 419 s
+[strata] thinking: 14154 of budget 30720 (max 40960) tokens, 34.0 tok/s, 420 s
+[strata] thinking: 14187 of budget 30720 (max 40960) tokens, 34.0 tok/s, 421 s
+[strata] thinking: 14220 of budget 30720 (max 40960) tokens, 34.0 tok/s, 422 s
+[strata] thinking: 14254 of budget 30720 (max 40960) tokens, 34.0 tok/s, 423 s
+[strata] thinking: 14283 of budget 30720 (max 40960) tokens, 33.9 tok/s, 425 s
+[strata] thinking: 14312 of budget 30720 (max 40960) tokens, 33.9 tok/s, 426 s
+[strata] thinking: 14343 of budget 30720 (max 40960) tokens, 33.9 tok/s, 427 s
+[strata] thinking: 14376 of budget 30720 (max 40960) tokens, 33.9 tok/s, 428 s
+[strata] thinking: 14410 of budget 30720 (max 40960) tokens, 33.9 tok/s, 429 s
+[strata] thinking: 14446 of budget 30720 (max 40960) tokens, 33.9 tok/s, 430 s
+[strata] thinking: 14482 of budget 30720 (max 40960) tokens, 33.9 tok/s, 431 s
+[strata] thinking: 14516 of budget 30720 (max 40960) tokens, 33.9 tok/s, 432 s
+[strata] thinking: 14551 of budget 30720 (max 40960) tokens, 33.9 tok/s, 433 s
+[strata] thinking: 14588 of budget 30720 (max 40960) tokens, 33.9 tok/s, 434 s
+[strata] thinking: 14624 of budget 30720 (max 40960) tokens, 33.9 tok/s, 435 s
+[strata] thinking: 14661 of budget 30720 (max 40960) tokens, 33.9 tok/s, 436 s
+[strata] thinking: 14693 of budget 30720 (max 40960) tokens, 33.9 tok/s, 437 s
+[strata] thinking: 14723 of budget 30720 (max 40960) tokens, 33.9 tok/s, 438 s
+[strata] thinking: 14756 of budget 30720 (max 40960) tokens, 33.9 tok/s, 439 s
+[strata] thinking: 14792 of budget 30720 (max 40960) tokens, 33.9 tok/s, 440 s
+[strata] thinking: 14826 of budget 30720 (max 40960) tokens, 33.9 tok/s, 441 s
+[strata] thinking: 14854 of budget 30720 (max 40960) tokens, 33.9 tok/s, 442 s
+[strata] thinking: 14883 of budget 30720 (max 40960) tokens, 33.9 tok/s, 443 s
+[strata] thinking: 14912 of budget 30720 (max 40960) tokens, 33.9 tok/s, 444 s
+[strata] thinking: 14942 of budget 30720 (max 40960) tokens, 33.9 tok/s, 445 s
+[strata] thinking: 14971 of budget 30720 (max 40960) tokens, 33.9 tok/s, 446 s
+[strata] thinking: 15001 of budget 30720 (max 40960) tokens, 33.8 tok/s, 447 s
+[strata] thinking: 15034 of budget 30720 (max 40960) tokens, 33.8 tok/s, 448 s
+[strata] thinking: 15068 of budget 30720 (max 40960) tokens, 33.8 tok/s, 449 s
+[strata] thinking: 15098 of budget 30720 (max 40960) tokens, 33.8 tok/s, 450 s
+[strata] thinking: 15131 of budget 30720 (max 40960) tokens, 33.8 tok/s, 451 s
+[strata] thinking: 15161 of budget 30720 (max 40960) tokens, 33.8 tok/s, 452 s
+[strata] thinking: 15194 of budget 30720 (max 40960) tokens, 33.8 tok/s, 453 s
+[strata] thinking: 15229 of budget 30720 (max 40960) tokens, 33.8 tok/s, 454 s
+[strata] thinking: 15262 of budget 30720 (max 40960) tokens, 33.8 tok/s, 455 s
+[strata] thinking: 15294 of budget 30720 (max 40960) tokens, 33.8 tok/s, 456 s
+[strata] thinking: 15323 of budget 30720 (max 40960) tokens, 33.8 tok/s, 457 s
+[strata] thinking: 15353 of budget 30720 (max 40960) tokens, 33.8 tok/s, 458 s
+[strata] thinking: 15381 of budget 30720 (max 40960) tokens, 33.8 tok/s, 459 s
+[strata] thinking: 15410 of budget 30720 (max 40960) tokens, 33.8 tok/s, 460 s
+[strata] thinking: 15443 of budget 30720 (max 40960) tokens, 33.8 tok/s, 461 s
+[strata] thinking: 15477 of budget 30720 (max 40960) tokens, 33.8 tok/s, 462 s
+[strata] thinking: 15510 of budget 30720 (max 40960) tokens, 33.8 tok/s, 463 s
+[strata] thinking: 15540 of budget 30720 (max 40960) tokens, 33.8 tok/s, 464 s
+[strata] thinking: 15573 of budget 30720 (max 40960) tokens, 33.8 tok/s, 465 s
+[strata] thinking: 15605 of budget 30720 (max 40960) tokens, 33.7 tok/s, 466 s
+[strata] thinking: 15635 of budget 30720 (max 40960) tokens, 33.7 tok/s, 467 s
+[strata] thinking: 15667 of budget 30720 (max 40960) tokens, 33.7 tok/s, 468 s
+[strata] thinking: 15699 of budget 30720 (max 40960) tokens, 33.7 tok/s, 469 s
+[strata] thinking: 15732 of budget 30720 (max 40960) tokens, 33.7 tok/s, 470 s
+[strata] thinking: 15766 of budget 30720 (max 40960) tokens, 33.7 tok/s, 471 s
+[strata] thinking: 15801 of budget 30720 (max 40960) tokens, 33.7 tok/s, 472 s
+[strata] thinking: 15836 of budget 30720 (max 40960) tokens, 33.7 tok/s, 473 s
+[strata] thinking: 15871 of budget 30720 (max 40960) tokens, 33.7 tok/s, 474 s
+[strata] thinking: 15902 of budget 30720 (max 40960) tokens, 33.7 tok/s, 475 s
+[strata] thinking: 15937 of budget 30720 (max 40960) tokens, 33.7 tok/s, 476 s
+[strata] thinking: 15972 of budget 30720 (max 40960) tokens, 33.7 tok/s, 477 s
+[strata] thinking: 16003 of budget 30720 (max 40960) tokens, 33.7 tok/s, 478 s
+[strata] thinking: 16038 of budget 30720 (max 40960) tokens, 33.7 tok/s, 479 s
+[strata] thinking: 16076 of budget 30720 (max 40960) tokens, 33.7 tok/s, 480 s
+[strata] thinking: 16113 of budget 30720 (max 40960) tokens, 33.7 tok/s, 481 s
+[strata] thinking: 16145 of budget 30720 (max 40960) tokens, 33.7 tok/s, 482 s
+[strata] thinking: 16178 of budget 30720 (max 40960) tokens, 33.7 tok/s, 483 s
+[strata] thinking: 16210 of budget 30720 (max 40960) tokens, 33.7 tok/s, 484 s
+[strata] thinking: 16242 of budget 30720 (max 40960) tokens, 33.7 tok/s, 485 s
+[strata] thinking: 16276 of budget 30720 (max 40960) tokens, 33.7 tok/s, 486 s
+[strata] thinking: 16310 of budget 30720 (max 40960) tokens, 33.7 tok/s, 487 s
+[strata] thinking: 16346 of budget 30720 (max 40960) tokens, 33.7 tok/s, 489 s
+[strata] thinking: 16378 of budget 30720 (max 40960) tokens, 33.7 tok/s, 490 s
+[strata] thinking: 16413 of budget 30720 (max 40960) tokens, 33.7 tok/s, 491 s
+[strata] thinking: 16446 of budget 30720 (max 40960) tokens, 33.7 tok/s, 492 s
+[strata] thinking: 16482 of budget 30720 (max 40960) tokens, 33.7 tok/s, 493 s
+[strata] thinking: 16518 of budget 30720 (max 40960) tokens, 33.7 tok/s, 494 s
+[strata] thinking: 16553 of budget 30720 (max 40960) tokens, 33.7 tok/s, 495 s
+[strata] thinking: 16587 of budget 30720 (max 40960) tokens, 33.7 tok/s, 496 s
+[strata] thinking: 16621 of budget 30720 (max 40960) tokens, 33.7 tok/s, 497 s
+[strata] thinking: 16658 of budget 30720 (max 40960) tokens, 33.7 tok/s, 498 s
+[strata] thinking: 16693 of budget 30720 (max 40960) tokens, 33.7 tok/s, 499 s
+[strata] thinking: 16730 of budget 30720 (max 40960) tokens, 33.7 tok/s, 500 s
+[strata] thinking: 16767 of budget 30720 (max 40960) tokens, 33.7 tok/s, 501 s
+[strata] thinking: 16805 of budget 30720 (max 40960) tokens, 33.7 tok/s, 502 s
+[strata] thinking: 16843 of budget 30720 (max 40960) tokens, 33.7 tok/s, 503 s
+[strata] thinking: 16881 of budget 30720 (max 40960) tokens, 33.8 tok/s, 504 s
+[strata] thinking: 16910 of budget 30720 (max 40960) tokens, 33.7 tok/s, 505 s
+[strata] thinking: 16942 of budget 30720 (max 40960) tokens, 33.7 tok/s, 506 s
+[strata] thinking: 16975 of budget 30720 (max 40960) tokens, 33.7 tok/s, 507 s
+[strata] thinking: 17008 of budget 30720 (max 40960) tokens, 33.7 tok/s, 508 s
+[strata] thinking: 17043 of budget 30720 (max 40960) tokens, 33.7 tok/s, 509 s
+[strata] thinking: 17076 of budget 30720 (max 40960) tokens, 33.7 tok/s, 510 s
+[strata] thinking: 17109 of budget 30720 (max 40960) tokens, 33.7 tok/s, 511 s
+[strata] thinking: 17143 of budget 30720 (max 40960) tokens, 33.7 tok/s, 512 s
+[strata] thinking: 17177 of budget 30720 (max 40960) tokens, 33.7 tok/s, 513 s
+[strata] thinking: 17213 of budget 30720 (max 40960) tokens, 33.7 tok/s, 514 s
+[strata] thinking: 17249 of budget 30720 (max 40960) tokens, 33.7 tok/s, 515 s
+[strata] thinking: 17285 of budget 30720 (max 40960) tokens, 33.7 tok/s, 516 s
+[strata] thinking: 17316 of budget 30720 (max 40960) tokens, 33.7 tok/s, 517 s
+[strata] thinking: 17348 of budget 30720 (max 40960) tokens, 33.7 tok/s, 518 s
+[strata] thinking: 17382 of budget 30720 (max 40960) tokens, 33.7 tok/s, 519 s
+[strata] thinking: 17416 of budget 30720 (max 40960) tokens, 33.7 tok/s, 520 s
+[strata] thinking: 17449 of budget 30720 (max 40960) tokens, 33.7 tok/s, 521 s
+[strata] thinking: 17483 of budget 30720 (max 40960) tokens, 33.7 tok/s, 522 s
+[strata] thinking: 17517 of budget 30720 (max 40960) tokens, 33.7 tok/s, 523 s
+[strata] thinking: 17549 of budget 30720 (max 40960) tokens, 33.7 tok/s, 524 s
+[strata] thinking: 17581 of budget 30720 (max 40960) tokens, 33.7 tok/s, 525 s
+[strata] thinking: 17616 of budget 30720 (max 40960) tokens, 33.7 tok/s, 526 s
+[strata] thinking: 17651 of budget 30720 (max 40960) tokens, 33.7 tok/s, 527 s
+[strata] thinking: 17683 of budget 30720 (max 40960) tokens, 33.7 tok/s, 528 s
+[strata] thinking: 17715 of budget 30720 (max 40960) tokens, 33.7 tok/s, 529 s
+[strata] thinking: 17745 of budget 30720 (max 40960) tokens, 33.7 tok/s, 530 s
+[strata] thinking: 17777 of budget 30720 (max 40960) tokens, 33.7 tok/s, 531 s
+[strata] thinking: 17808 of budget 30720 (max 40960) tokens, 33.7 tok/s, 532 s
+[strata] thinking: 17841 of budget 30720 (max 40960) tokens, 33.7 tok/s, 533 s
+[strata] thinking: 17874 of budget 30720 (max 40960) tokens, 33.7 tok/s, 534 s
+[strata] thinking: 17906 of budget 30720 (max 40960) tokens, 33.7 tok/s, 535 s
+[strata] thinking: 17940 of budget 30720 (max 40960) tokens, 33.7 tok/s, 536 s
+[strata] thinking: 17973 of budget 30720 (max 40960) tokens, 33.7 tok/s, 537 s
+[strata] thinking: 18005 of budget 30720 (max 40960) tokens, 33.7 tok/s, 538 s
+[strata] thinking: 18038 of budget 30720 (max 40960) tokens, 33.7 tok/s, 539 s
+[strata] thinking: 18073 of budget 30720 (max 40960) tokens, 33.7 tok/s, 540 s
+[strata] thinking: 18104 of budget 30720 (max 40960) tokens, 33.7 tok/s, 541 s
+[strata] thinking: 18136 of budget 30720 (max 40960) tokens, 33.7 tok/s, 542 s
+[strata] thinking: 18169 of budget 30720 (max 40960) tokens, 33.7 tok/s, 543 s
+[strata] thinking: 18204 of budget 30720 (max 40960) tokens, 33.7 tok/s, 544 s
+[strata] thinking: 18240 of budget 30720 (max 40960) tokens, 33.7 tok/s, 546 s
+[strata] thinking: 18275 of budget 30720 (max 40960) tokens, 33.7 tok/s, 547 s
+[strata] thinking: 18312 of budget 30720 (max 40960) tokens, 33.7 tok/s, 548 s
+[strata] thinking: 18345 of budget 30720 (max 40960) tokens, 33.7 tok/s, 549 s
+[strata] thinking: 18377 of budget 30720 (max 40960) tokens, 33.7 tok/s, 550 s
+[strata] thinking: 18409 of budget 30720 (max 40960) tokens, 33.7 tok/s, 551 s
+[strata] thinking: 18442 of budget 30720 (max 40960) tokens, 33.7 tok/s, 552 s
+[strata] thinking: 18473 of budget 30720 (max 40960) tokens, 33.7 tok/s, 553 s
+[strata] thinking: 18503 of budget 30720 (max 40960) tokens, 33.6 tok/s, 554 s
+[strata] thinking: 18536 of budget 30720 (max 40960) tokens, 33.6 tok/s, 555 s
+[strata] thinking: 18571 of budget 30720 (max 40960) tokens, 33.6 tok/s, 556 s
+[strata] thinking: 18606 of budget 30720 (max 40960) tokens, 33.6 tok/s, 557 s
+[strata] thinking: 18639 of budget 30720 (max 40960) tokens, 33.6 tok/s, 558 s
+[strata] thinking: 18672 of budget 30720 (max 40960) tokens, 33.6 tok/s, 559 s
+[strata] thinking: 18706 of budget 30720 (max 40960) tokens, 33.6 tok/s, 560 s
+[strata] thinking: 18740 of budget 30720 (max 40960) tokens, 33.6 tok/s, 561 s
+[strata] thinking: 18775 of budget 30720 (max 40960) tokens, 33.6 tok/s, 562 s
+[strata] thinking: 18805 of budget 30720 (max 40960) tokens, 33.6 tok/s, 563 s
+[strata] thinking: 18838 of budget 30720 (max 40960) tokens, 33.6 tok/s, 564 s
+[strata] thinking: 18874 of budget 30720 (max 40960) tokens, 33.6 tok/s, 565 s
+[strata] thinking: 18910 of budget 30720 (max 40960) tokens, 33.6 tok/s, 566 s
+[strata] thinking: 18946 of budget 30720 (max 40960) tokens, 33.6 tok/s, 567 s
+[strata] thinking: 18983 of budget 30720 (max 40960) tokens, 33.6 tok/s, 568 s
+[strata] thinking: 19013 of budget 30720 (max 40960) tokens, 33.6 tok/s, 569 s
+[strata] thinking: 19044 of budget 30720 (max 40960) tokens, 33.6 tok/s, 570 s
+[strata] thinking: 19078 of budget 30720 (max 40960) tokens, 33.6 tok/s, 571 s
+[strata] thinking: 19112 of budget 30720 (max 40960) tokens, 33.6 tok/s, 572 s
+[strata] thinking: 19149 of budget 30720 (max 40960) tokens, 33.6 tok/s, 573 s
+[strata] thinking: 19184 of budget 30720 (max 40960) tokens, 33.6 tok/s, 574 s
+[strata] thinking: 19216 of budget 30720 (max 40960) tokens, 33.6 tok/s, 575 s
+[strata] thinking: 19248 of budget 30720 (max 40960) tokens, 33.6 tok/s, 576 s
+[strata] thinking: 19284 of budget 30720 (max 40960) tokens, 33.6 tok/s, 577 s
+[strata] thinking: 19318 of budget 30720 (max 40960) tokens, 33.6 tok/s, 578 s
+[strata] thinking: 19354 of budget 30720 (max 40960) tokens, 33.6 tok/s, 579 s
+[strata] thinking: 19389 of budget 30720 (max 40960) tokens, 33.6 tok/s, 580 s
+[strata] thinking: 19423 of budget 30720 (max 40960) tokens, 33.6 tok/s, 581 s
+[strata] thinking: 19459 of budget 30720 (max 40960) tokens, 33.6 tok/s, 582 s
+[strata] thinking: 19493 of budget 30720 (max 40960) tokens, 33.6 tok/s, 583 s
+[strata] thinking: 19530 of budget 30720 (max 40960) tokens, 33.6 tok/s, 584 s
+[strata] thinking: 19566 of budget 30720 (max 40960) tokens, 33.6 tok/s, 585 s
+[strata] thinking: 19604 of budget 30720 (max 40960) tokens, 33.7 tok/s, 586 s
+[strata] thinking: 19633 of budget 30720 (max 40960) tokens, 33.6 tok/s, 587 s
+[strata] thinking: 19670 of budget 30720 (max 40960) tokens, 33.7 tok/s, 588 s
+[strata] thinking: 19709 of budget 30720 (max 40960) tokens, 33.7 tok/s, 589 s
+[strata] thinking: 19744 of budget 30720 (max 40960) tokens, 33.7 tok/s, 590 s
+[strata] thinking: 19777 of budget 30720 (max 40960) tokens, 33.7 tok/s, 591 s
+[strata] thinking: 19810 of budget 30720 (max 40960) tokens, 33.7 tok/s, 592 s
+[strata] thinking: 19841 of budget 30720 (max 40960) tokens, 33.7 tok/s, 593 s
+[strata] thinking: 19874 of budget 30720 (max 40960) tokens, 33.6 tok/s, 594 s
+[strata] thinking: 19909 of budget 30720 (max 40960) tokens, 33.6 tok/s, 595 s
+[strata] thinking: 19946 of budget 30720 (max 40960) tokens, 33.7 tok/s, 596 s
+[strata] thinking: 19981 of budget 30720 (max 40960) tokens, 33.7 tok/s, 597 s
+[strata] thinking: 20015 of budget 30720 (max 40960) tokens, 33.7 tok/s, 598 s
+[strata] thinking: 20052 of budget 30720 (max 40960) tokens, 33.7 tok/s, 599 s
+[strata] thinking: 20089 of budget 30720 (max 40960) tokens, 33.7 tok/s, 600 s
+[strata] thinking: 20125 of budget 30720 (max 40960) tokens, 33.7 tok/s, 601 s
+[strata] thinking: 20161 of budget 30720 (max 40960) tokens, 33.7 tok/s, 602 s
+[strata] thinking: 20197 of budget 30720 (max 40960) tokens, 33.7 tok/s, 603 s
+[strata] thinking: 20233 of budget 30720 (max 40960) tokens, 33.7 tok/s, 604 s
+[strata] thinking: 20269 of budget 30720 (max 40960) tokens, 33.7 tok/s, 605 s
+[strata] thinking: 20305 of budget 30720 (max 40960) tokens, 33.7 tok/s, 606 s
+[strata] thinking: 20341 of budget 30720 (max 40960) tokens, 33.7 tok/s, 607 s
+[strata] thinking: 20377 of budget 30720 (max 40960) tokens, 33.7 tok/s, 609 s
+[strata] thinking: 20413 of budget 30720 (max 40960) tokens, 33.7 tok/s, 610 s
+[strata] thinking: 20450 of budget 30720 (max 40960) tokens, 33.7 tok/s, 611 s
+[strata] thinking: 20487 of budget 30720 (max 40960) tokens, 33.7 tok/s, 612 s
+[strata] thinking: 20521 of budget 30720 (max 40960) tokens, 33.7 tok/s, 613 s
+[strata] thinking: 20557 of budget 30720 (max 40960) tokens, 33.7 tok/s, 614 s
+[strata] thinking: 20592 of budget 30720 (max 40960) tokens, 33.7 tok/s, 615 s
+[strata] thinking: 20627 of budget 30720 (max 40960) tokens, 33.7 tok/s, 616 s
+[strata] thinking: 20663 of budget 30720 (max 40960) tokens, 33.7 tok/s, 617 s
+[strata] thinking: 20700 of budget 30720 (max 40960) tokens, 33.7 tok/s, 618 s
+[strata] thinking: 20736 of budget 30720 (max 40960) tokens, 33.7 tok/s, 619 s
+[strata] thinking: 20772 of budget 30720 (max 40960) tokens, 33.7 tok/s, 620 s
+[strata] thinking: 20806 of budget 30720 (max 40960) tokens, 33.7 tok/s, 621 s
+[strata] thinking: 20840 of budget 30720 (max 40960) tokens, 33.7 tok/s, 622 s
+[strata] thinking: 20877 of budget 30720 (max 40960) tokens, 33.7 tok/s, 623 s
+[strata] thinking: 20914 of budget 30720 (max 40960) tokens, 33.7 tok/s, 624 s
+[strata] thinking: 20952 of budget 30720 (max 40960) tokens, 33.7 tok/s, 625 s
+[strata] thinking: 20987 of budget 30720 (max 40960) tokens, 33.7 tok/s, 626 s
+[strata] thinking: 21021 of budget 30720 (max 40960) tokens, 33.7 tok/s, 627 s
+[strata] thinking: 21060 of budget 30720 (max 40960) tokens, 33.7 tok/s, 628 s
+[strata] thinking: 21098 of budget 30720 (max 40960) tokens, 33.7 tok/s, 629 s
+[strata] thinking: 21133 of budget 30720 (max 40960) tokens, 33.8 tok/s, 630 s
+[strata] thinking: 21168 of budget 30720 (max 40960) tokens, 33.8 tok/s, 631 s
+[strata] thinking: 21202 of budget 30720 (max 40960) tokens, 33.8 tok/s, 632 s
+[strata] thinking: 21233 of budget 30720 (max 40960) tokens, 33.7 tok/s, 633 s
+[strata] thinking: 21267 of budget 30720 (max 40960) tokens, 33.7 tok/s, 634 s
+[strata] thinking: 21303 of budget 30720 (max 40960) tokens, 33.7 tok/s, 635 s
+[strata] thinking: 21338 of budget 30720 (max 40960) tokens, 33.7 tok/s, 636 s
+[strata] thinking: 21374 of budget 30720 (max 40960) tokens, 33.8 tok/s, 637 s
+[strata] thinking: 21407 of budget 30720 (max 40960) tokens, 33.8 tok/s, 638 s
+[strata] thinking: 21442 of budget 30720 (max 40960) tokens, 33.8 tok/s, 639 s
+[strata] thinking: 21476 of budget 30720 (max 40960) tokens, 33.8 tok/s, 640 s
+[strata] thinking: 21511 of budget 30720 (max 40960) tokens, 33.8 tok/s, 641 s
+[strata] thinking: 21546 of budget 30720 (max 40960) tokens, 33.8 tok/s, 642 s
+[strata] thinking: 21580 of budget 30720 (max 40960) tokens, 33.8 tok/s, 643 s
+[strata] thinking: 21617 of budget 30720 (max 40960) tokens, 33.8 tok/s, 644 s
+[strata] thinking: 21652 of budget 30720 (max 40960) tokens, 33.8 tok/s, 645 s
+[strata] thinking: 21690 of budget 30720 (max 40960) tokens, 33.8 tok/s, 646 s
+[strata] thinking: 21723 of budget 30720 (max 40960) tokens, 33.8 tok/s, 647 s
+[strata] thinking: 21758 of budget 30720 (max 40960) tokens, 33.8 tok/s, 648 s
+[strata] thinking: 21794 of budget 30720 (max 40960) tokens, 33.8 tok/s, 649 s
+[strata] thinking: 21831 of budget 30720 (max 40960) tokens, 33.8 tok/s, 650 s
+[strata] thinking: 21869 of budget 30720 (max 40960) tokens, 33.8 tok/s, 651 s
+[strata] thinking: 21904 of budget 30720 (max 40960) tokens, 33.8 tok/s, 652 s
+[strata] thinking: 21940 of budget 30720 (max 40960) tokens, 33.8 tok/s, 653 s
+[strata] thinking: 21970 of budget 30720 (max 40960) tokens, 33.8 tok/s, 654 s
+[strata] thinking: 21996 of budget 30720 (max 40960) tokens, 33.8 tok/s, 655 s
+[strata] thinking: 22025 of budget 30720 (max 40960) tokens, 33.8 tok/s, 656 s
+[strata] thinking: 22056 of budget 30720 (max 40960) tokens, 33.7 tok/s, 657 s
+[strata] thinking: 22091 of budget 30720 (max 40960) tokens, 33.7 tok/s, 658 s
+[strata] thinking: 22123 of budget 30720 (max 40960) tokens, 33.7 tok/s, 659 s
+[strata] thinking: 22158 of budget 30720 (max 40960) tokens, 33.7 tok/s, 660 s
+[strata] thinking: 22190 of budget 30720 (max 40960) tokens, 33.7 tok/s, 661 s
+[strata] thinking: 22222 of budget 30720 (max 40960) tokens, 33.7 tok/s, 662 s
+[strata] thinking: 22254 of budget 30720 (max 40960) tokens, 33.7 tok/s, 663 s
+[strata] thinking: 22288 of budget 30720 (max 40960) tokens, 33.7 tok/s, 664 s
+[strata] thinking: 22318 of budget 30720 (max 40960) tokens, 33.7 tok/s, 665 s
+[strata] thinking: 22350 of budget 30720 (max 40960) tokens, 33.7 tok/s, 666 s
+[strata] thinking: 22382 of budget 30720 (max 40960) tokens, 33.7 tok/s, 667 s
+[strata] thinking: 22412 of budget 30720 (max 40960) tokens, 33.7 tok/s, 668 s
+[strata] thinking: 22443 of budget 30720 (max 40960) tokens, 33.7 tok/s, 669 s
+[strata] thinking: 22476 of budget 30720 (max 40960) tokens, 33.7 tok/s, 670 s
+[strata] thinking: 22510 of budget 30720 (max 40960) tokens, 33.7 tok/s, 671 s
+[strata] thinking: 22543 of budget 30720 (max 40960) tokens, 33.7 tok/s, 673 s
+[strata] thinking: 22570 of budget 30720 (max 40960) tokens, 33.7 tok/s, 674 s
+[strata] thinking: 22600 of budget 30720 (max 40960) tokens, 33.7 tok/s, 675 s
+[strata] thinking: 22632 of budget 30720 (max 40960) tokens, 33.7 tok/s, 676 s
+[strata] thinking: 22664 of budget 30720 (max 40960) tokens, 33.7 tok/s, 677 s
+[strata] thinking: 22698 of budget 30720 (max 40960) tokens, 33.7 tok/s, 678 s
+[strata] thinking: 22731 of budget 30720 (max 40960) tokens, 33.7 tok/s, 679 s
+[strata] thinking: 22765 of budget 30720 (max 40960) tokens, 33.7 tok/s, 680 s
+[strata] thinking: 22797 of budget 30720 (max 40960) tokens, 33.7 tok/s, 681 s
+[strata] thinking: 22828 of budget 30720 (max 40960) tokens, 33.7 tok/s, 682 s
+[strata] thinking: 22859 of budget 30720 (max 40960) tokens, 33.7 tok/s, 683 s
+[strata] thinking: 22894 of budget 30720 (max 40960) tokens, 33.7 tok/s, 684 s
+[strata] thinking: 22927 of budget 30720 (max 40960) tokens, 33.7 tok/s, 685 s
+[strata] thinking: 22960 of budget 30720 (max 40960) tokens, 33.7 tok/s, 686 s
+[strata] thinking: 22995 of budget 30720 (max 40960) tokens, 33.7 tok/s, 687 s
+[strata] thinking: 23030 of budget 30720 (max 40960) tokens, 33.7 tok/s, 688 s
+[strata] thinking: 23066 of budget 30720 (max 40960) tokens, 33.7 tok/s, 689 s
+[strata] thinking: 23097 of budget 30720 (max 40960) tokens, 33.7 tok/s, 690 s
+[strata] thinking: 23130 of budget 30720 (max 40960) tokens, 33.7 tok/s, 691 s
+[strata] thinking: 23164 of budget 30720 (max 40960) tokens, 33.7 tok/s, 692 s
+[strata] thinking: 23200 of budget 30720 (max 40960) tokens, 33.7 tok/s, 693 s
+[strata] thinking: 23232 of budget 30720 (max 40960) tokens, 33.7 tok/s, 694 s
+[strata] thinking: 23264 of budget 30720 (max 40960) tokens, 33.7 tok/s, 695 s
+[strata] thinking: 23296 of budget 30720 (max 40960) tokens, 33.7 tok/s, 696 s
+[strata] thinking: 23327 of budget 30720 (max 40960) tokens, 33.7 tok/s, 697 s
+[strata] thinking: 23359 of budget 30720 (max 40960) tokens, 33.7 tok/s, 698 s
+[strata] thinking: 23392 of budget 30720 (max 40960) tokens, 33.7 tok/s, 699 s
+[strata] thinking: 23426 of budget 30720 (max 40960) tokens, 33.7 tok/s, 700 s
+[strata] thinking: 23462 of budget 30720 (max 40960) tokens, 33.7 tok/s, 701 s
+[strata] thinking: 23499 of budget 30720 (max 40960) tokens, 33.7 tok/s, 702 s
+[strata] thinking: 23537 of budget 30720 (max 40960) tokens, 33.7 tok/s, 703 s
+[strata] thinking: 23575 of budget 30720 (max 40960) tokens, 33.7 tok/s, 704 s
+[strata] thinking: 23607 of budget 30720 (max 40960) tokens, 33.7 tok/s, 705 s
+[strata] thinking: 23639 of budget 30720 (max 40960) tokens, 33.7 tok/s, 706 s
+[strata] thinking: 23672 of budget 30720 (max 40960) tokens, 33.7 tok/s, 707 s
+[strata] thinking: 23706 of budget 30720 (max 40960) tokens, 33.7 tok/s, 708 s
+[strata] thinking: 23741 of budget 30720 (max 40960) tokens, 33.7 tok/s, 709 s
+[strata] thinking: 23771 of budget 30720 (max 40960) tokens, 33.7 tok/s, 710 s
+[strata] thinking: 23804 of budget 30720 (max 40960) tokens, 33.7 tok/s, 711 s
+[strata] thinking: 23838 of budget 30720 (max 40960) tokens, 33.7 tok/s, 712 s
+[strata] thinking: 23872 of budget 30720 (max 40960) tokens, 33.7 tok/s, 713 s
+[strata] thinking: 23905 of budget 30720 (max 40960) tokens, 33.7 tok/s, 714 s
+[strata] thinking: 23937 of budget 30720 (max 40960) tokens, 33.6 tok/s, 715 s
+[strata] thinking: 23971 of budget 30720 (max 40960) tokens, 33.6 tok/s, 716 s
+[strata] thinking: 24004 of budget 30720 (max 40960) tokens, 33.6 tok/s, 717 s
+[strata] thinking: 24032 of budget 30720 (max 40960) tokens, 33.6 tok/s, 718 s
+[strata] thinking: 24060 of budget 30720 (max 40960) tokens, 33.6 tok/s, 719 s
+[strata] thinking: 24090 of budget 30720 (max 40960) tokens, 33.6 tok/s, 720 s
+[strata] thinking: 24123 of budget 30720 (max 40960) tokens, 33.6 tok/s, 721 s
+[strata] thinking: 24157 of budget 30720 (max 40960) tokens, 33.6 tok/s, 722 s
+[strata] thinking: 24189 of budget 30720 (max 40960) tokens, 33.6 tok/s, 723 s
+[strata] thinking: 24222 of budget 30720 (max 40960) tokens, 33.6 tok/s, 724 s
+[strata] thinking: 24256 of budget 30720 (max 40960) tokens, 33.6 tok/s, 725 s
+[strata] thinking: 24289 of budget 30720 (max 40960) tokens, 33.6 tok/s, 726 s
+[strata] thinking: 24322 of budget 30720 (max 40960) tokens, 33.6 tok/s, 727 s
+[strata] thinking: 24356 of budget 30720 (max 40960) tokens, 33.6 tok/s, 728 s
+[strata] thinking: 24390 of budget 30720 (max 40960) tokens, 33.6 tok/s, 729 s
+[strata] thinking: 24423 of budget 30720 (max 40960) tokens, 33.6 tok/s, 730 s
+[strata] thinking: 24456 of budget 30720 (max 40960) tokens, 33.6 tok/s, 731 s
+[strata] thinking: 24486 of budget 30720 (max 40960) tokens, 33.6 tok/s, 732 s
+[strata] thinking: 24520 of budget 30720 (max 40960) tokens, 33.6 tok/s, 733 s
+[strata] thinking: 24555 of budget 30720 (max 40960) tokens, 33.6 tok/s, 734 s
+[strata] thinking: 24587 of budget 30720 (max 40960) tokens, 33.6 tok/s, 735 s
+[strata] thinking: 24618 of budget 30720 (max 40960) tokens, 33.6 tok/s, 736 s
+[strata] thinking: 24649 of budget 30720 (max 40960) tokens, 33.6 tok/s, 737 s
+[strata] thinking: 24681 of budget 30720 (max 40960) tokens, 33.6 tok/s, 738 s
+[strata] thinking: 24715 of budget 30720 (max 40960) tokens, 33.6 tok/s, 739 s
+[strata] thinking: 24749 of budget 30720 (max 40960) tokens, 33.6 tok/s, 740 s
+[strata] thinking: 24782 of budget 30720 (max 40960) tokens, 33.6 tok/s, 741 s
+[strata] thinking: 24812 of budget 30720 (max 40960) tokens, 33.6 tok/s, 743 s
+[strata] thinking: 24843 of budget 30720 (max 40960) tokens, 33.6 tok/s, 744 s
+[strata] thinking: 24876 of budget 30720 (max 40960) tokens, 33.6 tok/s, 745 s
+[strata] thinking: 24909 of budget 30720 (max 40960) tokens, 33.6 tok/s, 746 s
+[strata] thinking: 24943 of budget 30720 (max 40960) tokens, 33.6 tok/s, 747 s
+[strata] thinking: 24977 of budget 30720 (max 40960) tokens, 33.6 tok/s, 748 s
+[strata] thinking: 25012 of budget 30720 (max 40960) tokens, 33.6 tok/s, 749 s
+[strata] thinking: 25047 of budget 30720 (max 40960) tokens, 33.6 tok/s, 750 s
+[strata] thinking: 25080 of budget 30720 (max 40960) tokens, 33.6 tok/s, 751 s
+[strata] thinking: 25112 of budget 30720 (max 40960) tokens, 33.6 tok/s, 752 s
+[strata] thinking: 25147 of budget 30720 (max 40960) tokens, 33.6 tok/s, 753 s
+[strata] thinking: 25182 of budget 30720 (max 40960) tokens, 33.6 tok/s, 754 s
+[strata] thinking: 25218 of budget 30720 (max 40960) tokens, 33.6 tok/s, 755 s
+[strata] thinking: 25254 of budget 30720 (max 40960) tokens, 33.6 tok/s, 756 s
+[strata] thinking: 25288 of budget 30720 (max 40960) tokens, 33.6 tok/s, 757 s
+[strata] thinking: 25320 of budget 30720 (max 40960) tokens, 33.6 tok/s, 758 s
+[strata] thinking: 25353 of budget 30720 (max 40960) tokens, 33.6 tok/s, 759 s
+[strata] thinking: 25387 of budget 30720 (max 40960) tokens, 33.6 tok/s, 760 s
+[strata] thinking: 25420 of budget 30720 (max 40960) tokens, 33.6 tok/s, 761 s
+[strata] thinking: 25454 of budget 30720 (max 40960) tokens, 33.6 tok/s, 762 s
+[strata] thinking: 25489 of budget 30720 (max 40960) tokens, 33.6 tok/s, 763 s
+[strata] thinking: 25526 of budget 30720 (max 40960) tokens, 33.6 tok/s, 764 s
+[strata] thinking: 25563 of budget 30720 (max 40960) tokens, 33.6 tok/s, 765 s
+[strata] thinking: 25600 of budget 30720 (max 40960) tokens, 33.6 tok/s, 766 s
+[strata] thinking: 25637 of budget 30720 (max 40960) tokens, 33.6 tok/s, 767 s
+[strata] thinking: 25672 of budget 30720 (max 40960) tokens, 33.6 tok/s, 768 s
+[strata] thinking: 25706 of budget 30720 (max 40960) tokens, 33.6 tok/s, 769 s
+[strata] thinking: 25740 of budget 30720 (max 40960) tokens, 33.6 tok/s, 770 s
+[strata] thinking: 25777 of budget 30720 (max 40960) tokens, 33.6 tok/s, 771 s
+[strata] thinking: 25815 of budget 30720 (max 40960) tokens, 33.6 tok/s, 772 s
+[strata] thinking: 25853 of budget 30720 (max 40960) tokens, 33.6 tok/s, 773 s
+[strata] thinking: 25888 of budget 30720 (max 40960) tokens, 33.6 tok/s, 774 s
+[strata] thinking: 25920 of budget 30720 (max 40960) tokens, 33.6 tok/s, 775 s
+[strata] thinking: 25953 of budget 30720 (max 40960) tokens, 33.6 tok/s, 776 s
+[strata] thinking: 25986 of budget 30720 (max 40960) tokens, 33.6 tok/s, 777 s
+[strata] thinking: 26019 of budget 30720 (max 40960) tokens, 33.6 tok/s, 778 s
+[strata] thinking: 26054 of budget 30720 (max 40960) tokens, 33.6 tok/s, 779 s
+[strata] thinking: 26089 of budget 30720 (max 40960) tokens, 33.6 tok/s, 780 s
+[strata] thinking: 26123 of budget 30720 (max 40960) tokens, 33.6 tok/s, 781 s
+[strata] thinking: 26158 of budget 30720 (max 40960) tokens, 33.6 tok/s, 782 s
+[strata] thinking: 26192 of budget 30720 (max 40960) tokens, 33.6 tok/s, 783 s
+[strata] thinking: 26224 of budget 30720 (max 40960) tokens, 33.6 tok/s, 784 s
+[strata] thinking: 26259 of budget 30720 (max 40960) tokens, 33.6 tok/s, 785 s
+[strata] thinking: 26296 of budget 30720 (max 40960) tokens, 33.6 tok/s, 786 s
+[strata] thinking: 26330 of budget 30720 (max 40960) tokens, 33.6 tok/s, 787 s
+[strata] thinking: 26362 of budget 30720 (max 40960) tokens, 33.6 tok/s, 788 s
+[strata] thinking: 26396 of budget 30720 (max 40960) tokens, 33.6 tok/s, 789 s
+[strata] thinking: 26430 of budget 30720 (max 40960) tokens, 33.6 tok/s, 790 s
+[strata] thinking: 26463 of budget 30720 (max 40960) tokens, 33.6 tok/s, 791 s
+[strata] thinking: 26494 of budget 30720 (max 40960) tokens, 33.6 tok/s, 792 s
+[strata] thinking: 26526 of budget 30720 (max 40960) tokens, 33.6 tok/s, 793 s
+[strata] thinking: 26558 of budget 30720 (max 40960) tokens, 33.6 tok/s, 794 s
+[strata] thinking: 26590 of budget 30720 (max 40960) tokens, 33.6 tok/s, 795 s
+[strata] thinking: 26624 of budget 30720 (max 40960) tokens, 33.6 tok/s, 796 s
+[strata] thinking: 26660 of budget 30720 (max 40960) tokens, 33.6 tok/s, 797 s
+[strata] thinking: 26694 of budget 30720 (max 40960) tokens, 33.6 tok/s, 798 s
+[strata] thinking: 26727 of budget 30720 (max 40960) tokens, 33.6 tok/s, 799 s
+[strata] thinking: 26761 of budget 30720 (max 40960) tokens, 33.6 tok/s, 800 s
+[strata] thinking: 26793 of budget 30720 (max 40960) tokens, 33.6 tok/s, 801 s
+[strata] thinking: 26826 of budget 30720 (max 40960) tokens, 33.6 tok/s, 802 s
+[strata] thinking: 26860 of budget 30720 (max 40960) tokens, 33.6 tok/s, 803 s
+[strata] thinking: 26896 of budget 30720 (max 40960) tokens, 33.6 tok/s, 804 s
+[strata] thinking: 26927 of budget 30720 (max 40960) tokens, 33.6 tok/s, 805 s
+[strata] thinking: 26961 of budget 30720 (max 40960) tokens, 33.6 tok/s, 806 s
+[strata] thinking: 26996 of budget 30720 (max 40960) tokens, 33.6 tok/s, 807 s
+[strata] thinking: 27029 of budget 30720 (max 40960) tokens, 33.6 tok/s, 808 s
+[strata] thinking: 27063 of budget 30720 (max 40960) tokens, 33.6 tok/s, 810 s
+[strata] thinking: 27097 of budget 30720 (max 40960) tokens, 33.6 tok/s, 811 s
+[strata] thinking: 27134 of budget 30720 (max 40960) tokens, 33.6 tok/s, 812 s
+[strata] thinking: 27166 of budget 30720 (max 40960) tokens, 33.6 tok/s, 813 s
+[strata] thinking: 27201 of budget 30720 (max 40960) tokens, 33.6 tok/s, 814 s
+[strata] thinking: 27235 of budget 30720 (max 40960) tokens, 33.6 tok/s, 815 s
+[strata] thinking: 27269 of budget 30720 (max 40960) tokens, 33.6 tok/s, 816 s
+[strata] thinking: 27303 of budget 30720 (max 40960) tokens, 33.6 tok/s, 817 s
+[strata] thinking: 27338 of budget 30720 (max 40960) tokens, 33.6 tok/s, 818 s
+[strata] thinking: 27372 of budget 30720 (max 40960) tokens, 33.6 tok/s, 819 s
+[strata] thinking: 27405 of budget 30720 (max 40960) tokens, 33.6 tok/s, 820 s
+[strata] thinking: 27437 of budget 30720 (max 40960) tokens, 33.6 tok/s, 821 s
+[strata] thinking: 27471 of budget 30720 (max 40960) tokens, 33.6 tok/s, 822 s
+[strata] thinking: 27503 of budget 30720 (max 40960) tokens, 33.6 tok/s, 823 s
+[strata] thinking: 27535 of budget 30720 (max 40960) tokens, 33.6 tok/s, 824 s
+[strata] thinking: 27568 of budget 30720 (max 40960) tokens, 33.6 tok/s, 825 s
+[strata] thinking: 27601 of budget 30720 (max 40960) tokens, 33.6 tok/s, 826 s
+[strata] thinking: 27636 of budget 30720 (max 40960) tokens, 33.6 tok/s, 827 s
+[strata] thinking: 27669 of budget 30720 (max 40960) tokens, 33.6 tok/s, 828 s
+[strata] thinking: 27701 of budget 30720 (max 40960) tokens, 33.6 tok/s, 829 s
+[strata] thinking: 27733 of budget 30720 (max 40960) tokens, 33.6 tok/s, 830 s
+[strata] thinking: 27766 of budget 30720 (max 40960) tokens, 33.6 tok/s, 831 s
+[strata] thinking: 27803 of budget 30720 (max 40960) tokens, 33.6 tok/s, 832 s
+[strata] thinking: 27839 of budget 30720 (max 40960) tokens, 33.6 tok/s, 833 s
+[strata] thinking: 27875 of budget 30720 (max 40960) tokens, 33.6 tok/s, 834 s
+[strata] thinking: 27911 of budget 30720 (max 40960) tokens, 33.6 tok/s, 835 s
+[strata] thinking: 27948 of budget 30720 (max 40960) tokens, 33.6 tok/s, 836 s
+[strata] thinking: 27984 of budget 30720 (max 40960) tokens, 33.6 tok/s, 837 s
+[strata] thinking: 28023 of budget 30720 (max 40960) tokens, 33.6 tok/s, 838 s
+[strata] thinking: 28058 of budget 30720 (max 40960) tokens, 33.6 tok/s, 839 s
+[strata] thinking: 28094 of budget 30720 (max 40960) tokens, 33.6 tok/s, 840 s
+[strata] thinking: 28130 of budget 30720 (max 40960) tokens, 33.6 tok/s, 841 s
+[strata] thinking: 28159 of budget 30720 (max 40960) tokens, 33.6 tok/s, 842 s
+[strata] thinking: 28192 of budget 30720 (max 40960) tokens, 33.6 tok/s, 843 s
+[strata] thinking: 28227 of budget 30720 (max 40960) tokens, 33.6 tok/s, 844 s
+[strata] thinking: 28262 of budget 30720 (max 40960) tokens, 33.6 tok/s, 845 s
+[strata] thinking: 28298 of budget 30720 (max 40960) tokens, 33.6 tok/s, 846 s
+[strata] thinking: 28335 of budget 30720 (max 40960) tokens, 33.6 tok/s, 847 s
+[strata] thinking: 28372 of budget 30720 (max 40960) tokens, 33.6 tok/s, 848 s
+[strata] thinking: 28407 of budget 30720 (max 40960) tokens, 33.6 tok/s, 849 s
+[strata] thinking: 28441 of budget 30720 (max 40960) tokens, 33.6 tok/s, 850 s
+[strata] thinking: 28470 of budget 30720 (max 40960) tokens, 33.6 tok/s, 851 s
+[strata] thinking: 28496 of budget 30720 (max 40960) tokens, 33.6 tok/s, 852 s
+[strata] thinking: 28519 of budget 30720 (max 40960) tokens, 33.6 tok/s, 853 s
+[strata] thinking: 28547 of budget 30720 (max 40960) tokens, 33.6 tok/s, 854 s
+[strata] thinking: 28578 of budget 30720 (max 40960) tokens, 33.6 tok/s, 855 s
+[strata] thinking: 28607 of budget 30720 (max 40960) tokens, 33.6 tok/s, 856 s
+[strata] thinking: 28638 of budget 30720 (max 40960) tokens, 33.6 tok/s, 857 s
+[strata] thinking: 28672 of budget 30720 (max 40960) tokens, 33.6 tok/s, 858 s
+[strata] thinking: 28707 of budget 30720 (max 40960) tokens, 33.6 tok/s, 859 s
+[strata] thinking: 28741 of budget 30720 (max 40960) tokens, 33.6 tok/s, 860 s
+[strata] thinking: 28776 of budget 30720 (max 40960) tokens, 33.6 tok/s, 861 s
+[strata] thinking: 28811 of budget 30720 (max 40960) tokens, 33.6 tok/s, 862 s
+[strata] thinking: 28845 of budget 30720 (max 40960) tokens, 33.6 tok/s, 863 s
+[strata] thinking: 28878 of budget 30720 (max 40960) tokens, 33.6 tok/s, 864 s
+[strata] thinking: 28909 of budget 30720 (max 40960) tokens, 33.5 tok/s, 865 s
+[strata] thinking: 28943 of budget 30720 (max 40960) tokens, 33.6 tok/s, 866 s
+[strata] thinking: 28976 of budget 30720 (max 40960) tokens, 33.5 tok/s, 867 s
+[strata] thinking: 29011 of budget 30720 (max 40960) tokens, 33.5 tok/s, 868 s
+[strata] thinking: 29045 of budget 30720 (max 40960) tokens, 33.5 tok/s, 869 s
+[strata] thinking: 29077 of budget 30720 (max 40960) tokens, 33.5 tok/s, 870 s
+[strata] thinking: 29112 of budget 30720 (max 40960) tokens, 33.5 tok/s, 871 s
+[strata] thinking: 29147 of budget 30720 (max 40960) tokens, 33.5 tok/s, 872 s
+[strata] thinking: 29181 of budget 30720 (max 40960) tokens, 33.6 tok/s, 873 s
+[strata] thinking: 29214 of budget 30720 (max 40960) tokens, 33.5 tok/s, 874 s
+[strata] thinking: 29247 of budget 30720 (max 40960) tokens, 33.5 tok/s, 875 s
+[strata] thinking: 29280 of budget 30720 (max 40960) tokens, 33.5 tok/s, 876 s
+[strata] thinking: 29313 of budget 30720 (max 40960) tokens, 33.5 tok/s, 877 s
+[strata] thinking: 29349 of budget 30720 (max 40960) tokens, 33.5 tok/s, 879 s
+[strata] thinking: 29381 of budget 30720 (max 40960) tokens, 33.5 tok/s, 880 s
+[strata] thinking: 29415 of budget 30720 (max 40960) tokens, 33.5 tok/s, 881 s
+[strata] thinking: 29449 of budget 30720 (max 40960) tokens, 33.5 tok/s, 882 s
+[strata] thinking: 29484 of budget 30720 (max 40960) tokens, 33.5 tok/s, 883 s
+[strata] thinking: 29518 of budget 30720 (max 40960) tokens, 33.5 tok/s, 884 s
+[strata] thinking: 29552 of budget 30720 (max 40960) tokens, 33.5 tok/s, 885 s
+[strata] thinking: 29584 of budget 30720 (max 40960) tokens, 33.5 tok/s, 886 s
+[strata] thinking: 29617 of budget 30720 (max 40960) tokens, 33.5 tok/s, 887 s
+[strata] thinking: 29652 of budget 30720 (max 40960) tokens, 33.5 tok/s, 888 s
+[strata] thinking: 29688 of budget 30720 (max 40960) tokens, 33.5 tok/s, 889 s
+[strata] thinking: 29725 of budget 30720 (max 40960) tokens, 33.6 tok/s, 890 s
+[strata] thinking: 29761 of budget 30720 (max 40960) tokens, 33.6 tok/s, 891 s
+[strata] thinking: 29797 of budget 30720 (max 40960) tokens, 33.6 tok/s, 892 s
+[strata] thinking: 29834 of budget 30720 (max 40960) tokens, 33.6 tok/s, 893 s
+[strata] thinking: 29872 of budget 30720 (max 40960) tokens, 33.6 tok/s, 894 s
+[strata] thinking: 29905 of budget 30720 (max 40960) tokens, 33.6 tok/s, 895 s
+[strata] thinking: 29937 of budget 30720 (max 40960) tokens, 33.6 tok/s, 896 s
+[strata] thinking: 29972 of budget 30720 (max 40960) tokens, 33.6 tok/s, 897 s
+[strata] thinking: 30008 of budget 30720 (max 40960) tokens, 33.6 tok/s, 898 s
+[strata] thinking: 30044 of budget 30720 (max 40960) tokens, 33.6 tok/s, 899 s
+[strata] thinking: 30082 of budget 30720 (max 40960) tokens, 33.6 tok/s, 900 s
+[strata] thinking: 30121 of budget 30720 (max 40960) tokens, 33.6 tok/s, 901 s
+[strata] thinking: 30156 of budget 30720 (max 40960) tokens, 33.6 tok/s, 902 s
+[strata] thinking: 30192 of budget 30720 (max 40960) tokens, 33.6 tok/s, 903 s
+[strata] thinking: 30224 of budget 30720 (max 40960) tokens, 33.6 tok/s, 904 s
+[strata] thinking: 30256 of budget 30720 (max 40960) tokens, 33.6 tok/s, 905 s
+[strata] thinking: 30289 of budget 30720 (max 40960) tokens, 33.6 tok/s, 906 s
+[strata] thinking: 30322 of budget 30720 (max 40960) tokens, 33.6 tok/s, 907 s
+[strata] thinking: 30350 of budget 30720 (max 40960) tokens, 33.6 tok/s, 908 s
+[strata] thinking: 30383 of budget 30720 (max 40960) tokens, 33.6 tok/s, 909 s
+[strata] thinking: 30414 of budget 30720 (max 40960) tokens, 33.6 tok/s, 910 s
+[strata] thinking: 30446 of budget 30720 (max 40960) tokens, 33.6 tok/s, 911 s
+[strata] thinking: 30481 of budget 30720 (max 40960) tokens, 33.6 tok/s, 912 s
+[strata] thinking: 30516 of budget 30720 (max 40960) tokens, 33.6 tok/s, 913 s
+[strata] thinking: 30552 of budget 30720 (max 40960) tokens, 33.6 tok/s, 914 s
+[strata] thinking: 30586 of budget 30720 (max 40960) tokens, 33.6 tok/s, 915 s
+[strata] thinking: 30620 of budget 30720 (max 40960) tokens, 33.6 tok/s, 916 s
+[strata] thinking: 30654 of budget 30720 (max 40960) tokens, 33.6 tok/s, 917 s
+[strata] thinking: 30688 of budget 30720 (max 40960) tokens, 33.6 tok/s, 918 s
+[strata] thinking: 30719 of budget 30720 (max 40960) tokens, 33.6 tok/s, 919 s
+[strata] thinking budget reached (30720 tokens): wrapping up the thinking
+[strata] answering: 30746 of max 40960 tokens, 33.6 tok/s, 920 s
+[strata] answering: 30774 of max 40960 tokens, 33.5 tok/s, 921 s
+[strata] answering: 30808 of max 40960 tokens, 33.5 tok/s, 922 s
+[strata] answering: 30842 of max 40960 tokens, 33.5 tok/s, 923 s
+[strata] answering: 30877 of max 40960 tokens, 33.5 tok/s, 924 s
+[strata] answering: 30913 of max 40960 tokens, 33.5 tok/s, 925 s
+[strata] answering: 30949 of max 40960 tokens, 33.6 tok/s, 926 s
+[strata] answering: 30980 of max 40960 tokens, 33.5 tok/s, 927 s
+[strata] answering: 31016 of max 40960 tokens, 33.5 tok/s, 928 s
+[strata] answering: 31051 of max 40960 tokens, 33.6 tok/s, 929 s
+[strata] answering: 31085 of max 40960 tokens, 33.5 tok/s, 930 s
+[strata] answering: 31120 of max 40960 tokens, 33.6 tok/s, 931 s
+[strata] answering: 31157 of max 40960 tokens, 33.6 tok/s, 932 s
+[strata] answering: 31194 of max 40960 tokens, 33.6 tok/s, 933 s
+[strata] answering: 31231 of max 40960 tokens, 33.6 tok/s, 934 s
+[strata] answering: 31268 of max 40960 tokens, 33.6 tok/s, 935 s
+[strata] answering: 31306 of max 40960 tokens, 33.6 tok/s, 936 s
+[strata] answering: 31345 of max 40960 tokens, 33.6 tok/s, 937 s
+[strata] answering: 31381 of max 40960 tokens, 33.6 tok/s, 938 s
+[strata] answering: 31416 of max 40960 tokens, 33.6 tok/s, 939 s
+[strata] answering: 31452 of max 40960 tokens, 33.6 tok/s, 940 s
+[strata] answering: 31489 of max 40960 tokens, 33.6 tok/s, 941 s
+[strata] answering: 31526 of max 40960 tokens, 33.6 tok/s, 942 s
+[strata] answering: 31564 of max 40960 tokens, 33.6 tok/s, 943 s
+[strata] answering: 31602 of max 40960 tokens, 33.6 tok/s, 944 s
+[strata] answering: 31639 of max 40960 tokens, 33.6 tok/s, 945 s
+[strata] answering: 31674 of max 40960 tokens, 33.6 tok/s, 946 s
+[strata] answering: 31710 of max 40960 tokens, 33.6 tok/s, 947 s
+[strata] answering: 31745 of max 40960 tokens, 33.6 tok/s, 948 s
+[strata] answering: 31781 of max 40960 tokens, 33.6 tok/s, 950 s
+[strata] answering: 31814 of max 40960 tokens, 33.6 tok/s, 951 s
+[strata] answering: 31851 of max 40960 tokens, 33.6 tok/s, 952 s
+[strata] answering: 31889 of max 40960 tokens, 33.6 tok/s, 953 s
+[strata] answering: 31927 of max 40960 tokens, 33.6 tok/s, 954 s
+[strata] answering: 31963 of max 40960 tokens, 33.6 tok/s, 955 s
+[strata] answering: 31996 of max 40960 tokens, 33.6 tok/s, 956 s
+[strata] answering: 32031 of max 40960 tokens, 33.6 tok/s, 957 s
+[strata] answering: 32067 of max 40960 tokens, 33.6 tok/s, 958 s
+[strata] answering: 32103 of max 40960 tokens, 33.6 tok/s, 959 s
+[strata] answering: 32140 of max 40960 tokens, 33.6 tok/s, 960 s
+[strata] answering: 32176 of max 40960 tokens, 33.6 tok/s, 961 s
+[strata] answering: 32212 of max 40960 tokens, 33.6 tok/s, 962 s
+[strata] answering: 32249 of max 40960 tokens, 33.6 tok/s, 963 s
+[strata] answering: 32284 of max 40960 tokens, 33.6 tok/s, 964 s
+[strata] answering: 32320 of max 40960 tokens, 33.6 tok/s, 965 s
+[strata] answering: 32353 of max 40960 tokens, 33.6 tok/s, 966 s
+[strata] answering: 32387 of max 40960 tokens, 33.6 tok/s, 967 s
+[strata] answering: 32422 of max 40960 tokens, 33.6 tok/s, 968 s
+[strata] answering: 32457 of max 40960 tokens, 33.6 tok/s, 969 s
+[strata] answering: 32491 of max 40960 tokens, 33.6 tok/s, 970 s
+[strata] answering: 32526 of max 40960 tokens, 33.6 tok/s, 971 s
+[strata] answering: 32561 of max 40960 tokens, 33.6 tok/s, 972 s
+[strata] answering: 32596 of max 40960 tokens, 33.6 tok/s, 973 s
+[strata] answering: 32631 of max 40960 tokens, 33.6 tok/s, 974 s
+[strata] answering: 32664 of max 40960 tokens, 33.6 tok/s, 975 s
+[strata] answering: 32698 of max 40960 tokens, 33.6 tok/s, 976 s
+[strata] answering: 32732 of max 40960 tokens, 33.6 tok/s, 977 s
+[strata] answering: 32767 of max 40960 tokens, 33.6 tok/s, 978 s
+[strata] answering: 32803 of max 40960 tokens, 33.6 tok/s, 979 s
+[strata] answering: 32841 of max 40960 tokens, 33.6 tok/s, 980 s
+[strata] answering: 32878 of max 40960 tokens, 33.6 tok/s, 981 s
+[strata] answering: 32916 of max 40960 tokens, 33.6 tok/s, 982 s
+[strata] answering: 32952 of max 40960 tokens, 33.6 tok/s, 983 s
+[strata] answering: 32990 of max 40960 tokens, 33.7 tok/s, 984 s
+[strata] answering: 33026 of max 40960 tokens, 33.7 tok/s, 985 s
+[strata] answering: 33062 of max 40960 tokens, 33.7 tok/s, 986 s
+[strata] answering: 33099 of max 40960 tokens, 33.7 tok/s, 987 s
+[strata] answering: 33136 of max 40960 tokens, 33.7 tok/s, 988 s
+[strata] answering: 33173 of max 40960 tokens, 33.7 tok/s, 989 s
+[strata] answering: 33210 of max 40960 tokens, 33.7 tok/s, 990 s
+[strata] answering: 33247 of max 40960 tokens, 33.7 tok/s, 991 s
+[strata] answering: 33284 of max 40960 tokens, 33.7 tok/s, 992 s
+[strata] answering: 33320 of max 40960 tokens, 33.7 tok/s, 993 s
+[strata] answering: 33357 of max 40960 tokens, 33.7 tok/s, 994 s
+[strata] answering: 33393 of max 40960 tokens, 33.7 tok/s, 995 s
+[strata] answering: 33430 of max 40960 tokens, 33.7 tok/s, 996 s
+[strata] answering: 33467 of max 40960 tokens, 33.7 tok/s, 997 s
+[strata] answering: 33502 of max 40960 tokens, 33.7 tok/s, 998 s
+[strata] answering: 33538 of max 40960 tokens, 33.7 tok/s, 999 s
+[strata] answering: 33573 of max 40960 tokens, 33.7 tok/s, 1000 s
+[strata] answering: 33610 of max 40960 tokens, 33.7 tok/s, 1001 s
+[strata] answering: 33642 of max 40960 tokens, 33.7 tok/s, 1002 s
+[strata] answering: 33675 of max 40960 tokens, 33.7 tok/s, 1003 s
+[strata] answering: 33712 of max 40960 tokens, 33.7 tok/s, 1004 s
+[strata] answering: 33750 of max 40960 tokens, 33.7 tok/s, 1005 s
+[strata] answering: 33787 of max 40960 tokens, 33.7 tok/s, 1006 s
+[strata] answering: 33823 of max 40960 tokens, 33.7 tok/s, 1007 s
+[strata] answering: 33857 of max 40960 tokens, 33.7 tok/s, 1008 s
+[strata] answering: 33893 of max 40960 tokens, 33.7 tok/s, 1009 s
+[strata] answering: 33921 of max 40960 tokens, 33.7 tok/s, 1010 s
+[strata] answering: 33953 of max 40960 tokens, 33.7 tok/s, 1011 s
+[strata] answering: 33987 of max 40960 tokens, 33.7 tok/s, 1012 s
+[strata] answering: 34021 of max 40960 tokens, 33.7 tok/s, 1013 s
+[strata] answering: 34056 of max 40960 tokens, 33.7 tok/s, 1014 s
+[strata] answering: 34093 of max 40960 tokens, 33.7 tok/s, 1015 s
+[strata] answering: 34129 of max 40960 tokens, 33.7 tok/s, 1016 s
+[strata] answering: 34166 of max 40960 tokens, 33.7 tok/s, 1018 s
+[strata] answering: 34202 of max 40960 tokens, 33.7 tok/s, 1019 s
+[strata] answering: 34239 of max 40960 tokens, 33.7 tok/s, 1020 s
+[strata] answering: 34273 of max 40960 tokens, 33.7 tok/s, 1021 s
+[strata] answering: 34309 of max 40960 tokens, 33.7 tok/s, 1022 s
+[strata] answering: 34343 of max 40960 tokens, 33.7 tok/s, 1023 s
+[strata] answering: 34380 of max 40960 tokens, 33.7 tok/s, 1024 s
+[strata] answering: 34417 of max 40960 tokens, 33.7 tok/s, 1025 s
+[strata] answering: 34454 of max 40960 tokens, 33.7 tok/s, 1026 s
+[strata] answering: 34490 of max 40960 tokens, 33.7 tok/s, 1027 s
+[strata] answering: 34526 of max 40960 tokens, 33.7 tok/s, 1028 s
+[strata] answering: 34561 of max 40960 tokens, 33.7 tok/s, 1029 s
+[strata] answering: 34599 of max 40960 tokens, 33.7 tok/s, 1030 s
+[strata] answering: 34634 of max 40960 tokens, 33.7 tok/s, 1031 s
+[strata] answering: 34669 of max 40960 tokens, 33.7 tok/s, 1032 s
+[strata] answering: 34703 of max 40960 tokens, 33.7 tok/s, 1033 s
+[strata] answering: 34735 of max 40960 tokens, 33.7 tok/s, 1034 s
+[strata] answering: 34769 of max 40960 tokens, 33.7 tok/s, 1035 s
+[strata] answering: 34801 of max 40960 tokens, 33.7 tok/s, 1036 s
+[strata] answering: 34836 of max 40960 tokens, 33.7 tok/s, 1037 s
+[strata] answering: 34871 of max 40960 tokens, 33.7 tok/s, 1038 s
+[strata] answering: 34907 of max 40960 tokens, 33.7 tok/s, 1039 s
+[strata] answering: 34941 of max 40960 tokens, 33.7 tok/s, 1040 s
+[strata] answering: 34977 of max 40960 tokens, 33.7 tok/s, 1041 s
+[strata] answering: 35010 of max 40960 tokens, 33.7 tok/s, 1042 s
+[strata] answering: 35041 of max 40960 tokens, 33.7 tok/s, 1043 s
+[strata] answering: 35076 of max 40960 tokens, 33.7 tok/s, 1044 s
+[strata] answering: 35112 of max 40960 tokens, 33.7 tok/s, 1045 s
+[strata] answering: 35149 of max 40960 tokens, 33.7 tok/s, 1046 s
+[strata] answering: 35187 of max 40960 tokens, 33.7 tok/s, 1047 s
+[strata] answering: 35221 of max 40960 tokens, 33.7 tok/s, 1048 s
+[strata] answering: 35260 of max 40960 tokens, 33.7 tok/s, 1049 s
+[strata] answering: 35296 of max 40960 tokens, 33.7 tok/s, 1050 s
+[strata] answering: 35329 of max 40960 tokens, 33.7 tok/s, 1051 s
+[strata] answering: 35360 of max 40960 tokens, 33.7 tok/s, 1052 s
+[strata] answering: 35394 of max 40960 tokens, 33.7 tok/s, 1053 s
+[strata] answering: 35427 of max 40960 tokens, 33.7 tok/s, 1054 s
+[strata] answering: 35463 of max 40960 tokens, 33.7 tok/s, 1055 s
+[strata] answering: 35498 of max 40960 tokens, 33.7 tok/s, 1056 s
+[strata] answering: 35531 of max 40960 tokens, 33.7 tok/s, 1057 s
+[strata] answering: 35567 of max 40960 tokens, 33.7 tok/s, 1058 s
+[strata] answering: 35604 of max 40960 tokens, 33.7 tok/s, 1059 s
+[strata] answering: 35639 of max 40960 tokens, 33.7 tok/s, 1060 s
+[strata] answering: 35677 of max 40960 tokens, 33.7 tok/s, 1061 s
+[strata] answering: 35714 of max 40960 tokens, 33.7 tok/s, 1062 s
+[strata] answering: 35750 of max 40960 tokens, 33.7 tok/s, 1063 s
+[strata] answering: 35784 of max 40960 tokens, 33.7 tok/s, 1064 s
+[strata] answering: 35820 of max 40960 tokens, 33.7 tok/s, 1065 s
+[strata] answering: 35856 of max 40960 tokens, 33.7 tok/s, 1066 s
+[strata] answering: 35892 of max 40960 tokens, 33.7 tok/s, 1067 s
+[strata] answering: 35930 of max 40960 tokens, 33.8 tok/s, 1068 s
+[strata] answering: 35967 of max 40960 tokens, 33.8 tok/s, 1069 s
+[strata] answering: 36003 of max 40960 tokens, 33.8 tok/s, 1070 s
+[strata] answering: 36041 of max 40960 tokens, 33.8 tok/s, 1071 s
+[strata] answering: 36078 of max 40960 tokens, 33.8 tok/s, 1072 s
+[strata] answering: 36106 of max 40960 tokens, 33.8 tok/s, 1073 s
+[strata] answering: 36138 of max 40960 tokens, 33.8 tok/s, 1074 s
+[strata] answering: 36167 of max 40960 tokens, 33.8 tok/s, 1075 s
+[strata] answering: 36204 of max 40960 tokens, 33.8 tok/s, 1076 s
+[strata] answering: 36242 of max 40960 tokens, 33.8 tok/s, 1077 s
+[strata] answering: 36280 of max 40960 tokens, 33.8 tok/s, 1078 s
+[strata] answering: 36316 of max 40960 tokens, 33.8 tok/s, 1079 s
+[strata] answering: 36354 of max 40960 tokens, 33.8 tok/s, 1080 s
+[strata] answering: 36387 of max 40960 tokens, 33.8 tok/s, 1081 s
+[strata] answering: 36422 of max 40960 tokens, 33.8 tok/s, 1082 s
+[strata] answering: 36459 of max 40960 tokens, 33.8 tok/s, 1083 s
+[strata] answering: 36495 of max 40960 tokens, 33.8 tok/s, 1084 s
+[strata] answering: 36530 of max 40960 tokens, 33.8 tok/s, 1085 s
+[strata] answering: 36565 of max 40960 tokens, 33.8 tok/s, 1086 s
+[strata] answering: 36599 of max 40960 tokens, 33.8 tok/s, 1087 s
+[strata] answering: 36635 of max 40960 tokens, 33.8 tok/s, 1088 s
+[strata] answering: 36672 of max 40960 tokens, 33.8 tok/s, 1089 s
+[strata] answering: 36708 of max 40960 tokens, 33.8 tok/s, 1091 s
+[strata] answering: 36746 of max 40960 tokens, 33.8 tok/s, 1092 s
+[strata] answering: 36781 of max 40960 tokens, 33.8 tok/s, 1093 s
+[strata] answering: 36818 of max 40960 tokens, 33.8 tok/s, 1094 s
+[strata] answering: 36854 of max 40960 tokens, 33.8 tok/s, 1095 s
+[strata] answering: 36890 of max 40960 tokens, 33.8 tok/s, 1096 s
+[strata] answering: 36925 of max 40960 tokens, 33.8 tok/s, 1097 s
+[strata] answering: 36959 of max 40960 tokens, 33.8 tok/s, 1098 s
+[strata] answering: 36995 of max 40960 tokens, 33.8 tok/s, 1099 s
+[strata] answering: 37032 of max 40960 tokens, 33.8 tok/s, 1100 s
+[strata] answering: 37069 of max 40960 tokens, 33.8 tok/s, 1101 s
+[strata] answering: 37104 of max 40960 tokens, 33.8 tok/s, 1102 s
+[strata] answering: 37141 of max 40960 tokens, 33.8 tok/s, 1103 s
+[strata] answering: 37178 of max 40960 tokens, 33.8 tok/s, 1104 s
+[strata] answering: 37214 of max 40960 tokens, 33.8 tok/s, 1105 s
+[strata] answering: 37251 of max 40960 tokens, 33.8 tok/s, 1106 s
+[strata] answering: 37288 of max 40960 tokens, 33.8 tok/s, 1107 s
+[strata] answering: 37326 of max 40960 tokens, 33.8 tok/s, 1108 s
+[strata] answering: 37360 of max 40960 tokens, 33.8 tok/s, 1109 s
+[strata] answering: 37398 of max 40960 tokens, 33.8 tok/s, 1110 s
+[strata] answering: 37436 of max 40960 tokens, 33.8 tok/s, 1111 s
+[strata] answering: 37474 of max 40960 tokens, 33.8 tok/s, 1112 s
+[strata] answering: 37509 of max 40960 tokens, 33.8 tok/s, 1113 s
+[strata] answering: 37547 of max 40960 tokens, 33.8 tok/s, 1114 s
+[strata] answering: 37583 of max 40960 tokens, 33.8 tok/s, 1115 s
+[strata] answering: 37620 of max 40960 tokens, 33.8 tok/s, 1116 s
+[strata] answering: 37657 of max 40960 tokens, 33.8 tok/s, 1117 s
+[strata] answering: 37686 of max 40960 tokens, 33.8 tok/s, 1118 s
+[strata] answering: 37719 of max 40960 tokens, 33.8 tok/s, 1119 s
+[strata] answering: 37750 of max 40960 tokens, 33.8 tok/s, 1120 s
+[strata] answering: 37785 of max 40960 tokens, 33.8 tok/s, 1121 s
+[strata] answering: 37821 of max 40960 tokens, 33.8 tok/s, 1122 s
+[strata] answering: 37853 of max 40960 tokens, 33.8 tok/s, 1123 s
+[strata] answering: 37887 of max 40960 tokens, 33.8 tok/s, 1124 s
+[strata] answering: 37924 of max 40960 tokens, 33.8 tok/s, 1125 s
+[strata] answering: 37960 of max 40960 tokens, 33.8 tok/s, 1126 s
+[strata] answering: 37991 of max 40960 tokens, 33.8 tok/s, 1127 s
+[strata] answering: 38022 of max 40960 tokens, 33.8 tok/s, 1128 s
+[strata] answering: 38055 of max 40960 tokens, 33.8 tok/s, 1129 s
+[strata] answering: 38083 of max 40960 tokens, 33.8 tok/s, 1130 s
+[strata] answering: 38116 of max 40960 tokens, 33.8 tok/s, 1131 s
+[strata] answering: 38154 of max 40960 tokens, 33.8 tok/s, 1132 s
+[strata] answering: 38189 of max 40960 tokens, 33.8 tok/s, 1133 s
+[strata] answering: 38223 of max 40960 tokens, 33.8 tok/s, 1134 s
+[strata] answering: 38259 of max 40960 tokens, 33.8 tok/s, 1135 s
+[strata] answering: 38292 of max 40960 tokens, 33.8 tok/s, 1136 s
+[strata] answering: 38328 of max 40960 tokens, 33.8 tok/s, 1137 s
+[strata] answering: 38364 of max 40960 tokens, 33.8 tok/s, 1138 s
+[strata] answering: 38397 of max 40960 tokens, 33.8 tok/s, 1139 s
+[strata] answering: 38432 of max 40960 tokens, 33.8 tok/s, 1140 s
+[strata] answering: 38468 of max 40960 tokens, 33.8 tok/s, 1141 s
+[strata] answering: 38506 of max 40960 tokens, 33.8 tok/s, 1142 s
+[strata] answering: 38542 of max 40960 tokens, 33.8 tok/s, 1143 s
+[strata] answering: 38579 of max 40960 tokens, 33.8 tok/s, 1144 s
+[strata] answering: 38616 of max 40960 tokens, 33.8 tok/s, 1145 s
+[strata] answering: 38651 of max 40960 tokens, 33.8 tok/s, 1146 s
+[strata] done: 38663 tokens in 1147 s (33.8 tok/s) (stop, cancel=False), expert cache 62.0% hit [request 22e9bd300682, 2026-12-30 12:39:57]
+[strata] request 502d8acfa945: 2,458 prompt tokens, waited 2 s for the engine (0 still waiting) [2026-12-30 12:40:03]
+[strata] reading the prompt: 2,458 of 2,458 tokens, 3 s so far
+[strata] thinking: 23 of budget 30720 (max 40960) tokens, 27.1 tok/s, 4 s
+[strata] thinking: 57 of budget 30720 (max 40960) tokens, 30.5 tok/s, 5 s
+[strata] thinking: 89 of budget 30720 (max 40960) tokens, 30.8 tok/s, 6 s
+[strata] thinking: 118 of budget 30720 (max 40960) tokens, 30.3 tok/s, 7 s
+[strata] thinking: 149 of budget 30720 (max 40960) tokens, 30.3 tok/s, 8 s
+[strata] thinking: 183 of budget 30720 (max 40960) tokens, 30.8 tok/s, 9 s
+[strata] thinking: 218 of budget 30720 (max 40960) tokens, 31.4 tok/s, 10 s
+[strata] thinking: 252 of budget 30720 (max 40960) tokens, 31.6 tok/s, 11 s
+[strata] thinking: 282 of budget 30720 (max 40960) tokens, 31.4 tok/s, 12 s
+[strata] thinking: 315 of budget 30720 (max 40960) tokens, 31.5 tok/s, 13 s
+[strata] thinking: 347 of budget 30720 (max 40960) tokens, 31.5 tok/s, 14 s
+[strata] thinking: 383 of budget 30720 (max 40960) tokens, 31.9 tok/s, 15 s
+[strata] thinking: 417 of budget 30720 (max 40960) tokens, 32.0 tok/s, 16 s
+[strata] thinking: 451 of budget 30720 (max 40960) tokens, 32.2 tok/s, 17 s
+[strata] thinking: 485 of budget 30720 (max 40960) tokens, 32.3 tok/s, 18 s
+[strata] thinking: 520 of budget 30720 (max 40960) tokens, 32.5 tok/s, 19 s
+[strata] thinking: 555 of budget 30720 (max 40960) tokens, 32.6 tok/s, 20 s
+[strata] thinking: 586 of budget 30720 (max 40960) tokens, 32.5 tok/s, 21 s
+[strata] thinking: 620 of budget 30720 (max 40960) tokens, 32.5 tok/s, 22 s
+[strata] thinking: 651 of budget 30720 (max 40960) tokens, 32.4 tok/s, 23 s
+[strata] thinking: 683 of budget 30720 (max 40960) tokens, 32.4 tok/s, 24 s
+[strata] thinking: 717 of budget 30720 (max 40960) tokens, 32.4 tok/s, 25 s
+[strata] thinking: 754 of budget 30720 (max 40960) tokens, 32.6 tok/s, 26 s
+[strata] thinking: 789 of budget 30720 (max 40960) tokens, 32.6 tok/s, 27 s
+[strata] thinking: 820 of budget 30720 (max 40960) tokens, 32.6 tok/s, 28 s
+[strata] thinking: 852 of budget 30720 (max 40960) tokens, 32.5 tok/s, 29 s
+[strata] thinking: 888 of budget 30720 (max 40960) tokens, 32.6 tok/s, 30 s
+[strata] thinking: 923 of budget 30720 (max 40960) tokens, 32.7 tok/s, 31 s
+[strata] thinking: 956 of budget 30720 (max 40960) tokens, 32.7 tok/s, 32 s
+[strata] thinking: 989 of budget 30720 (max 40960) tokens, 32.7 tok/s, 33 s
+[strata] thinking: 1024 of budget 30720 (max 40960) tokens, 32.7 tok/s, 34 s
+[strata] thinking: 1058 of budget 30720 (max 40960) tokens, 32.8 tok/s, 35 s
+[strata] thinking: 1094 of budget 30720 (max 40960) tokens, 32.8 tok/s, 37 s
+[strata] thinking: 1129 of budget 30720 (max 40960) tokens, 32.9 tok/s, 38 s
+[strata] thinking: 1164 of budget 30720 (max 40960) tokens, 32.9 tok/s, 39 s
+[strata] thinking: 1200 of budget 30720 (max 40960) tokens, 33.0 tok/s, 40 s
+[strata] thinking: 1235 of budget 30720 (max 40960) tokens, 33.0 tok/s, 41 s
+[strata] thinking: 1269 of budget 30720 (max 40960) tokens, 33.1 tok/s, 42 s
+[strata] thinking: 1305 of budget 30720 (max 40960) tokens, 33.1 tok/s, 43 s
+[strata] thinking: 1340 of budget 30720 (max 40960) tokens, 33.2 tok/s, 44 s
+[strata] thinking: 1377 of budget 30720 (max 40960) tokens, 33.2 tok/s, 45 s
+[strata] thinking: 1413 of budget 30720 (max 40960) tokens, 33.3 tok/s, 46 s
+[strata] thinking: 1450 of budget 30720 (max 40960) tokens, 33.3 tok/s, 47 s
+[strata] thinking: 1488 of budget 30720 (max 40960) tokens, 33.4 tok/s, 48 s
+[strata] thinking: 1523 of budget 30720 (max 40960) tokens, 33.5 tok/s, 49 s
+[strata] thinking: 1558 of budget 30720 (max 40960) tokens, 33.5 tok/s, 50 s
+[strata] thinking: 1595 of budget 30720 (max 40960) tokens, 33.5 tok/s, 51 s
+[strata] thinking: 1631 of budget 30720 (max 40960) tokens, 33.6 tok/s, 52 s
+[strata] thinking: 1668 of budget 30720 (max 40960) tokens, 33.6 tok/s, 53 s
+[strata] thinking: 1700 of budget 30720 (max 40960) tokens, 33.6 tok/s, 54 s
+[strata] thinking: 1735 of budget 30720 (max 40960) tokens, 33.6 tok/s, 55 s
+[strata] thinking: 1770 of budget 30720 (max 40960) tokens, 33.6 tok/s, 56 s
+[strata] thinking: 1806 of budget 30720 (max 40960) tokens, 33.6 tok/s, 57 s
+[strata] thinking: 1839 of budget 30720 (max 40960) tokens, 33.6 tok/s, 58 s
+[strata] thinking: 1872 of budget 30720 (max 40960) tokens, 33.6 tok/s, 59 s
+[strata] thinking: 1906 of budget 30720 (max 40960) tokens, 33.6 tok/s, 60 s
+[strata] thinking: 1941 of budget 30720 (max 40960) tokens, 33.6 tok/s, 61 s
+[strata] thinking: 1977 of budget 30720 (max 40960) tokens, 33.6 tok/s, 62 s
+[strata] thinking: 2011 of budget 30720 (max 40960) tokens, 33.6 tok/s, 63 s
+[strata] thinking: 2042 of budget 30720 (max 40960) tokens, 33.6 tok/s, 64 s
+[strata] thinking: 2073 of budget 30720 (max 40960) tokens, 33.6 tok/s, 65 s
+[strata] thinking: 2107 of budget 30720 (max 40960) tokens, 33.5 tok/s, 66 s
+[strata] thinking: 2140 of budget 30720 (max 40960) tokens, 33.5 tok/s, 67 s
+[strata] thinking: 2174 of budget 30720 (max 40960) tokens, 33.5 tok/s, 68 s
+[strata] thinking: 2209 of budget 30720 (max 40960) tokens, 33.5 tok/s, 69 s
+[strata] thinking: 2244 of budget 30720 (max 40960) tokens, 33.6 tok/s, 70 s
+[strata] thinking: 2279 of budget 30720 (max 40960) tokens, 33.6 tok/s, 71 s
+[strata] thinking: 2312 of budget 30720 (max 40960) tokens, 33.6 tok/s, 72 s
+[strata] thinking: 2346 of budget 30720 (max 40960) tokens, 33.6 tok/s, 73 s
+[strata] thinking: 2381 of budget 30720 (max 40960) tokens, 33.6 tok/s, 74 s
+[strata] thinking: 2415 of budget 30720 (max 40960) tokens, 33.6 tok/s, 75 s
+[strata] thinking: 2451 of budget 30720 (max 40960) tokens, 33.6 tok/s, 76 s
+[strata] thinking: 2488 of budget 30720 (max 40960) tokens, 33.6 tok/s, 77 s
+[strata] thinking: 2521 of budget 30720 (max 40960) tokens, 33.6 tok/s, 78 s
+[strata] thinking: 2549 of budget 30720 (max 40960) tokens, 33.5 tok/s, 79 s
+[strata] thinking: 2581 of budget 30720 (max 40960) tokens, 33.5 tok/s, 80 s
+[strata] thinking: 2612 of budget 30720 (max 40960) tokens, 33.5 tok/s, 81 s
+[strata] thinking: 2644 of budget 30720 (max 40960) tokens, 33.5 tok/s, 82 s
+[strata] thinking: 2678 of budget 30720 (max 40960) tokens, 33.5 tok/s, 83 s
+[strata] thinking: 2710 of budget 30720 (max 40960) tokens, 33.4 tok/s, 84 s
+[strata] thinking: 2742 of budget 30720 (max 40960) tokens, 33.4 tok/s, 85 s
+[strata] thinking: 2774 of budget 30720 (max 40960) tokens, 33.4 tok/s, 86 s
+[strata] thinking: 2809 of budget 30720 (max 40960) tokens, 33.4 tok/s, 87 s
+[strata] thinking: 2840 of budget 30720 (max 40960) tokens, 33.4 tok/s, 88 s
+[strata] thinking: 2873 of budget 30720 (max 40960) tokens, 33.4 tok/s, 89 s
+[strata] thinking: 2902 of budget 30720 (max 40960) tokens, 33.3 tok/s, 90 s
+[strata] thinking: 2931 of budget 30720 (max 40960) tokens, 33.2 tok/s, 91 s
+[strata] thinking: 2958 of budget 30720 (max 40960) tokens, 33.2 tok/s, 92 s
+[strata] thinking: 2987 of budget 30720 (max 40960) tokens, 33.1 tok/s, 93 s
+[strata] thinking: 3019 of budget 30720 (max 40960) tokens, 33.1 tok/s, 94 s
+[strata] thinking: 3048 of budget 30720 (max 40960) tokens, 33.1 tok/s, 95 s
+[strata] thinking: 3079 of budget 30720 (max 40960) tokens, 33.0 tok/s, 96 s
+[strata] thinking: 3113 of budget 30720 (max 40960) tokens, 33.0 tok/s, 97 s
+[strata] thinking: 3143 of budget 30720 (max 40960) tokens, 33.0 tok/s, 98 s
+[strata] thinking: 3179 of budget 30720 (max 40960) tokens, 33.0 tok/s, 99 s
+[strata] thinking: 3215 of budget 30720 (max 40960) tokens, 33.0 tok/s, 100 s
+[strata] thinking: 3251 of budget 30720 (max 40960) tokens, 33.1 tok/s, 101 s
+[strata] thinking: 3287 of budget 30720 (max 40960) tokens, 33.1 tok/s, 103 s
+[strata] thinking: 3323 of budget 30720 (max 40960) tokens, 33.1 tok/s, 104 s
+[strata] thinking: 3357 of budget 30720 (max 40960) tokens, 33.1 tok/s, 105 s
+[strata] thinking: 3394 of budget 30720 (max 40960) tokens, 33.2 tok/s, 106 s
+[strata] thinking: 3422 of budget 30720 (max 40960) tokens, 33.1 tok/s, 107 s
+[strata] thinking: 3455 of budget 30720 (max 40960) tokens, 33.1 tok/s, 108 s
+[strata] thinking: 3485 of budget 30720 (max 40960) tokens, 33.1 tok/s, 109 s
+[strata] thinking: 3520 of budget 30720 (max 40960) tokens, 33.1 tok/s, 110 s
+[strata] thinking: 3554 of budget 30720 (max 40960) tokens, 33.1 tok/s, 111 s
+[strata] thinking: 3586 of budget 30720 (max 40960) tokens, 33.1 tok/s, 112 s
+[strata] thinking: 3617 of budget 30720 (max 40960) tokens, 33.0 tok/s, 113 s
+[strata] thinking: 3647 of budget 30720 (max 40960) tokens, 33.0 tok/s, 114 s
+[strata] thinking: 3676 of budget 30720 (max 40960) tokens, 33.0 tok/s, 115 s
+[strata] thinking: 3708 of budget 30720 (max 40960) tokens, 33.0 tok/s, 116 s
+[strata] thinking: 3741 of budget 30720 (max 40960) tokens, 32.9 tok/s, 117 s
+[strata] thinking: 3775 of budget 30720 (max 40960) tokens, 33.0 tok/s, 118 s
+[strata] thinking: 3807 of budget 30720 (max 40960) tokens, 32.9 tok/s, 119 s
+[strata] thinking: 3838 of budget 30720 (max 40960) tokens, 32.9 tok/s, 120 s
+[strata] thinking: 3870 of budget 30720 (max 40960) tokens, 32.9 tok/s, 121 s
+[strata] thinking: 3904 of budget 30720 (max 40960) tokens, 32.9 tok/s, 122 s
+[strata] thinking: 3935 of budget 30720 (max 40960) tokens, 32.9 tok/s, 123 s
+[strata] thinking: 3965 of budget 30720 (max 40960) tokens, 32.9 tok/s, 124 s
+[strata] thinking: 3998 of budget 30720 (max 40960) tokens, 32.9 tok/s, 125 s
+[strata] thinking: 4030 of budget 30720 (max 40960) tokens, 32.8 tok/s, 126 s
+[strata] thinking: 4064 of budget 30720 (max 40960) tokens, 32.9 tok/s, 127 s
+[strata] thinking: 4097 of budget 30720 (max 40960) tokens, 32.8 tok/s, 128 s
+[strata] thinking: 4125 of budget 30720 (max 40960) tokens, 32.8 tok/s, 129 s
+[strata] thinking: 4148 of budget 30720 (max 40960) tokens, 32.7 tok/s, 130 s
+[strata] thinking: 4167 of budget 30720 (max 40960) tokens, 32.6 tok/s, 131 s
+[strata] thinking: 4187 of budget 30720 (max 40960) tokens, 32.5 tok/s, 132 s
+[strata] thinking: 4218 of budget 30720 (max 40960) tokens, 32.5 tok/s, 133 s
+[strata] thinking: 4253 of budget 30720 (max 40960) tokens, 32.5 tok/s, 134 s
+[strata] thinking: 4287 of budget 30720 (max 40960) tokens, 32.5 tok/s, 135 s
+[strata] thinking: 4321 of budget 30720 (max 40960) tokens, 32.5 tok/s, 136 s
+[strata] thinking: 4354 of budget 30720 (max 40960) tokens, 32.5 tok/s, 137 s
+[strata] thinking: 4385 of budget 30720 (max 40960) tokens, 32.5 tok/s, 138 s
+[strata] thinking: 4408 of budget 30720 (max 40960) tokens, 32.4 tok/s, 139 s
+[strata] thinking: 4430 of budget 30720 (max 40960) tokens, 32.4 tok/s, 140 s
+[strata] thinking: 4465 of budget 30720 (max 40960) tokens, 32.4 tok/s, 141 s
+[strata] thinking: 4499 of budget 30720 (max 40960) tokens, 32.4 tok/s, 142 s
+[strata] thinking: 4532 of budget 30720 (max 40960) tokens, 32.4 tok/s, 143 s
+[strata] thinking: 4567 of budget 30720 (max 40960) tokens, 32.4 tok/s, 144 s
+[strata] thinking: 4603 of budget 30720 (max 40960) tokens, 32.4 tok/s, 145 s
+[strata] thinking: 4633 of budget 30720 (max 40960) tokens, 32.4 tok/s, 146 s
+[strata] thinking: 4667 of budget 30720 (max 40960) tokens, 32.4 tok/s, 147 s
+[strata] thinking: 4699 of budget 30720 (max 40960) tokens, 32.4 tok/s, 148 s
+[strata] thinking: 4729 of budget 30720 (max 40960) tokens, 32.4 tok/s, 149 s
+[strata] thinking: 4763 of budget 30720 (max 40960) tokens, 32.4 tok/s, 150 s
+[strata] thinking: 4799 of budget 30720 (max 40960) tokens, 32.4 tok/s, 151 s
+[strata] thinking: 4835 of budget 30720 (max 40960) tokens, 32.4 tok/s, 152 s
+[strata] thinking: 4869 of budget 30720 (max 40960) tokens, 32.4 tok/s, 153 s
+[strata] thinking: 4904 of budget 30720 (max 40960) tokens, 32.4 tok/s, 154 s
+[strata] thinking: 4942 of budget 30720 (max 40960) tokens, 32.5 tok/s, 155 s
+[strata] thinking: 4978 of budget 30720 (max 40960) tokens, 32.5 tok/s, 156 s
+[strata] thinking: 5015 of budget 30720 (max 40960) tokens, 32.5 tok/s, 157 s
+[strata] thinking: 5049 of budget 30720 (max 40960) tokens, 32.5 tok/s, 158 s
+[strata] thinking: 5085 of budget 30720 (max 40960) tokens, 32.5 tok/s, 159 s
+[strata] thinking: 5119 of budget 30720 (max 40960) tokens, 32.5 tok/s, 160 s
+[strata] thinking: 5151 of budget 30720 (max 40960) tokens, 32.5 tok/s, 161 s
+[strata] thinking: 5187 of budget 30720 (max 40960) tokens, 32.6 tok/s, 162 s
+[strata] thinking: 5224 of budget 30720 (max 40960) tokens, 32.6 tok/s, 164 s
+[strata] thinking: 5260 of budget 30720 (max 40960) tokens, 32.6 tok/s, 165 s
+[strata] thinking: 5295 of budget 30720 (max 40960) tokens, 32.6 tok/s, 166 s
+[strata] thinking: 5333 of budget 30720 (max 40960) tokens, 32.6 tok/s, 167 s
+[strata] thinking: 5368 of budget 30720 (max 40960) tokens, 32.7 tok/s, 168 s
+[strata] thinking: 5402 of budget 30720 (max 40960) tokens, 32.7 tok/s, 169 s
+[strata] thinking: 5436 of budget 30720 (max 40960) tokens, 32.7 tok/s, 170 s
+[strata] thinking: 5471 of budget 30720 (max 40960) tokens, 32.7 tok/s, 171 s
+[strata] thinking: 5508 of budget 30720 (max 40960) tokens, 32.7 tok/s, 172 s
+[strata] thinking: 5542 of budget 30720 (max 40960) tokens, 32.7 tok/s, 173 s
+[strata] thinking: 5577 of budget 30720 (max 40960) tokens, 32.7 tok/s, 174 s
+[strata] thinking: 5613 of budget 30720 (max 40960) tokens, 32.7 tok/s, 175 s
+[strata] thinking: 5648 of budget 30720 (max 40960) tokens, 32.8 tok/s, 176 s
+[strata] thinking: 5681 of budget 30720 (max 40960) tokens, 32.7 tok/s, 177 s
+[strata] thinking: 5711 of budget 30720 (max 40960) tokens, 32.7 tok/s, 178 s
+[strata] thinking: 5732 of budget 30720 (max 40960) tokens, 32.7 tok/s, 179 s
+[strata] thinking: 5759 of budget 30720 (max 40960) tokens, 32.6 tok/s, 180 s
+[strata] thinking: 5786 of budget 30720 (max 40960) tokens, 32.6 tok/s, 181 s
+[strata] thinking: 5813 of budget 30720 (max 40960) tokens, 32.5 tok/s, 182 s
+[strata] thinking: 5844 of budget 30720 (max 40960) tokens, 32.5 tok/s, 183 s
+[strata] thinking: 5876 of budget 30720 (max 40960) tokens, 32.5 tok/s, 184 s
+[strata] thinking: 5909 of budget 30720 (max 40960) tokens, 32.5 tok/s, 185 s
+[strata] thinking: 5941 of budget 30720 (max 40960) tokens, 32.5 tok/s, 186 s
+[strata] thinking: 5974 of budget 30720 (max 40960) tokens, 32.5 tok/s, 187 s
+[strata] thinking: 6008 of budget 30720 (max 40960) tokens, 32.5 tok/s, 188 s
+[strata] thinking: 6038 of budget 30720 (max 40960) tokens, 32.5 tok/s, 189 s
+[strata] thinking: 6071 of budget 30720 (max 40960) tokens, 32.5 tok/s, 190 s
+[strata] thinking: 6104 of budget 30720 (max 40960) tokens, 32.5 tok/s, 191 s
+[strata] thinking: 6138 of budget 30720 (max 40960) tokens, 32.5 tok/s, 192 s
+[strata] thinking: 6173 of budget 30720 (max 40960) tokens, 32.5 tok/s, 193 s
+[strata] thinking: 6207 of budget 30720 (max 40960) tokens, 32.5 tok/s, 194 s
+[strata] thinking: 6244 of budget 30720 (max 40960) tokens, 32.5 tok/s, 195 s
+[strata] thinking: 6278 of budget 30720 (max 40960) tokens, 32.6 tok/s, 196 s
+[strata] thinking: 6310 of budget 30720 (max 40960) tokens, 32.5 tok/s, 197 s
+[strata] thinking: 6343 of budget 30720 (max 40960) tokens, 32.5 tok/s, 198 s
+[strata] thinking: 6376 of budget 30720 (max 40960) tokens, 32.5 tok/s, 199 s
+[strata] thinking: 6407 of budget 30720 (max 40960) tokens, 32.5 tok/s, 200 s
+[strata] thinking: 6442 of budget 30720 (max 40960) tokens, 32.5 tok/s, 201 s
+[strata] thinking: 6474 of budget 30720 (max 40960) tokens, 32.5 tok/s, 202 s
+[strata] thinking: 6509 of budget 30720 (max 40960) tokens, 32.6 tok/s, 203 s
+[strata] thinking: 6542 of budget 30720 (max 40960) tokens, 32.6 tok/s, 204 s
+[strata] thinking: 6577 of budget 30720 (max 40960) tokens, 32.6 tok/s, 205 s
+[strata] thinking: 6613 of budget 30720 (max 40960) tokens, 32.6 tok/s, 206 s
+[strata] thinking: 6648 of budget 30720 (max 40960) tokens, 32.6 tok/s, 207 s
+[strata] thinking: 6680 of budget 30720 (max 40960) tokens, 32.6 tok/s, 208 s
+[strata] thinking: 6711 of budget 30720 (max 40960) tokens, 32.6 tok/s, 209 s
+[strata] thinking: 6746 of budget 30720 (max 40960) tokens, 32.6 tok/s, 210 s
+[strata] thinking: 6782 of budget 30720 (max 40960) tokens, 32.6 tok/s, 211 s
+[strata] thinking: 6820 of budget 30720 (max 40960) tokens, 32.6 tok/s, 212 s
+[strata] thinking: 6856 of budget 30720 (max 40960) tokens, 32.6 tok/s, 213 s
+[strata] thinking: 6887 of budget 30720 (max 40960) tokens, 32.6 tok/s, 214 s
+[strata] thinking: 6921 of budget 30720 (max 40960) tokens, 32.6 tok/s, 215 s
+[strata] thinking: 6950 of budget 30720 (max 40960) tokens, 32.6 tok/s, 216 s
+[strata] thinking: 6985 of budget 30720 (max 40960) tokens, 32.6 tok/s, 217 s
+[strata] thinking: 7021 of budget 30720 (max 40960) tokens, 32.6 tok/s, 218 s
+[strata] thinking: 7055 of budget 30720 (max 40960) tokens, 32.6 tok/s, 219 s
+[strata] thinking: 7089 of budget 30720 (max 40960) tokens, 32.6 tok/s, 220 s
+[strata] thinking: 7120 of budget 30720 (max 40960) tokens, 32.6 tok/s, 221 s
+[strata] thinking: 7148 of budget 30720 (max 40960) tokens, 32.6 tok/s, 222 s
+[strata] thinking: 7180 of budget 30720 (max 40960) tokens, 32.6 tok/s, 223 s
+[strata] thinking: 7212 of budget 30720 (max 40960) tokens, 32.6 tok/s, 224 s
+[strata] thinking: 7246 of budget 30720 (max 40960) tokens, 32.6 tok/s, 225 s
+[strata] thinking: 7281 of budget 30720 (max 40960) tokens, 32.6 tok/s, 226 s
+[strata] thinking: 7315 of budget 30720 (max 40960) tokens, 32.6 tok/s, 227 s
+[strata] thinking: 7349 of budget 30720 (max 40960) tokens, 32.6 tok/s, 228 s
+[strata] thinking: 7382 of budget 30720 (max 40960) tokens, 32.6 tok/s, 229 s
+[strata] thinking: 7416 of budget 30720 (max 40960) tokens, 32.6 tok/s, 230 s
+[strata] thinking: 7450 of budget 30720 (max 40960) tokens, 32.6 tok/s, 231 s
+[strata] thinking: 7486 of budget 30720 (max 40960) tokens, 32.7 tok/s, 232 s
+[strata] thinking: 7520 of budget 30720 (max 40960) tokens, 32.7 tok/s, 233 s
+[strata] thinking: 7555 of budget 30720 (max 40960) tokens, 32.7 tok/s, 235 s
+[strata] thinking: 7590 of budget 30720 (max 40960) tokens, 32.7 tok/s, 236 s
+[strata] thinking: 7625 of budget 30720 (max 40960) tokens, 32.7 tok/s, 237 s
+[strata] thinking: 7659 of budget 30720 (max 40960) tokens, 32.7 tok/s, 238 s
+[strata] thinking: 7695 of budget 30720 (max 40960) tokens, 32.7 tok/s, 239 s
+[strata] thinking: 7731 of budget 30720 (max 40960) tokens, 32.7 tok/s, 240 s
+[strata] thinking: 7766 of budget 30720 (max 40960) tokens, 32.7 tok/s, 241 s
+[strata] thinking: 7800 of budget 30720 (max 40960) tokens, 32.7 tok/s, 242 s
+[strata] thinking: 7830 of budget 30720 (max 40960) tokens, 32.7 tok/s, 243 s
+[strata] thinking: 7865 of budget 30720 (max 40960) tokens, 32.7 tok/s, 244 s
+[strata] thinking: 7900 of budget 30720 (max 40960) tokens, 32.7 tok/s, 245 s
+[strata] thinking: 7933 of budget 30720 (max 40960) tokens, 32.7 tok/s, 246 s
+[strata] thinking: 7964 of budget 30720 (max 40960) tokens, 32.7 tok/s, 247 s
+[strata] thinking: 7996 of budget 30720 (max 40960) tokens, 32.7 tok/s, 248 s
+[strata] thinking: 8031 of budget 30720 (max 40960) tokens, 32.7 tok/s, 249 s
+[strata] thinking: 8063 of budget 30720 (max 40960) tokens, 32.7 tok/s, 250 s
+[strata] thinking: 8099 of budget 30720 (max 40960) tokens, 32.7 tok/s, 251 s
+[strata] thinking: 8134 of budget 30720 (max 40960) tokens, 32.7 tok/s, 252 s
+[strata] thinking: 8166 of budget 30720 (max 40960) tokens, 32.7 tok/s, 253 s
+[strata] thinking: 8201 of budget 30720 (max 40960) tokens, 32.7 tok/s, 254 s
+[strata] thinking: 8235 of budget 30720 (max 40960) tokens, 32.7 tok/s, 255 s
+[strata] thinking: 8269 of budget 30720 (max 40960) tokens, 32.7 tok/s, 256 s
+[strata] thinking: 8302 of budget 30720 (max 40960) tokens, 32.7 tok/s, 257 s
+[strata] thinking: 8336 of budget 30720 (max 40960) tokens, 32.7 tok/s, 258 s
+[strata] thinking: 8370 of budget 30720 (max 40960) tokens, 32.7 tok/s, 259 s
+[strata] thinking: 8398 of budget 30720 (max 40960) tokens, 32.7 tok/s, 260 s
+[strata] thinking: 8428 of budget 30720 (max 40960) tokens, 32.7 tok/s, 261 s
+[strata] thinking: 8461 of budget 30720 (max 40960) tokens, 32.7 tok/s, 262 s
+[strata] thinking: 8494 of budget 30720 (max 40960) tokens, 32.7 tok/s, 263 s
+[strata] thinking: 8525 of budget 30720 (max 40960) tokens, 32.7 tok/s, 264 s
+[strata] thinking: 8560 of budget 30720 (max 40960) tokens, 32.7 tok/s, 265 s
+[strata] thinking: 8586 of budget 30720 (max 40960) tokens, 32.7 tok/s, 266 s
+[strata] thinking: 8609 of budget 30720 (max 40960) tokens, 32.6 tok/s, 267 s
+[strata] thinking: 8632 of budget 30720 (max 40960) tokens, 32.6 tok/s, 268 s
+[strata] thinking: 8652 of budget 30720 (max 40960) tokens, 32.5 tok/s, 269 s
+[strata] thinking: 8677 of budget 30720 (max 40960) tokens, 32.5 tok/s, 270 s
+[strata] thinking: 8707 of budget 30720 (max 40960) tokens, 32.5 tok/s, 271 s
+[strata] thinking: 8740 of budget 30720 (max 40960) tokens, 32.5 tok/s, 272 s
+[strata] thinking: 8775 of budget 30720 (max 40960) tokens, 32.5 tok/s, 273 s
+[strata] thinking: 8812 of budget 30720 (max 40960) tokens, 32.5 tok/s, 274 s
+[strata] thinking: 8845 of budget 30720 (max 40960) tokens, 32.5 tok/s, 275 s
+[strata] thinking: 8877 of budget 30720 (max 40960) tokens, 32.5 tok/s, 276 s
+[strata] thinking: 8907 of budget 30720 (max 40960) tokens, 32.5 tok/s, 277 s
+[strata] thinking: 8937 of budget 30720 (max 40960) tokens, 32.5 tok/s, 278 s
+[strata] thinking: 8967 of budget 30720 (max 40960) tokens, 32.5 tok/s, 279 s
+[strata] thinking: 8996 of budget 30720 (max 40960) tokens, 32.5 tok/s, 280 s
+[strata] thinking: 9029 of budget 30720 (max 40960) tokens, 32.5 tok/s, 281 s
+[strata] thinking: 9062 of budget 30720 (max 40960) tokens, 32.5 tok/s, 282 s
+[strata] thinking: 9093 of budget 30720 (max 40960) tokens, 32.5 tok/s, 283 s
+[strata] thinking: 9122 of budget 30720 (max 40960) tokens, 32.4 tok/s, 284 s
+[strata] thinking: 9151 of budget 30720 (max 40960) tokens, 32.4 tok/s, 285 s
+[strata] thinking: 9181 of budget 30720 (max 40960) tokens, 32.4 tok/s, 286 s
+[strata] thinking: 9213 of budget 30720 (max 40960) tokens, 32.4 tok/s, 287 s
+[strata] thinking: 9241 of budget 30720 (max 40960) tokens, 32.4 tok/s, 288 s
+[strata] thinking: 9274 of budget 30720 (max 40960) tokens, 32.4 tok/s, 289 s
+[strata] thinking: 9305 of budget 30720 (max 40960) tokens, 32.4 tok/s, 291 s
+[strata] thinking: 9332 of budget 30720 (max 40960) tokens, 32.4 tok/s, 292 s
+[strata] thinking: 9355 of budget 30720 (max 40960) tokens, 32.3 tok/s, 293 s
+[strata] thinking: 9389 of budget 30720 (max 40960) tokens, 32.3 tok/s, 294 s
+[strata] thinking: 9423 of budget 30720 (max 40960) tokens, 32.3 tok/s, 295 s
+[strata] thinking: 9458 of budget 30720 (max 40960) tokens, 32.3 tok/s, 296 s
+[strata] thinking: 9491 of budget 30720 (max 40960) tokens, 32.3 tok/s, 297 s
+[strata] thinking: 9525 of budget 30720 (max 40960) tokens, 32.3 tok/s, 298 s
+[strata] thinking: 9559 of budget 30720 (max 40960) tokens, 32.3 tok/s, 299 s
+[strata] thinking: 9588 of budget 30720 (max 40960) tokens, 32.3 tok/s, 300 s
+[strata] thinking: 9619 of budget 30720 (max 40960) tokens, 32.3 tok/s, 301 s
+[strata] thinking: 9654 of budget 30720 (max 40960) tokens, 32.3 tok/s, 302 s
+[strata] thinking: 9691 of budget 30720 (max 40960) tokens, 32.3 tok/s, 303 s
+[strata] thinking: 9723 of budget 30720 (max 40960) tokens, 32.3 tok/s, 304 s
+[strata] thinking: 9759 of budget 30720 (max 40960) tokens, 32.4 tok/s, 305 s
+[strata] thinking: 9795 of budget 30720 (max 40960) tokens, 32.4 tok/s, 306 s
+[strata] thinking: 9825 of budget 30720 (max 40960) tokens, 32.4 tok/s, 307 s
+[strata] thinking: 9859 of budget 30720 (max 40960) tokens, 32.4 tok/s, 308 s
+[strata] thinking: 9895 of budget 30720 (max 40960) tokens, 32.4 tok/s, 309 s
+[strata] thinking: 9930 of budget 30720 (max 40960) tokens, 32.4 tok/s, 310 s
+[strata] thinking: 9963 of budget 30720 (max 40960) tokens, 32.4 tok/s, 311 s
+[strata] thinking: 9997 of budget 30720 (max 40960) tokens, 32.4 tok/s, 312 s
+[strata] thinking: 10032 of budget 30720 (max 40960) tokens, 32.4 tok/s, 313 s
+[strata] thinking: 10066 of budget 30720 (max 40960) tokens, 32.4 tok/s, 314 s
+[strata] thinking: 10102 of budget 30720 (max 40960) tokens, 32.4 tok/s, 315 s
+[strata] thinking: 10134 of budget 30720 (max 40960) tokens, 32.4 tok/s, 316 s
+[strata] thinking: 10167 of budget 30720 (max 40960) tokens, 32.4 tok/s, 317 s
+[strata] thinking: 10203 of budget 30720 (max 40960) tokens, 32.4 tok/s, 318 s
+[strata] thinking: 10237 of budget 30720 (max 40960) tokens, 32.4 tok/s, 319 s
+[strata] thinking: 10270 of budget 30720 (max 40960) tokens, 32.4 tok/s, 320 s
+[strata] thinking: 10302 of budget 30720 (max 40960) tokens, 32.4 tok/s, 321 s
+[strata] thinking: 10336 of budget 30720 (max 40960) tokens, 32.4 tok/s, 322 s
+[strata] thinking: 10369 of budget 30720 (max 40960) tokens, 32.4 tok/s, 323 s
+[strata] thinking: 10405 of budget 30720 (max 40960) tokens, 32.4 tok/s, 324 s
+[strata] thinking: 10441 of budget 30720 (max 40960) tokens, 32.4 tok/s, 325 s
+[strata] thinking: 10476 of budget 30720 (max 40960) tokens, 32.4 tok/s, 326 s
+[strata] thinking: 10510 of budget 30720 (max 40960) tokens, 32.4 tok/s, 327 s
+[strata] thinking: 10545 of budget 30720 (max 40960) tokens, 32.5 tok/s, 328 s
+[strata] thinking: 10579 of budget 30720 (max 40960) tokens, 32.5 tok/s, 329 s
+[strata] thinking: 10615 of budget 30720 (max 40960) tokens, 32.5 tok/s, 330 s
+[strata] thinking: 10650 of budget 30720 (max 40960) tokens, 32.5 tok/s, 331 s
+[strata] thinking: 10684 of budget 30720 (max 40960) tokens, 32.5 tok/s, 332 s
+[strata] thinking: 10719 of budget 30720 (max 40960) tokens, 32.5 tok/s, 333 s
+[strata] thinking: 10753 of budget 30720 (max 40960) tokens, 32.5 tok/s, 334 s
+[strata] thinking: 10787 of budget 30720 (max 40960) tokens, 32.5 tok/s, 335 s
+[strata] thinking: 10822 of budget 30720 (max 40960) tokens, 32.5 tok/s, 336 s
+[strata] thinking: 10857 of budget 30720 (max 40960) tokens, 32.5 tok/s, 337 s
+[strata] thinking: 10892 of budget 30720 (max 40960) tokens, 32.5 tok/s, 338 s
+[strata] thinking: 10927 of budget 30720 (max 40960) tokens, 32.5 tok/s, 339 s
+[strata] thinking: 10958 of budget 30720 (max 40960) tokens, 32.5 tok/s, 340 s
+[strata] thinking: 10994 of budget 30720 (max 40960) tokens, 32.5 tok/s, 341 s
+[strata] thinking: 11029 of budget 30720 (max 40960) tokens, 32.5 tok/s, 342 s
+[strata] thinking: 11063 of budget 30720 (max 40960) tokens, 32.5 tok/s, 343 s
+[strata] thinking: 11099 of budget 30720 (max 40960) tokens, 32.5 tok/s, 344 s
+[strata] thinking: 11135 of budget 30720 (max 40960) tokens, 32.5 tok/s, 345 s
+[strata] thinking: 11171 of budget 30720 (max 40960) tokens, 32.5 tok/s, 346 s
+[strata] thinking: 11206 of budget 30720 (max 40960) tokens, 32.6 tok/s, 347 s
+[strata] thinking: 11239 of budget 30720 (max 40960) tokens, 32.6 tok/s, 348 s
+[strata] thinking: 11271 of budget 30720 (max 40960) tokens, 32.6 tok/s, 349 s
+[strata] thinking: 11305 of budget 30720 (max 40960) tokens, 32.6 tok/s, 350 s
+[strata] thinking: 11340 of budget 30720 (max 40960) tokens, 32.6 tok/s, 351 s
+[strata] thinking: 11376 of budget 30720 (max 40960) tokens, 32.6 tok/s, 352 s
+[strata] thinking: 11411 of budget 30720 (max 40960) tokens, 32.6 tok/s, 353 s
+[strata] thinking: 11445 of budget 30720 (max 40960) tokens, 32.6 tok/s, 354 s
+[strata] thinking: 11483 of budget 30720 (max 40960) tokens, 32.6 tok/s, 356 s
+[strata] thinking: 11518 of budget 30720 (max 40960) tokens, 32.6 tok/s, 357 s
+[strata] thinking: 11554 of budget 30720 (max 40960) tokens, 32.6 tok/s, 358 s
+[strata] thinking: 11589 of budget 30720 (max 40960) tokens, 32.6 tok/s, 359 s
+[strata] thinking: 11623 of budget 30720 (max 40960) tokens, 32.6 tok/s, 360 s
+[strata] thinking: 11660 of budget 30720 (max 40960) tokens, 32.6 tok/s, 361 s
+[strata] thinking: 11696 of budget 30720 (max 40960) tokens, 32.6 tok/s, 362 s
+[strata] thinking: 11734 of budget 30720 (max 40960) tokens, 32.6 tok/s, 363 s
+[strata] thinking: 11762 of budget 30720 (max 40960) tokens, 32.6 tok/s, 364 s
+[strata] thinking: 11793 of budget 30720 (max 40960) tokens, 32.6 tok/s, 365 s
+[strata] thinking: 11827 of budget 30720 (max 40960) tokens, 32.6 tok/s, 366 s
+[strata] thinking: 11863 of budget 30720 (max 40960) tokens, 32.6 tok/s, 367 s
+[strata] thinking: 11898 of budget 30720 (max 40960) tokens, 32.6 tok/s, 368 s
+[strata] thinking: 11931 of budget 30720 (max 40960) tokens, 32.6 tok/s, 369 s
+[strata] thinking: 11964 of budget 30720 (max 40960) tokens, 32.6 tok/s, 370 s
+[strata] thinking: 11999 of budget 30720 (max 40960) tokens, 32.6 tok/s, 371 s
+[strata] thinking: 12033 of budget 30720 (max 40960) tokens, 32.6 tok/s, 372 s
+[strata] thinking: 12066 of budget 30720 (max 40960) tokens, 32.6 tok/s, 373 s
+[strata] thinking: 12099 of budget 30720 (max 40960) tokens, 32.6 tok/s, 374 s
+[strata] thinking: 12133 of budget 30720 (max 40960) tokens, 32.6 tok/s, 375 s
+[strata] thinking: 12169 of budget 30720 (max 40960) tokens, 32.7 tok/s, 376 s
+[strata] thinking: 12206 of budget 30720 (max 40960) tokens, 32.7 tok/s, 377 s
+[strata] thinking: 12243 of budget 30720 (max 40960) tokens, 32.7 tok/s, 378 s
+[strata] thinking: 12276 of budget 30720 (max 40960) tokens, 32.7 tok/s, 379 s
+[strata] thinking: 12310 of budget 30720 (max 40960) tokens, 32.7 tok/s, 380 s
+[strata] thinking: 12344 of budget 30720 (max 40960) tokens, 32.7 tok/s, 381 s
+[strata] thinking: 12378 of budget 30720 (max 40960) tokens, 32.7 tok/s, 382 s
+[strata] thinking: 12408 of budget 30720 (max 40960) tokens, 32.7 tok/s, 383 s
+[strata] thinking: 12440 of budget 30720 (max 40960) tokens, 32.7 tok/s, 384 s
+[strata] thinking: 12471 of budget 30720 (max 40960) tokens, 32.7 tok/s, 385 s
+[strata] thinking: 12504 of budget 30720 (max 40960) tokens, 32.7 tok/s, 386 s
+[strata] thinking: 12539 of budget 30720 (max 40960) tokens, 32.7 tok/s, 387 s
+[strata] thinking: 12567 of budget 30720 (max 40960) tokens, 32.7 tok/s, 388 s
+[strata] thinking: 12593 of budget 30720 (max 40960) tokens, 32.6 tok/s, 389 s
+[strata] thinking: 12623 of budget 30720 (max 40960) tokens, 32.6 tok/s, 390 s
+[strata] thinking: 12655 of budget 30720 (max 40960) tokens, 32.6 tok/s, 391 s
+[strata] thinking: 12688 of budget 30720 (max 40960) tokens, 32.6 tok/s, 392 s
+[strata] thinking: 12723 of budget 30720 (max 40960) tokens, 32.6 tok/s, 393 s
+[strata] thinking: 12752 of budget 30720 (max 40960) tokens, 32.6 tok/s, 394 s
+[strata] thinking: 12782 of budget 30720 (max 40960) tokens, 32.6 tok/s, 395 s
+[strata] thinking: 12812 of budget 30720 (max 40960) tokens, 32.6 tok/s, 396 s
+[strata] thinking: 12844 of budget 30720 (max 40960) tokens, 32.6 tok/s, 397 s
+[strata] thinking: 12877 of budget 30720 (max 40960) tokens, 32.6 tok/s, 398 s
+[strata] thinking: 12909 of budget 30720 (max 40960) tokens, 32.6 tok/s, 399 s
+[strata] thinking: 12943 of budget 30720 (max 40960) tokens, 32.6 tok/s, 400 s
+[strata] thinking: 12979 of budget 30720 (max 40960) tokens, 32.6 tok/s, 401 s
+[strata] thinking: 13011 of budget 30720 (max 40960) tokens, 32.6 tok/s, 402 s
+[strata] thinking: 13045 of budget 30720 (max 40960) tokens, 32.6 tok/s, 403 s
+[strata] thinking: 13079 of budget 30720 (max 40960) tokens, 32.6 tok/s, 404 s
+[strata] thinking: 13114 of budget 30720 (max 40960) tokens, 32.6 tok/s, 405 s
+[strata] thinking: 13145 of budget 30720 (max 40960) tokens, 32.6 tok/s, 406 s
+[strata] thinking: 13178 of budget 30720 (max 40960) tokens, 32.6 tok/s, 407 s
+[strata] thinking: 13214 of budget 30720 (max 40960) tokens, 32.6 tok/s, 408 s
+[strata] thinking: 13250 of budget 30720 (max 40960) tokens, 32.6 tok/s, 409 s
+[strata] thinking: 13286 of budget 30720 (max 40960) tokens, 32.6 tok/s, 410 s
+[strata] thinking: 13323 of budget 30720 (max 40960) tokens, 32.6 tok/s, 411 s
+[strata] thinking: 13354 of budget 30720 (max 40960) tokens, 32.6 tok/s, 412 s
+[strata] thinking: 13387 of budget 30720 (max 40960) tokens, 32.6 tok/s, 413 s
+[strata] thinking: 13419 of budget 30720 (max 40960) tokens, 32.6 tok/s, 414 s
+[strata] thinking: 13452 of budget 30720 (max 40960) tokens, 32.6 tok/s, 415 s
+[strata] thinking: 13485 of budget 30720 (max 40960) tokens, 32.6 tok/s, 416 s
+[strata] thinking: 13517 of budget 30720 (max 40960) tokens, 32.6 tok/s, 417 s
+[strata] thinking: 13545 of budget 30720 (max 40960) tokens, 32.6 tok/s, 418 s
+[strata] thinking: 13575 of budget 30720 (max 40960) tokens, 32.6 tok/s, 419 s
+[strata] thinking: 13607 of budget 30720 (max 40960) tokens, 32.6 tok/s, 421 s
+[strata] thinking: 13641 of budget 30720 (max 40960) tokens, 32.6 tok/s, 422 s
+[strata] thinking: 13677 of budget 30720 (max 40960) tokens, 32.6 tok/s, 423 s
+[strata] thinking: 13714 of budget 30720 (max 40960) tokens, 32.6 tok/s, 424 s
+[strata] thinking: 13747 of budget 30720 (max 40960) tokens, 32.6 tok/s, 425 s
+[strata] thinking: 13783 of budget 30720 (max 40960) tokens, 32.6 tok/s, 426 s
+[strata] thinking: 13819 of budget 30720 (max 40960) tokens, 32.6 tok/s, 427 s
+[strata] thinking: 13852 of budget 30720 (max 40960) tokens, 32.6 tok/s, 428 s
+[strata] thinking: 13886 of budget 30720 (max 40960) tokens, 32.6 tok/s, 429 s
+[strata] thinking: 13921 of budget 30720 (max 40960) tokens, 32.6 tok/s, 430 s
+[strata] thinking: 13954 of budget 30720 (max 40960) tokens, 32.6 tok/s, 431 s
+[strata] thinking: 13988 of budget 30720 (max 40960) tokens, 32.6 tok/s, 432 s
+[strata] thinking: 14023 of budget 30720 (max 40960) tokens, 32.6 tok/s, 433 s
+[strata] thinking: 14056 of budget 30720 (max 40960) tokens, 32.6 tok/s, 434 s
+[strata] thinking: 14090 of budget 30720 (max 40960) tokens, 32.7 tok/s, 435 s
+[strata] thinking: 14125 of budget 30720 (max 40960) tokens, 32.7 tok/s, 436 s
+[strata] thinking: 14157 of budget 30720 (max 40960) tokens, 32.7 tok/s, 437 s
+[strata] thinking: 14190 of budget 30720 (max 40960) tokens, 32.7 tok/s, 438 s
+[strata] thinking: 14220 of budget 30720 (max 40960) tokens, 32.6 tok/s, 439 s
+[strata] thinking: 14255 of budget 30720 (max 40960) tokens, 32.7 tok/s, 440 s
+[strata] thinking: 14290 of budget 30720 (max 40960) tokens, 32.7 tok/s, 441 s
+[strata] thinking: 14323 of budget 30720 (max 40960) tokens, 32.7 tok/s, 442 s
+[strata] thinking: 14357 of budget 30720 (max 40960) tokens, 32.7 tok/s, 443 s
+[strata] thinking: 14389 of budget 30720 (max 40960) tokens, 32.7 tok/s, 444 s
+[strata] thinking: 14419 of budget 30720 (max 40960) tokens, 32.6 tok/s, 445 s
+[strata] thinking: 14454 of budget 30720 (max 40960) tokens, 32.6 tok/s, 446 s
+[strata] thinking: 14481 of budget 30720 (max 40960) tokens, 32.6 tok/s, 447 s
+[strata] thinking: 14512 of budget 30720 (max 40960) tokens, 32.6 tok/s, 448 s
+[strata] thinking: 14542 of budget 30720 (max 40960) tokens, 32.6 tok/s, 449 s
+[strata] thinking: 14571 of budget 30720 (max 40960) tokens, 32.6 tok/s, 450 s
+[strata] thinking: 14601 of budget 30720 (max 40960) tokens, 32.6 tok/s, 451 s
+[strata] thinking: 14629 of budget 30720 (max 40960) tokens, 32.6 tok/s, 452 s
+[strata] thinking: 14660 of budget 30720 (max 40960) tokens, 32.6 tok/s, 453 s
+[strata] thinking: 14688 of budget 30720 (max 40960) tokens, 32.6 tok/s, 454 s
+[strata] thinking: 14717 of budget 30720 (max 40960) tokens, 32.6 tok/s, 455 s
+[strata] thinking: 14747 of budget 30720 (max 40960) tokens, 32.6 tok/s, 456 s
+[strata] thinking: 14776 of budget 30720 (max 40960) tokens, 32.5 tok/s, 457 s
+[strata] thinking: 14802 of budget 30720 (max 40960) tokens, 32.5 tok/s, 458 s
+[strata] thinking: 14833 of budget 30720 (max 40960) tokens, 32.5 tok/s, 459 s
+[strata] thinking: 14867 of budget 30720 (max 40960) tokens, 32.5 tok/s, 460 s
+[strata] thinking: 14900 of budget 30720 (max 40960) tokens, 32.5 tok/s, 461 s
+[strata] thinking: 14926 of budget 30720 (max 40960) tokens, 32.5 tok/s, 462 s
+[strata] thinking: 14946 of budget 30720 (max 40960) tokens, 32.5 tok/s, 463 s
+[strata] thinking: 14978 of budget 30720 (max 40960) tokens, 32.5 tok/s, 464 s
+[strata] thinking: 15010 of budget 30720 (max 40960) tokens, 32.5 tok/s, 465 s
+[strata] thinking: 15043 of budget 30720 (max 40960) tokens, 32.5 tok/s, 466 s
+[strata] thinking: 15078 of budget 30720 (max 40960) tokens, 32.5 tok/s, 467 s
+[strata] thinking: 15112 of budget 30720 (max 40960) tokens, 32.5 tok/s, 468 s
+[strata] thinking: 15145 of budget 30720 (max 40960) tokens, 32.5 tok/s, 469 s
+[strata] thinking: 15179 of budget 30720 (max 40960) tokens, 32.5 tok/s, 470 s
+[strata] thinking: 15213 of budget 30720 (max 40960) tokens, 32.5 tok/s, 471 s
+[strata] thinking: 15247 of budget 30720 (max 40960) tokens, 32.5 tok/s, 472 s
+[strata] thinking: 15283 of budget 30720 (max 40960) tokens, 32.5 tok/s, 473 s
+[strata] thinking: 15318 of budget 30720 (max 40960) tokens, 32.5 tok/s, 474 s
+[strata] thinking: 15352 of budget 30720 (max 40960) tokens, 32.5 tok/s, 475 s
+[strata] thinking: 15389 of budget 30720 (max 40960) tokens, 32.5 tok/s, 476 s
+[strata] thinking: 15424 of budget 30720 (max 40960) tokens, 32.5 tok/s, 477 s
+[strata] thinking: 15459 of budget 30720 (max 40960) tokens, 32.5 tok/s, 478 s
+[strata] thinking: 15491 of budget 30720 (max 40960) tokens, 32.5 tok/s, 480 s
+[strata] thinking: 15524 of budget 30720 (max 40960) tokens, 32.5 tok/s, 481 s
+[strata] thinking: 15558 of budget 30720 (max 40960) tokens, 32.5 tok/s, 482 s
+[strata] thinking: 15593 of budget 30720 (max 40960) tokens, 32.5 tok/s, 483 s
+[strata] thinking: 15625 of budget 30720 (max 40960) tokens, 32.5 tok/s, 484 s
+[strata] thinking: 15658 of budget 30720 (max 40960) tokens, 32.5 tok/s, 485 s
+[strata] thinking: 15693 of budget 30720 (max 40960) tokens, 32.5 tok/s, 486 s
+[strata] thinking: 15729 of budget 30720 (max 40960) tokens, 32.5 tok/s, 487 s
+[strata] thinking: 15764 of budget 30720 (max 40960) tokens, 32.5 tok/s, 488 s
+[strata] thinking: 15799 of budget 30720 (max 40960) tokens, 32.5 tok/s, 489 s
+[strata] thinking: 15833 of budget 30720 (max 40960) tokens, 32.5 tok/s, 490 s
+[strata] thinking: 15866 of budget 30720 (max 40960) tokens, 32.5 tok/s, 491 s
+[strata] thinking: 15895 of budget 30720 (max 40960) tokens, 32.5 tok/s, 492 s
+[strata] thinking: 15924 of budget 30720 (max 40960) tokens, 32.5 tok/s, 493 s
+[strata] thinking: 15958 of budget 30720 (max 40960) tokens, 32.5 tok/s, 494 s
+[strata] thinking: 15995 of budget 30720 (max 40960) tokens, 32.5 tok/s, 495 s
+[strata] thinking: 16033 of budget 30720 (max 40960) tokens, 32.6 tok/s, 496 s
+[strata] thinking: 16069 of budget 30720 (max 40960) tokens, 32.6 tok/s, 497 s
+[strata] thinking: 16106 of budget 30720 (max 40960) tokens, 32.6 tok/s, 498 s
+[strata] thinking: 16138 of budget 30720 (max 40960) tokens, 32.6 tok/s, 499 s
+[strata] thinking: 16171 of budget 30720 (max 40960) tokens, 32.6 tok/s, 500 s
+[strata] thinking: 16206 of budget 30720 (max 40960) tokens, 32.6 tok/s, 501 s
+[strata] thinking: 16239 of budget 30720 (max 40960) tokens, 32.6 tok/s, 502 s
+[strata] thinking: 16270 of budget 30720 (max 40960) tokens, 32.6 tok/s, 503 s
+[strata] thinking: 16303 of budget 30720 (max 40960) tokens, 32.6 tok/s, 504 s
+[strata] thinking: 16334 of budget 30720 (max 40960) tokens, 32.6 tok/s, 505 s
+[strata] thinking: 16364 of budget 30720 (max 40960) tokens, 32.6 tok/s, 506 s
+[strata] thinking: 16399 of budget 30720 (max 40960) tokens, 32.6 tok/s, 507 s
+[strata] thinking: 16434 of budget 30720 (max 40960) tokens, 32.6 tok/s, 508 s
+[strata] thinking: 16470 of budget 30720 (max 40960) tokens, 32.6 tok/s, 509 s
+[strata] thinking: 16506 of budget 30720 (max 40960) tokens, 32.6 tok/s, 510 s
+[strata] thinking: 16540 of budget 30720 (max 40960) tokens, 32.6 tok/s, 511 s
+[strata] thinking: 16575 of budget 30720 (max 40960) tokens, 32.6 tok/s, 512 s
+[strata] thinking: 16607 of budget 30720 (max 40960) tokens, 32.6 tok/s, 513 s
+[strata] thinking: 16642 of budget 30720 (max 40960) tokens, 32.6 tok/s, 514 s
+[strata] thinking: 16671 of budget 30720 (max 40960) tokens, 32.6 tok/s, 515 s
+[strata] thinking: 16703 of budget 30720 (max 40960) tokens, 32.6 tok/s, 516 s
+[strata] thinking: 16737 of budget 30720 (max 40960) tokens, 32.6 tok/s, 517 s
+[strata] thinking: 16770 of budget 30720 (max 40960) tokens, 32.6 tok/s, 518 s
+[strata] thinking: 16804 of budget 30720 (max 40960) tokens, 32.6 tok/s, 519 s
+[strata] thinking: 16838 of budget 30720 (max 40960) tokens, 32.6 tok/s, 520 s
+[strata] thinking: 16872 of budget 30720 (max 40960) tokens, 32.6 tok/s, 521 s
+[strata] thinking: 16905 of budget 30720 (max 40960) tokens, 32.6 tok/s, 522 s
+[strata] thinking: 16939 of budget 30720 (max 40960) tokens, 32.6 tok/s, 523 s
+[strata] thinking: 16973 of budget 30720 (max 40960) tokens, 32.6 tok/s, 524 s
+[strata] thinking: 17008 of budget 30720 (max 40960) tokens, 32.6 tok/s, 525 s
+[strata] thinking: 17044 of budget 30720 (max 40960) tokens, 32.6 tok/s, 526 s
+[strata] thinking: 17075 of budget 30720 (max 40960) tokens, 32.6 tok/s, 527 s
+[strata] thinking: 17108 of budget 30720 (max 40960) tokens, 32.6 tok/s, 528 s
+[strata] thinking: 17136 of budget 30720 (max 40960) tokens, 32.6 tok/s, 529 s
+[strata] thinking: 17164 of budget 30720 (max 40960) tokens, 32.6 tok/s, 530 s
+[strata] thinking: 17196 of budget 30720 (max 40960) tokens, 32.6 tok/s, 531 s
+[strata] thinking: 17227 of budget 30720 (max 40960) tokens, 32.6 tok/s, 532 s
+[strata] thinking: 17259 of budget 30720 (max 40960) tokens, 32.6 tok/s, 533 s
+[strata] thinking: 17292 of budget 30720 (max 40960) tokens, 32.6 tok/s, 534 s
+[strata] thinking: 17326 of budget 30720 (max 40960) tokens, 32.6 tok/s, 535 s
+[strata] thinking: 17361 of budget 30720 (max 40960) tokens, 32.6 tok/s, 536 s
+[strata] thinking: 17396 of budget 30720 (max 40960) tokens, 32.6 tok/s, 537 s
+[strata] thinking: 17430 of budget 30720 (max 40960) tokens, 32.6 tok/s, 538 s
+[strata] thinking: 17464 of budget 30720 (max 40960) tokens, 32.6 tok/s, 539 s
+[strata] thinking: 17494 of budget 30720 (max 40960) tokens, 32.6 tok/s, 540 s
+[strata] thinking: 17526 of budget 30720 (max 40960) tokens, 32.6 tok/s, 541 s
+[strata] thinking: 17559 of budget 30720 (max 40960) tokens, 32.6 tok/s, 543 s
+[strata] thinking: 17590 of budget 30720 (max 40960) tokens, 32.6 tok/s, 544 s
+[strata] thinking: 17622 of budget 30720 (max 40960) tokens, 32.6 tok/s, 545 s
+[strata] thinking: 17648 of budget 30720 (max 40960) tokens, 32.5 tok/s, 546 s
+[strata] thinking: 17680 of budget 30720 (max 40960) tokens, 32.5 tok/s, 547 s
+[strata] thinking: 17715 of budget 30720 (max 40960) tokens, 32.5 tok/s, 548 s
+[strata] thinking: 17749 of budget 30720 (max 40960) tokens, 32.5 tok/s, 549 s
+[strata] thinking: 17785 of budget 30720 (max 40960) tokens, 32.5 tok/s, 550 s
+[strata] thinking: 17818 of budget 30720 (max 40960) tokens, 32.5 tok/s, 551 s
+[strata] thinking: 17851 of budget 30720 (max 40960) tokens, 32.5 tok/s, 552 s
+[strata] thinking: 17883 of budget 30720 (max 40960) tokens, 32.5 tok/s, 553 s
+[strata] thinking: 17916 of budget 30720 (max 40960) tokens, 32.5 tok/s, 554 s
+[strata] thinking: 17950 of budget 30720 (max 40960) tokens, 32.5 tok/s, 555 s
+[strata] thinking: 17979 of budget 30720 (max 40960) tokens, 32.5 tok/s, 556 s
+[strata] thinking: 18008 of budget 30720 (max 40960) tokens, 32.5 tok/s, 557 s
+[strata] thinking: 18040 of budget 30720 (max 40960) tokens, 32.5 tok/s, 558 s
+[strata] thinking: 18073 of budget 30720 (max 40960) tokens, 32.5 tok/s, 559 s
+[strata] thinking: 18105 of budget 30720 (max 40960) tokens, 32.5 tok/s, 560 s
+[strata] thinking: 18137 of budget 30720 (max 40960) tokens, 32.5 tok/s, 561 s
+[strata] thinking: 18168 of budget 30720 (max 40960) tokens, 32.5 tok/s, 562 s
+[strata] thinking: 18202 of budget 30720 (max 40960) tokens, 32.5 tok/s, 563 s
+[strata] thinking: 18232 of budget 30720 (max 40960) tokens, 32.5 tok/s, 564 s
+[strata] thinking: 18265 of budget 30720 (max 40960) tokens, 32.5 tok/s, 565 s
+[strata] thinking: 18298 of budget 30720 (max 40960) tokens, 32.5 tok/s, 566 s
+[strata] thinking: 18331 of budget 30720 (max 40960) tokens, 32.5 tok/s, 567 s
+[strata] thinking: 18363 of budget 30720 (max 40960) tokens, 32.5 tok/s, 568 s
+[strata] thinking: 18399 of budget 30720 (max 40960) tokens, 32.5 tok/s, 569 s
+[strata] thinking: 18434 of budget 30720 (max 40960) tokens, 32.5 tok/s, 570 s
+[strata] thinking: 18466 of budget 30720 (max 40960) tokens, 32.5 tok/s, 571 s
+[strata] thinking: 18495 of budget 30720 (max 40960) tokens, 32.5 tok/s, 572 s
+[strata] thinking: 18526 of budget 30720 (max 40960) tokens, 32.5 tok/s, 573 s
+[strata] thinking: 18559 of budget 30720 (max 40960) tokens, 32.5 tok/s, 574 s
+[strata] thinking: 18590 of budget 30720 (max 40960) tokens, 32.5 tok/s, 575 s
+[strata] thinking: 18618 of budget 30720 (max 40960) tokens, 32.5 tok/s, 576 s
+[strata] thinking: 18652 of budget 30720 (max 40960) tokens, 32.5 tok/s, 577 s
+[strata] thinking: 18686 of budget 30720 (max 40960) tokens, 32.5 tok/s, 578 s
+[strata] thinking: 18716 of budget 30720 (max 40960) tokens, 32.5 tok/s, 579 s
+[strata] thinking: 18745 of budget 30720 (max 40960) tokens, 32.5 tok/s, 580 s
+[strata] thinking: 18777 of budget 30720 (max 40960) tokens, 32.5 tok/s, 581 s
+[strata] thinking: 18812 of budget 30720 (max 40960) tokens, 32.5 tok/s, 582 s
+[strata] thinking: 18844 of budget 30720 (max 40960) tokens, 32.5 tok/s, 583 s
+[strata] thinking: 18877 of budget 30720 (max 40960) tokens, 32.5 tok/s, 584 s
+[strata] thinking: 18906 of budget 30720 (max 40960) tokens, 32.5 tok/s, 585 s
+[strata] thinking: 18935 of budget 30720 (max 40960) tokens, 32.5 tok/s, 586 s
+[strata] thinking: 18970 of budget 30720 (max 40960) tokens, 32.5 tok/s, 587 s
+[strata] thinking: 19003 of budget 30720 (max 40960) tokens, 32.5 tok/s, 588 s
+[strata] thinking: 19037 of budget 30720 (max 40960) tokens, 32.5 tok/s, 589 s
+[strata] thinking: 19069 of budget 30720 (max 40960) tokens, 32.5 tok/s, 590 s
+[strata] thinking: 19101 of budget 30720 (max 40960) tokens, 32.5 tok/s, 591 s
+[strata] thinking: 19134 of budget 30720 (max 40960) tokens, 32.5 tok/s, 592 s
+[strata] thinking: 19168 of budget 30720 (max 40960) tokens, 32.5 tok/s, 593 s
+[strata] thinking: 19201 of budget 30720 (max 40960) tokens, 32.5 tok/s, 594 s
+[strata] thinking: 19229 of budget 30720 (max 40960) tokens, 32.5 tok/s, 595 s
+[strata] thinking: 19261 of budget 30720 (max 40960) tokens, 32.5 tok/s, 596 s
+[strata] thinking: 19291 of budget 30720 (max 40960) tokens, 32.5 tok/s, 597 s
+[strata] thinking: 19324 of budget 30720 (max 40960) tokens, 32.5 tok/s, 598 s
+[strata] thinking: 19357 of budget 30720 (max 40960) tokens, 32.5 tok/s, 599 s
+[strata] thinking: 19392 of budget 30720 (max 40960) tokens, 32.5 tok/s, 600 s
+[strata] thinking: 19426 of budget 30720 (max 40960) tokens, 32.5 tok/s, 601 s
+[strata] thinking: 19460 of budget 30720 (max 40960) tokens, 32.5 tok/s, 602 s
+[strata] thinking: 19495 of budget 30720 (max 40960) tokens, 32.5 tok/s, 603 s
+[strata] thinking: 19527 of budget 30720 (max 40960) tokens, 32.5 tok/s, 604 s
+[strata] thinking: 19557 of budget 30720 (max 40960) tokens, 32.5 tok/s, 606 s
+[strata] thinking: 19587 of budget 30720 (max 40960) tokens, 32.5 tok/s, 607 s
+[strata] thinking: 19619 of budget 30720 (max 40960) tokens, 32.5 tok/s, 608 s
+[strata] thinking: 19652 of budget 30720 (max 40960) tokens, 32.5 tok/s, 609 s
+[strata] thinking: 19686 of budget 30720 (max 40960) tokens, 32.5 tok/s, 610 s
+[strata] thinking: 19720 of budget 30720 (max 40960) tokens, 32.5 tok/s, 611 s
+[strata] thinking: 19753 of budget 30720 (max 40960) tokens, 32.5 tok/s, 612 s
+[strata] thinking: 19789 of budget 30720 (max 40960) tokens, 32.5 tok/s, 613 s
+[strata] thinking: 19824 of budget 30720 (max 40960) tokens, 32.5 tok/s, 614 s
+[strata] thinking: 19857 of budget 30720 (max 40960) tokens, 32.5 tok/s, 615 s
+[strata] thinking: 19888 of budget 30720 (max 40960) tokens, 32.5 tok/s, 616 s
+[strata] thinking: 19922 of budget 30720 (max 40960) tokens, 32.5 tok/s, 617 s
+[strata] thinking: 19955 of budget 30720 (max 40960) tokens, 32.5 tok/s, 618 s
+[strata] thinking: 19987 of budget 30720 (max 40960) tokens, 32.5 tok/s, 619 s
+[strata] thinking: 20018 of budget 30720 (max 40960) tokens, 32.5 tok/s, 620 s
+[strata] thinking: 20051 of budget 30720 (max 40960) tokens, 32.5 tok/s, 621 s
+[strata] thinking: 20084 of budget 30720 (max 40960) tokens, 32.5 tok/s, 622 s
+[strata] thinking: 20120 of budget 30720 (max 40960) tokens, 32.5 tok/s, 623 s
+[strata] thinking: 20156 of budget 30720 (max 40960) tokens, 32.5 tok/s, 624 s
+[strata] thinking: 20187 of budget 30720 (max 40960) tokens, 32.5 tok/s, 625 s
+[strata] thinking: 20219 of budget 30720 (max 40960) tokens, 32.5 tok/s, 626 s
+[strata] thinking: 20249 of budget 30720 (max 40960) tokens, 32.5 tok/s, 627 s
+[strata] thinking: 20280 of budget 30720 (max 40960) tokens, 32.5 tok/s, 628 s
+[strata] thinking: 20311 of budget 30720 (max 40960) tokens, 32.5 tok/s, 629 s
+[strata] thinking: 20342 of budget 30720 (max 40960) tokens, 32.5 tok/s, 630 s
+[strata] thinking: 20376 of budget 30720 (max 40960) tokens, 32.5 tok/s, 631 s
+[strata] thinking: 20411 of budget 30720 (max 40960) tokens, 32.5 tok/s, 632 s
+[strata] thinking: 20443 of budget 30720 (max 40960) tokens, 32.5 tok/s, 633 s
+[strata] thinking: 20478 of budget 30720 (max 40960) tokens, 32.5 tok/s, 634 s
+[strata] thinking: 20512 of budget 30720 (max 40960) tokens, 32.5 tok/s, 635 s
+[strata] thinking: 20545 of budget 30720 (max 40960) tokens, 32.5 tok/s, 636 s
+[strata] thinking: 20577 of budget 30720 (max 40960) tokens, 32.5 tok/s, 637 s
+[strata] thinking: 20609 of budget 30720 (max 40960) tokens, 32.5 tok/s, 638 s
+[strata] thinking: 20641 of budget 30720 (max 40960) tokens, 32.5 tok/s, 639 s
+[strata] thinking: 20674 of budget 30720 (max 40960) tokens, 32.5 tok/s, 640 s
+[strata] thinking: 20706 of budget 30720 (max 40960) tokens, 32.5 tok/s, 641 s
+[strata] thinking: 20741 of budget 30720 (max 40960) tokens, 32.5 tok/s, 642 s
+[strata] thinking: 20776 of budget 30720 (max 40960) tokens, 32.5 tok/s, 643 s
+[strata] thinking: 20813 of budget 30720 (max 40960) tokens, 32.5 tok/s, 644 s
+[strata] thinking: 20849 of budget 30720 (max 40960) tokens, 32.5 tok/s, 645 s
+[strata] thinking: 20885 of budget 30720 (max 40960) tokens, 32.5 tok/s, 646 s
+[strata] thinking: 20921 of budget 30720 (max 40960) tokens, 32.5 tok/s, 647 s
+[strata] thinking: 20956 of budget 30720 (max 40960) tokens, 32.5 tok/s, 648 s
+[strata] thinking: 20991 of budget 30720 (max 40960) tokens, 32.5 tok/s, 649 s
+[strata] thinking: 21022 of budget 30720 (max 40960) tokens, 32.5 tok/s, 650 s
+[strata] thinking: 21053 of budget 30720 (max 40960) tokens, 32.5 tok/s, 651 s
+[strata] thinking: 21088 of budget 30720 (max 40960) tokens, 32.5 tok/s, 652 s
+[strata] thinking: 21123 of budget 30720 (max 40960) tokens, 32.5 tok/s, 653 s
+[strata] thinking: 21161 of budget 30720 (max 40960) tokens, 32.5 tok/s, 654 s
+[strata] thinking: 21196 of budget 30720 (max 40960) tokens, 32.5 tok/s, 655 s
+[strata] thinking: 21230 of budget 30720 (max 40960) tokens, 32.5 tok/s, 656 s
+[strata] thinking: 21263 of budget 30720 (max 40960) tokens, 32.5 tok/s, 657 s
+[strata] thinking: 21298 of budget 30720 (max 40960) tokens, 32.5 tok/s, 658 s
+[strata] thinking: 21332 of budget 30720 (max 40960) tokens, 32.5 tok/s, 659 s
+[strata] thinking: 21363 of budget 30720 (max 40960) tokens, 32.5 tok/s, 660 s
+[strata] thinking: 21396 of budget 30720 (max 40960) tokens, 32.5 tok/s, 661 s
+[strata] thinking: 21432 of budget 30720 (max 40960) tokens, 32.5 tok/s, 662 s
+[strata] thinking: 21466 of budget 30720 (max 40960) tokens, 32.5 tok/s, 663 s
+[strata] thinking: 21503 of budget 30720 (max 40960) tokens, 32.5 tok/s, 664 s
+[strata] thinking: 21540 of budget 30720 (max 40960) tokens, 32.5 tok/s, 665 s
+[strata] thinking: 21575 of budget 30720 (max 40960) tokens, 32.5 tok/s, 666 s
+[strata] thinking: 21610 of budget 30720 (max 40960) tokens, 32.5 tok/s, 667 s
+[strata] thinking: 21645 of budget 30720 (max 40960) tokens, 32.5 tok/s, 668 s
+[strata] thinking: 21680 of budget 30720 (max 40960) tokens, 32.5 tok/s, 670 s
+[strata] thinking: 21714 of budget 30720 (max 40960) tokens, 32.5 tok/s, 671 s
+[strata] thinking: 21744 of budget 30720 (max 40960) tokens, 32.5 tok/s, 672 s
+[strata] thinking: 21777 of budget 30720 (max 40960) tokens, 32.5 tok/s, 673 s
+[strata] thinking: 21813 of budget 30720 (max 40960) tokens, 32.5 tok/s, 674 s
+[strata] thinking: 21850 of budget 30720 (max 40960) tokens, 32.5 tok/s, 675 s
+[strata] thinking: 21886 of budget 30720 (max 40960) tokens, 32.5 tok/s, 676 s
+[strata] thinking: 21923 of budget 30720 (max 40960) tokens, 32.6 tok/s, 677 s
+[strata] thinking: 21960 of budget 30720 (max 40960) tokens, 32.6 tok/s, 678 s
+[strata] thinking: 21992 of budget 30720 (max 40960) tokens, 32.6 tok/s, 679 s
+[strata] thinking: 22023 of budget 30720 (max 40960) tokens, 32.6 tok/s, 680 s
+[strata] thinking: 22058 of budget 30720 (max 40960) tokens, 32.6 tok/s, 681 s
+[strata] thinking: 22091 of budget 30720 (max 40960) tokens, 32.6 tok/s, 682 s
+[strata] thinking: 22126 of budget 30720 (max 40960) tokens, 32.6 tok/s, 683 s
+[strata] thinking: 22162 of budget 30720 (max 40960) tokens, 32.6 tok/s, 684 s
+[strata] thinking: 22199 of budget 30720 (max 40960) tokens, 32.6 tok/s, 685 s
+[strata] thinking: 22229 of budget 30720 (max 40960) tokens, 32.6 tok/s, 686 s
+[strata] thinking: 22259 of budget 30720 (max 40960) tokens, 32.6 tok/s, 687 s
+[strata] thinking: 22295 of budget 30720 (max 40960) tokens, 32.6 tok/s, 688 s
+[strata] thinking: 22330 of budget 30720 (max 40960) tokens, 32.6 tok/s, 689 s
+[strata] thinking: 22363 of budget 30720 (max 40960) tokens, 32.6 tok/s, 690 s
+[strata] thinking: 22394 of budget 30720 (max 40960) tokens, 32.6 tok/s, 691 s
+[strata] thinking: 22427 of budget 30720 (max 40960) tokens, 32.6 tok/s, 692 s
+[strata] thinking: 22461 of budget 30720 (max 40960) tokens, 32.6 tok/s, 693 s
+[strata] thinking: 22495 of budget 30720 (max 40960) tokens, 32.6 tok/s, 694 s
+[strata] thinking: 22532 of budget 30720 (max 40960) tokens, 32.6 tok/s, 695 s
+[strata] thinking: 22567 of budget 30720 (max 40960) tokens, 32.6 tok/s, 696 s
+[strata] thinking: 22597 of budget 30720 (max 40960) tokens, 32.6 tok/s, 697 s
+[strata] thinking: 22633 of budget 30720 (max 40960) tokens, 32.6 tok/s, 698 s
+[strata] thinking: 22667 of budget 30720 (max 40960) tokens, 32.6 tok/s, 699 s
+[strata] thinking: 22698 of budget 30720 (max 40960) tokens, 32.6 tok/s, 700 s
+[strata] thinking: 22729 of budget 30720 (max 40960) tokens, 32.6 tok/s, 701 s
+[strata] thinking: 22763 of budget 30720 (max 40960) tokens, 32.6 tok/s, 702 s
+[strata] thinking: 22799 of budget 30720 (max 40960) tokens, 32.6 tok/s, 703 s
+[strata] thinking: 22833 of budget 30720 (max 40960) tokens, 32.6 tok/s, 704 s
+[strata] thinking: 22866 of budget 30720 (max 40960) tokens, 32.6 tok/s, 705 s
+[strata] thinking: 22902 of budget 30720 (max 40960) tokens, 32.6 tok/s, 706 s
+[strata] thinking: 22937 of budget 30720 (max 40960) tokens, 32.6 tok/s, 707 s
+[strata] thinking: 22972 of budget 30720 (max 40960) tokens, 32.6 tok/s, 708 s
+[strata] thinking: 23005 of budget 30720 (max 40960) tokens, 32.6 tok/s, 709 s
+[strata] thinking: 23039 of budget 30720 (max 40960) tokens, 32.6 tok/s, 710 s
+[strata] thinking: 23071 of budget 30720 (max 40960) tokens, 32.6 tok/s, 711 s
+[strata] thinking: 23104 of budget 30720 (max 40960) tokens, 32.6 tok/s, 712 s
+[strata] thinking: 23137 of budget 30720 (max 40960) tokens, 32.6 tok/s, 713 s
+[strata] thinking: 23172 of budget 30720 (max 40960) tokens, 32.6 tok/s, 714 s
+[strata] thinking: 23208 of budget 30720 (max 40960) tokens, 32.6 tok/s, 715 s
+[strata] thinking: 23245 of budget 30720 (max 40960) tokens, 32.6 tok/s, 716 s
+[strata] thinking: 23282 of budget 30720 (max 40960) tokens, 32.6 tok/s, 717 s
+[strata] thinking: 23320 of budget 30720 (max 40960) tokens, 32.6 tok/s, 718 s
+[strata] thinking: 23357 of budget 30720 (max 40960) tokens, 32.6 tok/s, 719 s
+[strata] thinking: 23392 of budget 30720 (max 40960) tokens, 32.6 tok/s, 720 s
+[strata] thinking: 23428 of budget 30720 (max 40960) tokens, 32.6 tok/s, 721 s
+[strata] thinking: 23462 of budget 30720 (max 40960) tokens, 32.6 tok/s, 722 s
+[strata] thinking: 23492 of budget 30720 (max 40960) tokens, 32.6 tok/s, 723 s
+[strata] thinking: 23524 of budget 30720 (max 40960) tokens, 32.6 tok/s, 724 s
+[strata] thinking: 23556 of budget 30720 (max 40960) tokens, 32.6 tok/s, 725 s
+[strata] thinking: 23592 of budget 30720 (max 40960) tokens, 32.6 tok/s, 726 s
+[strata] thinking: 23629 of budget 30720 (max 40960) tokens, 32.6 tok/s, 727 s
+[strata] thinking: 23665 of budget 30720 (max 40960) tokens, 32.6 tok/s, 728 s
+[strata] thinking: 23699 of budget 30720 (max 40960) tokens, 32.6 tok/s, 729 s
+[strata] thinking: 23736 of budget 30720 (max 40960) tokens, 32.6 tok/s, 730 s
+[strata] thinking: 23771 of budget 30720 (max 40960) tokens, 32.6 tok/s, 731 s
+[strata] thinking: 23807 of budget 30720 (max 40960) tokens, 32.7 tok/s, 732 s
+[strata] thinking: 23842 of budget 30720 (max 40960) tokens, 32.7 tok/s, 733 s
+[strata] thinking: 23877 of budget 30720 (max 40960) tokens, 32.7 tok/s, 734 s
+[strata] thinking: 23911 of budget 30720 (max 40960) tokens, 32.7 tok/s, 735 s
+[strata] thinking: 23947 of budget 30720 (max 40960) tokens, 32.7 tok/s, 736 s
+[strata] thinking: 23984 of budget 30720 (max 40960) tokens, 32.7 tok/s, 737 s
+[strata] thinking: 24013 of budget 30720 (max 40960) tokens, 32.7 tok/s, 738 s
+[strata] thinking: 24048 of budget 30720 (max 40960) tokens, 32.7 tok/s, 739 s
+[strata] thinking: 24084 of budget 30720 (max 40960) tokens, 32.7 tok/s, 740 s
+[strata] thinking: 24118 of budget 30720 (max 40960) tokens, 32.7 tok/s, 741 s
+[strata] thinking: 24152 of budget 30720 (max 40960) tokens, 32.7 tok/s, 742 s
+[strata] thinking: 24189 of budget 30720 (max 40960) tokens, 32.7 tok/s, 743 s
+[strata] thinking: 24224 of budget 30720 (max 40960) tokens, 32.7 tok/s, 744 s
+[strata] thinking: 24260 of budget 30720 (max 40960) tokens, 32.7 tok/s, 746 s
+[strata] thinking: 24298 of budget 30720 (max 40960) tokens, 32.7 tok/s, 747 s
+[strata] thinking: 24334 of budget 30720 (max 40960) tokens, 32.7 tok/s, 748 s
+[strata] thinking: 24371 of budget 30720 (max 40960) tokens, 32.7 tok/s, 749 s
+[strata] thinking: 24410 of budget 30720 (max 40960) tokens, 32.7 tok/s, 750 s
+[strata] thinking: 24449 of budget 30720 (max 40960) tokens, 32.7 tok/s, 751 s
+[strata] thinking: 24487 of budget 30720 (max 40960) tokens, 32.7 tok/s, 752 s
+[strata] thinking: 24515 of budget 30720 (max 40960) tokens, 32.7 tok/s, 753 s
+[strata] thinking: 24541 of budget 30720 (max 40960) tokens, 32.7 tok/s, 754 s
+[strata] thinking: 24571 of budget 30720 (max 40960) tokens, 32.7 tok/s, 755 s
+[strata] thinking: 24604 of budget 30720 (max 40960) tokens, 32.7 tok/s, 756 s
+[strata] thinking: 24637 of budget 30720 (max 40960) tokens, 32.7 tok/s, 757 s
+[strata] thinking: 24673 of budget 30720 (max 40960) tokens, 32.7 tok/s, 758 s
+[strata] thinking: 24711 of budget 30720 (max 40960) tokens, 32.7 tok/s, 759 s
+[strata] thinking: 24748 of budget 30720 (max 40960) tokens, 32.7 tok/s, 760 s
+[strata] thinking: 24779 of budget 30720 (max 40960) tokens, 32.7 tok/s, 761 s
+[strata] thinking: 24807 of budget 30720 (max 40960) tokens, 32.7 tok/s, 762 s
+[strata] thinking: 24839 of budget 30720 (max 40960) tokens, 32.7 tok/s, 763 s
+[strata] thinking: 24874 of budget 30720 (max 40960) tokens, 32.7 tok/s, 764 s
+[strata] thinking: 24909 of budget 30720 (max 40960) tokens, 32.7 tok/s, 765 s
+[strata] thinking: 24945 of budget 30720 (max 40960) tokens, 32.7 tok/s, 766 s
+[strata] thinking: 24980 of budget 30720 (max 40960) tokens, 32.7 tok/s, 767 s
+[strata] thinking: 25017 of budget 30720 (max 40960) tokens, 32.7 tok/s, 768 s
+[strata] thinking: 25054 of budget 30720 (max 40960) tokens, 32.7 tok/s, 769 s
+[strata] thinking: 25089 of budget 30720 (max 40960) tokens, 32.7 tok/s, 770 s
+[strata] thinking: 25126 of budget 30720 (max 40960) tokens, 32.7 tok/s, 771 s
+[strata] thinking: 25162 of budget 30720 (max 40960) tokens, 32.7 tok/s, 772 s
+[strata] thinking: 25199 of budget 30720 (max 40960) tokens, 32.7 tok/s, 773 s
+[strata] thinking: 25235 of budget 30720 (max 40960) tokens, 32.7 tok/s, 774 s
+[strata] thinking: 25272 of budget 30720 (max 40960) tokens, 32.7 tok/s, 775 s
+[strata] thinking: 25305 of budget 30720 (max 40960) tokens, 32.7 tok/s, 776 s
+[strata] thinking: 25337 of budget 30720 (max 40960) tokens, 32.7 tok/s, 777 s
+[strata] thinking: 25368 of budget 30720 (max 40960) tokens, 32.7 tok/s, 778 s
+[strata] thinking: 25402 of budget 30720 (max 40960) tokens, 32.7 tok/s, 779 s
+[strata] thinking: 25438 of budget 30720 (max 40960) tokens, 32.7 tok/s, 780 s
+[strata] thinking: 25476 of budget 30720 (max 40960) tokens, 32.7 tok/s, 781 s
+[strata] thinking: 25512 of budget 30720 (max 40960) tokens, 32.8 tok/s, 782 s
+[strata] thinking: 25549 of budget 30720 (max 40960) tokens, 32.8 tok/s, 783 s
+[strata] thinking: 25587 of budget 30720 (max 40960) tokens, 32.8 tok/s, 784 s
+[strata] thinking: 25623 of budget 30720 (max 40960) tokens, 32.8 tok/s, 785 s
+[strata] thinking: 25657 of budget 30720 (max 40960) tokens, 32.8 tok/s, 786 s
+[strata] thinking: 25694 of budget 30720 (max 40960) tokens, 32.8 tok/s, 787 s
+[strata] thinking: 25730 of budget 30720 (max 40960) tokens, 32.8 tok/s, 788 s
+[strata] thinking: 25768 of budget 30720 (max 40960) tokens, 32.8 tok/s, 789 s
+[strata] thinking: 25805 of budget 30720 (max 40960) tokens, 32.8 tok/s, 790 s
+[strata] thinking: 25841 of budget 30720 (max 40960) tokens, 32.8 tok/s, 791 s
+[strata] thinking: 25876 of budget 30720 (max 40960) tokens, 32.8 tok/s, 792 s
+[strata] thinking: 25909 of budget 30720 (max 40960) tokens, 32.8 tok/s, 793 s
+[strata] thinking: 25936 of budget 30720 (max 40960) tokens, 32.8 tok/s, 794 s
+[strata] thinking: 25966 of budget 30720 (max 40960) tokens, 32.8 tok/s, 795 s
+[strata] thinking: 26000 of budget 30720 (max 40960) tokens, 32.8 tok/s, 796 s
+[strata] thinking: 26033 of budget 30720 (max 40960) tokens, 32.8 tok/s, 797 s
+[strata] thinking: 26066 of budget 30720 (max 40960) tokens, 32.8 tok/s, 798 s
+[strata] thinking: 26102 of budget 30720 (max 40960) tokens, 32.8 tok/s, 799 s
+[strata] thinking: 26135 of budget 30720 (max 40960) tokens, 32.8 tok/s, 800 s
+[strata] thinking: 26167 of budget 30720 (max 40960) tokens, 32.8 tok/s, 801 s
+[strata] thinking: 26198 of budget 30720 (max 40960) tokens, 32.8 tok/s, 802 s
+[strata] thinking: 26230 of budget 30720 (max 40960) tokens, 32.8 tok/s, 803 s
+[strata] thinking: 26262 of budget 30720 (max 40960) tokens, 32.8 tok/s, 804 s
+[strata] thinking: 26294 of budget 30720 (max 40960) tokens, 32.8 tok/s, 805 s
+[strata] thinking: 26326 of budget 30720 (max 40960) tokens, 32.8 tok/s, 807 s
+[strata] thinking: 26355 of budget 30720 (max 40960) tokens, 32.8 tok/s, 808 s
+[strata] thinking: 26386 of budget 30720 (max 40960) tokens, 32.8 tok/s, 809 s
+[strata] thinking: 26418 of budget 30720 (max 40960) tokens, 32.8 tok/s, 810 s
+[strata] thinking: 26452 of budget 30720 (max 40960) tokens, 32.8 tok/s, 811 s
+[strata] thinking: 26485 of budget 30720 (max 40960) tokens, 32.8 tok/s, 812 s
+[strata] thinking: 26518 of budget 30720 (max 40960) tokens, 32.8 tok/s, 813 s
+[strata] thinking: 26551 of budget 30720 (max 40960) tokens, 32.8 tok/s, 814 s
+[strata] thinking: 26585 of budget 30720 (max 40960) tokens, 32.8 tok/s, 815 s
+[strata] thinking: 26613 of budget 30720 (max 40960) tokens, 32.8 tok/s, 816 s
+[strata] thinking: 26640 of budget 30720 (max 40960) tokens, 32.7 tok/s, 817 s
+[strata] thinking: 26670 of budget 30720 (max 40960) tokens, 32.7 tok/s, 818 s
+[strata] thinking: 26699 of budget 30720 (max 40960) tokens, 32.7 tok/s, 819 s
+[strata] thinking: 26731 of budget 30720 (max 40960) tokens, 32.7 tok/s, 820 s
+[strata] thinking: 26764 of budget 30720 (max 40960) tokens, 32.7 tok/s, 821 s
+[strata] thinking: 26800 of budget 30720 (max 40960) tokens, 32.7 tok/s, 822 s
+[strata] thinking: 26830 of budget 30720 (max 40960) tokens, 32.7 tok/s, 823 s
+[strata] thinking: 26862 of budget 30720 (max 40960) tokens, 32.7 tok/s, 824 s
+[strata] thinking: 26896 of budget 30720 (max 40960) tokens, 32.7 tok/s, 825 s
+[strata] thinking: 26929 of budget 30720 (max 40960) tokens, 32.7 tok/s, 826 s
+[strata] thinking: 26962 of budget 30720 (max 40960) tokens, 32.7 tok/s, 827 s
+[strata] thinking: 26993 of budget 30720 (max 40960) tokens, 32.7 tok/s, 828 s
+[strata] thinking: 27023 of budget 30720 (max 40960) tokens, 32.7 tok/s, 829 s
+[strata] thinking: 27056 of budget 30720 (max 40960) tokens, 32.7 tok/s, 830 s
+[strata] thinking: 27087 of budget 30720 (max 40960) tokens, 32.7 tok/s, 831 s
+[strata] thinking: 27121 of budget 30720 (max 40960) tokens, 32.7 tok/s, 832 s
+[strata] thinking: 27156 of budget 30720 (max 40960) tokens, 32.7 tok/s, 833 s
+[strata] thinking: 27192 of budget 30720 (max 40960) tokens, 32.7 tok/s, 834 s
+[strata] thinking: 27225 of budget 30720 (max 40960) tokens, 32.7 tok/s, 835 s
+[strata] thinking: 27262 of budget 30720 (max 40960) tokens, 32.7 tok/s, 836 s
+[strata] thinking: 27296 of budget 30720 (max 40960) tokens, 32.7 tok/s, 837 s
+[strata] thinking: 27331 of budget 30720 (max 40960) tokens, 32.7 tok/s, 838 s
+[strata] thinking: 27366 of budget 30720 (max 40960) tokens, 32.7 tok/s, 839 s
+[strata] thinking: 27398 of budget 30720 (max 40960) tokens, 32.7 tok/s, 840 s
+[strata] thinking: 27434 of budget 30720 (max 40960) tokens, 32.7 tok/s, 841 s
+[strata] thinking: 27468 of budget 30720 (max 40960) tokens, 32.7 tok/s, 842 s
+[strata] thinking: 27505 of budget 30720 (max 40960) tokens, 32.8 tok/s, 843 s
+[strata] thinking: 27541 of budget 30720 (max 40960) tokens, 32.8 tok/s, 844 s
+[strata] thinking: 27576 of budget 30720 (max 40960) tokens, 32.8 tok/s, 845 s
+[strata] thinking: 27610 of budget 30720 (max 40960) tokens, 32.8 tok/s, 846 s
+[strata] thinking: 27639 of budget 30720 (max 40960) tokens, 32.8 tok/s, 847 s
+[strata] thinking: 27670 of budget 30720 (max 40960) tokens, 32.8 tok/s, 848 s
+[strata] thinking: 27703 of budget 30720 (max 40960) tokens, 32.8 tok/s, 849 s
+[strata] thinking: 27732 of budget 30720 (max 40960) tokens, 32.7 tok/s, 850 s
+[strata] thinking: 27761 of budget 30720 (max 40960) tokens, 32.7 tok/s, 851 s
+[strata] thinking: 27791 of budget 30720 (max 40960) tokens, 32.7 tok/s, 852 s
+[strata] thinking: 27818 of budget 30720 (max 40960) tokens, 32.7 tok/s, 853 s
+[strata] thinking: 27847 of budget 30720 (max 40960) tokens, 32.7 tok/s, 854 s
+[strata] thinking: 27880 of budget 30720 (max 40960) tokens, 32.7 tok/s, 855 s
+[strata] thinking: 27911 of budget 30720 (max 40960) tokens, 32.7 tok/s, 856 s
+[strata] thinking: 27943 of budget 30720 (max 40960) tokens, 32.7 tok/s, 857 s
+[strata] thinking: 27975 of budget 30720 (max 40960) tokens, 32.7 tok/s, 858 s
+[strata] thinking: 28006 of budget 30720 (max 40960) tokens, 32.7 tok/s, 859 s
+[strata] thinking: 28035 of budget 30720 (max 40960) tokens, 32.7 tok/s, 860 s
+[strata] thinking: 28066 of budget 30720 (max 40960) tokens, 32.7 tok/s, 861 s
+[strata] thinking: 28097 of budget 30720 (max 40960) tokens, 32.7 tok/s, 862 s
+[strata] thinking: 28128 of budget 30720 (max 40960) tokens, 32.7 tok/s, 863 s
+[strata] thinking: 28162 of budget 30720 (max 40960) tokens, 32.7 tok/s, 864 s
+[strata] thinking: 28195 of budget 30720 (max 40960) tokens, 32.7 tok/s, 865 s
+[strata] thinking: 28229 of budget 30720 (max 40960) tokens, 32.7 tok/s, 866 s
+[strata] thinking: 28263 of budget 30720 (max 40960) tokens, 32.7 tok/s, 867 s
+[strata] thinking: 28296 of budget 30720 (max 40960) tokens, 32.7 tok/s, 868 s
+[strata] thinking: 28327 of budget 30720 (max 40960) tokens, 32.7 tok/s, 869 s
+[strata] thinking: 28358 of budget 30720 (max 40960) tokens, 32.7 tok/s, 870 s
+[strata] thinking: 28390 of budget 30720 (max 40960) tokens, 32.7 tok/s, 871 s
+[strata] thinking: 28423 of budget 30720 (max 40960) tokens, 32.7 tok/s, 872 s
+[strata] thinking: 28452 of budget 30720 (max 40960) tokens, 32.7 tok/s, 873 s
+[strata] thinking: 28484 of budget 30720 (max 40960) tokens, 32.7 tok/s, 874 s
+[strata] thinking: 28518 of budget 30720 (max 40960) tokens, 32.7 tok/s, 875 s
+[strata] thinking: 28550 of budget 30720 (max 40960) tokens, 32.7 tok/s, 876 s
+[strata] thinking: 28585 of budget 30720 (max 40960) tokens, 32.7 tok/s, 878 s
+[strata] thinking: 28619 of budget 30720 (max 40960) tokens, 32.7 tok/s, 879 s
+[strata] thinking: 28653 of budget 30720 (max 40960) tokens, 32.7 tok/s, 880 s
+[strata] thinking: 28684 of budget 30720 (max 40960) tokens, 32.7 tok/s, 881 s
+[strata] thinking: 28715 of budget 30720 (max 40960) tokens, 32.7 tok/s, 882 s
+[strata] thinking: 28749 of budget 30720 (max 40960) tokens, 32.7 tok/s, 883 s
+[strata] thinking: 28776 of budget 30720 (max 40960) tokens, 32.7 tok/s, 884 s
+[strata] thinking: 28802 of budget 30720 (max 40960) tokens, 32.7 tok/s, 885 s
+[strata] thinking: 28831 of budget 30720 (max 40960) tokens, 32.7 tok/s, 886 s
+[strata] thinking: 28863 of budget 30720 (max 40960) tokens, 32.7 tok/s, 887 s
+[strata] thinking: 28897 of budget 30720 (max 40960) tokens, 32.7 tok/s, 888 s
+[strata] thinking: 28931 of budget 30720 (max 40960) tokens, 32.7 tok/s, 889 s
+[strata] thinking: 28964 of budget 30720 (max 40960) tokens, 32.7 tok/s, 890 s
+[strata] thinking: 28992 of budget 30720 (max 40960) tokens, 32.7 tok/s, 891 s
+[strata] thinking: 29019 of budget 30720 (max 40960) tokens, 32.7 tok/s, 892 s
+[strata] thinking: 29047 of budget 30720 (max 40960) tokens, 32.7 tok/s, 893 s
+[strata] thinking: 29079 of budget 30720 (max 40960) tokens, 32.7 tok/s, 894 s
+[strata] thinking: 29113 of budget 30720 (max 40960) tokens, 32.7 tok/s, 895 s
+[strata] thinking: 29148 of budget 30720 (max 40960) tokens, 32.7 tok/s, 896 s
+[strata] thinking: 29184 of budget 30720 (max 40960) tokens, 32.7 tok/s, 897 s
+[strata] thinking: 29220 of budget 30720 (max 40960) tokens, 32.7 tok/s, 898 s
+[strata] thinking: 29256 of budget 30720 (max 40960) tokens, 32.7 tok/s, 899 s
+[strata] thinking: 29289 of budget 30720 (max 40960) tokens, 32.7 tok/s, 900 s
+[strata] thinking: 29320 of budget 30720 (max 40960) tokens, 32.7 tok/s, 901 s
+[strata] thinking: 29351 of budget 30720 (max 40960) tokens, 32.7 tok/s, 902 s
+[strata] thinking: 29382 of budget 30720 (max 40960) tokens, 32.7 tok/s, 903 s
+[strata] thinking: 29418 of budget 30720 (max 40960) tokens, 32.7 tok/s, 904 s
+[strata] thinking: 29452 of budget 30720 (max 40960) tokens, 32.7 tok/s, 905 s
+[strata] thinking: 29483 of budget 30720 (max 40960) tokens, 32.7 tok/s, 906 s
+[strata] thinking: 29517 of budget 30720 (max 40960) tokens, 32.7 tok/s, 907 s
+[strata] thinking: 29552 of budget 30720 (max 40960) tokens, 32.7 tok/s, 908 s
+[strata] thinking: 29586 of budget 30720 (max 40960) tokens, 32.7 tok/s, 909 s
+[strata] thinking: 29618 of budget 30720 (max 40960) tokens, 32.7 tok/s, 910 s
+[strata] thinking: 29652 of budget 30720 (max 40960) tokens, 32.7 tok/s, 911 s
+[strata] thinking: 29681 of budget 30720 (max 40960) tokens, 32.7 tok/s, 912 s
+[strata] thinking: 29713 of budget 30720 (max 40960) tokens, 32.7 tok/s, 913 s
+[strata] thinking: 29741 of budget 30720 (max 40960) tokens, 32.6 tok/s, 914 s
+[strata] thinking: 29769 of budget 30720 (max 40960) tokens, 32.6 tok/s, 915 s
+[strata] thinking: 29798 of budget 30720 (max 40960) tokens, 32.6 tok/s, 916 s
+[strata] thinking: 29826 of budget 30720 (max 40960) tokens, 32.6 tok/s, 917 s
+[strata] thinking: 29856 of budget 30720 (max 40960) tokens, 32.6 tok/s, 918 s
+[strata] thinking: 29888 of budget 30720 (max 40960) tokens, 32.6 tok/s, 919 s
+[strata] thinking: 29922 of budget 30720 (max 40960) tokens, 32.6 tok/s, 920 s
+[strata] thinking: 29956 of budget 30720 (max 40960) tokens, 32.6 tok/s, 921 s
+[strata] thinking: 29988 of budget 30720 (max 40960) tokens, 32.6 tok/s, 922 s
+[strata] thinking: 30022 of budget 30720 (max 40960) tokens, 32.6 tok/s, 923 s
+[strata] thinking: 30053 of budget 30720 (max 40960) tokens, 32.6 tok/s, 924 s
+[strata] thinking: 30082 of budget 30720 (max 40960) tokens, 32.6 tok/s, 925 s
+[strata] thinking: 30115 of budget 30720 (max 40960) tokens, 32.6 tok/s, 926 s
+[strata] thinking: 30148 of budget 30720 (max 40960) tokens, 32.6 tok/s, 927 s
+[strata] thinking: 30181 of budget 30720 (max 40960) tokens, 32.6 tok/s, 928 s
+[strata] thinking: 30216 of budget 30720 (max 40960) tokens, 32.6 tok/s, 929 s
+[strata] thinking: 30250 of budget 30720 (max 40960) tokens, 32.6 tok/s, 930 s
+[strata] thinking: 30284 of budget 30720 (max 40960) tokens, 32.6 tok/s, 931 s
+[strata] thinking: 30317 of budget 30720 (max 40960) tokens, 32.6 tok/s, 932 s
+[strata] thinking: 30347 of budget 30720 (max 40960) tokens, 32.6 tok/s, 933 s
+[strata] thinking: 30376 of budget 30720 (max 40960) tokens, 32.6 tok/s, 934 s
+[strata] thinking: 30408 of budget 30720 (max 40960) tokens, 32.6 tok/s, 935 s
+[strata] thinking: 30440 of budget 30720 (max 40960) tokens, 32.6 tok/s, 936 s
+[strata] thinking: 30469 of budget 30720 (max 40960) tokens, 32.6 tok/s, 937 s
+[strata] thinking: 30498 of budget 30720 (max 40960) tokens, 32.6 tok/s, 938 s
+[strata] thinking: 30533 of budget 30720 (max 40960) tokens, 32.6 tok/s, 939 s
+[strata] thinking: 30566 of budget 30720 (max 40960) tokens, 32.6 tok/s, 940 s
+[strata] thinking: 30599 of budget 30720 (max 40960) tokens, 32.6 tok/s, 942 s
+[strata] thinking: 30632 of budget 30720 (max 40960) tokens, 32.6 tok/s, 943 s
+[strata] thinking: 30665 of budget 30720 (max 40960) tokens, 32.6 tok/s, 944 s
+[strata] thinking: 30693 of budget 30720 (max 40960) tokens, 32.6 tok/s, 945 s
+[strata] thinking budget reached (30720 tokens): wrapping up the thinking
+[strata] thinking: 30736 of max 40960 tokens, 32.6 tok/s, 946 s
+[strata] answering: 30757 of max 40960 tokens, 32.6 tok/s, 947 s
+[strata] answering: 30781 of max 40960 tokens, 32.6 tok/s, 948 s
+[strata] answering: 30809 of max 40960 tokens, 32.6 tok/s, 949 s
+[strata] answering: 30838 of max 40960 tokens, 32.6 tok/s, 950 s
+[strata] answering: 30871 of max 40960 tokens, 32.6 tok/s, 951 s
+[strata] answering: 30901 of max 40960 tokens, 32.6 tok/s, 952 s
+[strata] answering: 30936 of max 40960 tokens, 32.6 tok/s, 953 s
+[strata] answering: 30972 of max 40960 tokens, 32.6 tok/s, 954 s
+[strata] answering: 31007 of max 40960 tokens, 32.6 tok/s, 955 s
+[strata] answering: 31035 of max 40960 tokens, 32.6 tok/s, 956 s
+[strata] answering: 31067 of max 40960 tokens, 32.6 tok/s, 957 s
+[strata] answering: 31099 of max 40960 tokens, 32.6 tok/s, 958 s
+[strata] answering: 31132 of max 40960 tokens, 32.6 tok/s, 959 s
+[strata] answering: 31162 of max 40960 tokens, 32.6 tok/s, 960 s
+[strata] answering: 31198 of max 40960 tokens, 32.6 tok/s, 961 s
+[strata] answering: 31234 of max 40960 tokens, 32.6 tok/s, 962 s
+[strata] answering: 31271 of max 40960 tokens, 32.6 tok/s, 963 s
+[strata] answering: 31309 of max 40960 tokens, 32.6 tok/s, 964 s
+[strata] answering: 31345 of max 40960 tokens, 32.6 tok/s, 965 s
+[strata] answering: 31380 of max 40960 tokens, 32.6 tok/s, 966 s
+[strata] answering: 31416 of max 40960 tokens, 32.6 tok/s, 967 s
+[strata] answering: 31453 of max 40960 tokens, 32.6 tok/s, 968 s
+[strata] answering: 31488 of max 40960 tokens, 32.6 tok/s, 969 s
+[strata] answering: 31523 of max 40960 tokens, 32.6 tok/s, 970 s
+[strata] answering: 31548 of max 40960 tokens, 32.6 tok/s, 971 s
+[strata] answering: 31583 of max 40960 tokens, 32.6 tok/s, 972 s
+[strata] answering: 31620 of max 40960 tokens, 32.6 tok/s, 973 s
+[strata] answering: 31654 of max 40960 tokens, 32.6 tok/s, 974 s
+[strata] answering: 31682 of max 40960 tokens, 32.6 tok/s, 975 s
+[strata] answering: 31718 of max 40960 tokens, 32.6 tok/s, 976 s
+[strata] answering: 31755 of max 40960 tokens, 32.6 tok/s, 978 s
+[strata] answering: 31791 of max 40960 tokens, 32.6 tok/s, 979 s
+[strata] answering: 31827 of max 40960 tokens, 32.6 tok/s, 980 s
+[strata] answering: 31862 of max 40960 tokens, 32.6 tok/s, 981 s
+[strata] answering: 31897 of max 40960 tokens, 32.6 tok/s, 982 s
+[strata] answering: 31935 of max 40960 tokens, 32.6 tok/s, 983 s
+[strata] answering: 31964 of max 40960 tokens, 32.6 tok/s, 984 s
+[strata] answering: 31991 of max 40960 tokens, 32.6 tok/s, 985 s
+[strata] answering: 32027 of max 40960 tokens, 32.6 tok/s, 986 s
+[strata] answering: 32064 of max 40960 tokens, 32.6 tok/s, 987 s
+[strata] answering: 32099 of max 40960 tokens, 32.6 tok/s, 988 s
+[strata] answering: 32135 of max 40960 tokens, 32.6 tok/s, 989 s
+[strata] answering: 32171 of max 40960 tokens, 32.6 tok/s, 990 s
+[strata] answering: 32205 of max 40960 tokens, 32.6 tok/s, 991 s
+[strata] answering: 32240 of max 40960 tokens, 32.6 tok/s, 992 s
+[strata] answering: 32277 of max 40960 tokens, 32.6 tok/s, 993 s
+[strata] answering: 32314 of max 40960 tokens, 32.6 tok/s, 994 s
+[strata] answering: 32352 of max 40960 tokens, 32.6 tok/s, 995 s
+[strata] answering: 32390 of max 40960 tokens, 32.6 tok/s, 996 s
+[strata] answering: 32425 of max 40960 tokens, 32.6 tok/s, 997 s
+[strata] answering: 32462 of max 40960 tokens, 32.6 tok/s, 998 s
+[strata] answering: 32498 of max 40960 tokens, 32.6 tok/s, 999 s
+[strata] answering: 32535 of max 40960 tokens, 32.6 tok/s, 1000 s
+[strata] answering: 32570 of max 40960 tokens, 32.6 tok/s, 1001 s
+[strata] answering: 32603 of max 40960 tokens, 32.6 tok/s, 1002 s
+[strata] answering: 32640 of max 40960 tokens, 32.7 tok/s, 1003 s
+[strata] answering: 32676 of max 40960 tokens, 32.7 tok/s, 1004 s
+[strata] answering: 32713 of max 40960 tokens, 32.7 tok/s, 1005 s
+[strata] answering: 32750 of max 40960 tokens, 32.7 tok/s, 1006 s
+[strata] answering: 32787 of max 40960 tokens, 32.7 tok/s, 1007 s
+[strata] answering: 32819 of max 40960 tokens, 32.7 tok/s, 1008 s
+[strata] answering: 32852 of max 40960 tokens, 32.7 tok/s, 1009 s
+[strata] answering: 32881 of max 40960 tokens, 32.7 tok/s, 1010 s
+[strata] answering: 32908 of max 40960 tokens, 32.7 tok/s, 1011 s
+[strata] answering: 32940 of max 40960 tokens, 32.7 tok/s, 1012 s
+[strata] answering: 32975 of max 40960 tokens, 32.7 tok/s, 1013 s
+[strata] answering: 33010 of max 40960 tokens, 32.7 tok/s, 1014 s
+[strata] answering: 33045 of max 40960 tokens, 32.7 tok/s, 1015 s
+[strata] answering: 33080 of max 40960 tokens, 32.7 tok/s, 1016 s
+[strata] answering: 33111 of max 40960 tokens, 32.7 tok/s, 1017 s
+[strata] answering: 33145 of max 40960 tokens, 32.7 tok/s, 1018 s
+[strata] answering: 33181 of max 40960 tokens, 32.7 tok/s, 1019 s
+[strata] answering: 33216 of max 40960 tokens, 32.7 tok/s, 1020 s
+[strata] answering: 33251 of max 40960 tokens, 32.7 tok/s, 1021 s
+[strata] answering: 33287 of max 40960 tokens, 32.7 tok/s, 1022 s
+[strata] answering: 33317 of max 40960 tokens, 32.7 tok/s, 1023 s
+[strata] answering: 33342 of max 40960 tokens, 32.7 tok/s, 1024 s
+[strata] answering: 33374 of max 40960 tokens, 32.7 tok/s, 1025 s
